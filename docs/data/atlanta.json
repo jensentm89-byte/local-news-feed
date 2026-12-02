@@ -1,10 +1,660 @@
 {
-  "generated_at": "2026-12-02T08:05:46Z",
+  "generated_at": "2026-12-02T15:53:00Z",
   "name": "Atlanta, GA",
   "areas": [
     "Atlanta"
   ],
   "articles": [
+    {
+      "headline": "Texas Spa Business Files for Chapter 11 Bankruptcy With Millions in Debt",
+      "link": "https://whatnow.com/news/bankruptcy/texas-spa-business-files-for-chapter-11-bankruptcy-with-millions-in-debt/",
+      "published": "2026-12-02T15:41:16Z",
+      "source": "What Now Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:42Z",
+      "category": "Business"
+    },
+    {
+      "headline": "Gov. Kemp, others light Georgia State Capitol Christmas tree",
+      "link": "https://www.atlantanewsfirst.com/2026/12/02/gov-kemp-others-light-georgia-state-capitol-christmas-tree/",
+      "published": "2026-12-02T15:40:07Z",
+      "source": "Atlanta News First (WANF)",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:41Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Power restored to metro Atlanta city",
+      "link": "https://www.wsbtv.com/news/local/gwinnett-county/power-outage-affecting-half-metro-atlanta-city-reported/LKDR7R6VNVEV5DE7XPBBXMBMBU/",
+      "published": "2026-12-02T15:39:23Z",
+      "source": "WSB-TV",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:39Z",
+      "category": "Traffic & Transit",
+      "local": true
+    },
+    {
+      "headline": "Charter bus driver arrested for hit-and-run after allegedly hitting worker during student field trip",
+      "link": "https://www.wsbtv.com/news/local/charter-bus-driver-arrested-hit-and-run-after-allegedly-hitting-worker-during-student-field-trip/7K6BCRNGYFG53NCQVK3PEEZTG4/",
+      "published": "2026-12-02T15:38:41Z",
+      "source": "WSB-TV",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:39Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "A Popular Austin Gastropub Is Closing After 15 Years in the Neighborhood",
+      "link": "https://whatnow.com/austin/restaurants/a-popular-austin-gastropub-is-closing-after-15-years-in-the-neighborhood/",
+      "published": "2026-12-02T15:29:51Z",
+      "source": "What Now Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:42Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "In a historic first, US population could shrink this year",
+      "link": "https://cobbcountycourier.com/2026/12/in-a-historic-first-us-population-could-shrink-this-year/",
+      "published": "2026-12-02T15:29:36Z",
+      "source": "Cobb County Courier",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-02T15:46:44Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Republican lawmaker prevails in runoff, expanding GOP bulwark against House Dem majority",
+      "link": "https://cobbcountycourier.com/2026/12/republican-lawmaker-prevails-in-runoff-expanding-gop-bulwark-against-house-dem-majority/",
+      "published": "2026-12-02T15:29:33Z",
+      "source": "Cobb County Courier",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-02T15:46:44Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Police reports detail burned Quran, dead pigs found at Loganville mosque",
+      "link": "https://www.wsbtv.com/news/local/police-reports-detail-burned-quran-dead-pigs-loganville-mosque/XV5AZB4VKFEA5KDAUDMEAHEVV4/",
+      "published": "2026-12-02T15:25:58Z",
+      "source": "WSB-TV",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:39Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Drugs, gun, driving out of lane: Deputies take man to jail after traffic stop leads to drug bust",
+      "link": "https://www.wsbtv.com/news/local/drugs-gun-driving-out-lane-deputies-take-man-jail-after-traffic-stop-leads-drug-bust/7LRBUR42KNGXNOYYWVJTKAZGKY/",
+      "published": "2026-12-02T15:25:01Z",
+      "source": "WSB-TV",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:39Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Cobb school board calls special meeting for 9 a.m. tomorrow morning",
+      "link": "https://cobbcountycourier.com/2026/12/cobb-school-board-calls-special-meeting-for-9-a-m-tomorrow-morning/",
+      "published": "2026-12-02T15:22:27Z",
+      "source": "Cobb County Courier",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-02T15:46:44Z",
+      "category": "Education"
+    },
+    {
+      "headline": "Smart Movie Night brings community and conversation to Grant Park",
+      "link": "https://roughdraftatlanta.com/2026/12/02/smart-movie-night-brings-community-and-conversation-to-grant-park/",
+      "published": "2026-12-02T15:20:43Z",
+      "source": "Rough Draft Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:39Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Shenanigan’s Snug Planned for North Phoenix",
+      "link": "https://whatnow.com/phoenix/restaurants/shenanigans-snug-planned-for-north-phoenix/",
+      "published": "2026-12-02T15:20:19Z",
+      "source": "What Now Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:42Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Marijuana at Joe’s Meat Market leads to man’s arrest, sheriff says",
+      "link": "https://www.wsbtv.com/news/local/marijuana-joes-meat-market-leads-mans-arrest-sheriff-says/UJUTTJO47FHWZNZBGLBD3RX5X4/",
+      "published": "2026-12-02T15:16:31Z",
+      "source": "WSB-TV",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:39Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Upper East Side Mexican Restaurant to Close After Nearly 30 Years",
+      "link": "https://whatnow.com/new-york/restaurants/upper-east-side-mexican-restaurant-to-close-after-nearly-30-years/",
+      "published": "2026-12-02T15:11:21Z",
+      "source": "What Now Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:42Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Lilburn author explores how childhood experiences shape political beliefs and voting behavior in award-nominated book",
+      "link": "https://www.gwinnettdailypost.com/entertainment/lilburn-author-explores-how-childhood-experiences-shape-political-beliefs-and-voting-behavior-in-award-nominated/article_12c16536-793f-4186-a22b-04312438bef8.html",
+      "published": "2026-12-02T15:11:00Z",
+      "source": "Gwinnett Daily Post",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-02T15:47:12Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Wawa among gas station chains accused of using AI to keep gas prices high: lawsuit",
+      "link": "https://www.fox5atlanta.com/news/wawa-among-gas-station-chains-accused-using-ai-keep-gas-prices-high-lawsuit",
+      "published": "2026-12-02T14:58:20Z",
+      "source": "FOX 5 Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:41Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Police investigate murder-suicide with one youth critically injured",
+      "link": "https://roughdraftatlanta.com/2026/12/02/dekalb-domestic-shooting-juvenile/",
+      "published": "2026-12-02T14:57:45Z",
+      "source": "Rough Draft Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:39Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Church receives backlash over ‘upsetting’ flyers handed out at Christmas parade",
+      "link": "https://www.atlantanewsfirst.com/2026/12/02/church-receives-backlash-over-upsetting-flyers-handed-out-christmas-parade/",
+      "published": "2026-12-02T14:55:53Z",
+      "source": "Atlanta News First (WANF)",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:41Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "A Major Grocery Chain Is Opening 4 New Stores Across the Phoenix Area This December",
+      "link": "https://whatnow.com/phoenix/retail/a-major-grocery-chain-is-opening-4-new-stores-across-the-phoenix-area-this-december/",
+      "published": "2026-12-02T14:53:07Z",
+      "source": "What Now Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:42Z",
+      "category": "Business"
+    },
+    {
+      "headline": "Where the name artificial intelligence came from and why super intelligence is something else altogether",
+      "link": "https://cobbcountycourier.com/2026/12/where-the-name-artificial-intelligence-came-from-and-why-super-intelligence-is-something-else-altogether/",
+      "published": "2026-12-02T14:48:13Z",
+      "source": "Cobb County Courier",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-02T15:46:44Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Money – not journalistic values – is leading newspapers out of the endorsement business",
+      "link": "https://cobbcountycourier.com/2026/12/money-not-journalistic-values-is-leading-newspapers-out-of-the-endorsement-business/",
+      "published": "2026-12-02T14:47:59Z",
+      "source": "Cobb County Courier",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-02T15:46:44Z",
+      "category": "Business"
+    },
+    {
+      "headline": "What Texas’ new attorney general and governor can do for reproductive rights",
+      "link": "https://cobbcountycourier.com/2026/12/what-texas-new-attorney-general-and-governor-can-do-for-reproductive-rights/",
+      "published": "2026-12-02T14:47:37Z",
+      "source": "Cobb County Courier",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-02T15:46:44Z",
+      "category": "Health"
+    },
+    {
+      "headline": "Power restored in Lawrenceville after major outage Wednesday morning",
+      "link": "https://www.fox5atlanta.com/news/major-power-outage-downtown-lawrenceville-wednesday-morning",
+      "published": "2026-12-02T14:45:31Z",
+      "source": "FOX 5 Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:41Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Stormy weather pattern starts this weekend. What to know about storms, flooding risk",
+      "link": "https://www.wsbtv.com/news/local/stormy-weather-pattern-starts-this-weekend-what-know-about-severe-storm-flooding-risk/VZKGJP33FNHYRBNUAFRFSWKOUM/",
+      "published": "2026-12-02T14:44:10Z",
+      "source": "WSB-TV",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:39Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "Pablo’s Team to Open Saguaro House in Downtown Phoenix",
+      "link": "https://whatnow.com/phoenix/restaurants/pablos-team-to-open-saguaro-house-in-downtown-phoenix/",
+      "published": "2026-12-02T14:34:50Z",
+      "source": "What Now Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:42Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Man convicted of Peachtree Corners gas station murder asks for new trial",
+      "link": "https://www.atlantanewsfirst.com/2026/12/02/man-convicted-peachtree-corners-gas-station-murder-asks-new-trial/",
+      "published": "2026-12-02T14:32:50Z",
+      "source": "Atlanta News First (WANF)",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:41Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Suspect in custody after deadly Halloween shooting in metro Atlanta",
+      "link": "https://www.wsbtv.com/news/local/fulton-county/suspect-custody-after-deadly-halloween-shooting-metro-atlanta/552BJQV5U5FHXDGHET7Z2FAKUE/",
+      "published": "2026-12-02T14:25:19Z",
+      "source": "WSB-TV",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:39Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Veteran-Owned North Carolina Contractor Seeks Chapter 11 Court Protection Amid Financial Pressures",
+      "link": "https://whatnow.com/news/bankruptcy/veteran-owned-north-carolina-contractor-seeks-chapter-11-court-protection-amid-financial-pressures/",
+      "published": "2026-12-02T14:16:28Z",
+      "source": "What Now Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:42Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "What to know about your old phone balance before a holiday trade-in",
+      "link": "https://www.atlantanewsfirst.com/2026/12/02/what-know-about-your-old-phone-balance-before-holiday-trade-in/",
+      "published": "2026-12-02T14:02:25Z",
+      "source": "Atlanta News First (WANF)",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:41Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "2 juveniles face burglary charges in Troup church vandalism",
+      "link": "https://www.fox5atlanta.com/news/2-juveniles-face-burglary-charges-troup-church-vandalism",
+      "published": "2026-12-02T13:50:35Z",
+      "source": "FOX 5 Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:41Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "“My name is Ava, and I’m in need of a loving home!”",
+      "link": "https://cobbcountycourier.com/2026/12/my-name-is-ava-and-im-in-need-of-a-loving-home/",
+      "published": "2026-12-02T13:48:39Z",
+      "source": "Cobb County Courier",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-02T15:46:44Z",
+      "category": "Other"
+    },
+    {
+      "headline": "“I’m a kitty in need of a permanent loving home!”",
+      "link": "https://cobbcountycourier.com/2026/12/im-a-kitty-in-need-of-a-permanent-loving-home-99/",
+      "published": "2026-12-02T13:48:34Z",
+      "source": "Cobb County Courier",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-02T15:46:44Z",
+      "category": "Other"
+    },
+    {
+      "headline": "California Nonprofit with Decades of Community Service Announces 58 Layoffs",
+      "link": "https://whatnow.com/news/layoff/california-nonprofit-with-decades-of-community-service-announces-58-layoffs/",
+      "published": "2026-12-02T13:37:28Z",
+      "source": "What Now Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:42Z",
+      "category": "Business"
+    },
+    {
+      "headline": "Argument turns deadly at Roswell apartments; suspect caught",
+      "link": "https://www.fox5atlanta.com/news/argument-turns-deadly-roswell-apartments-suspect-caught",
+      "published": "2026-12-02T13:33:57Z",
+      "source": "FOX 5 Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:41Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "17-year-old Forsyth County student launches anti-Flock petition",
+      "link": "https://www.fox5atlanta.com/news/17-year-old-forsyth-county-student-launches-anti-flock-petition",
+      "published": "2026-12-02T13:33:23Z",
+      "source": "FOX 5 Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:41Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "Woman killed in midnight Atlanta shooting identified",
+      "link": "https://www.wsbtv.com/news/local/atlanta/woman-killed-midnight-atlanta-shooting-identified/KQ3SKYT655GAJC4JSAOD2UZNLU/",
+      "published": "2026-12-02T13:29:30Z",
+      "source": "WSB-TV",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:39Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Power outage affecting key parts of Lawrenceville",
+      "link": "https://www.atlantanewsfirst.com/2026/12/02/power-outage-affecting-key-parts-lawrenceville/",
+      "published": "2026-12-02T13:28:12Z",
+      "source": "Atlanta News First (WANF)",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:41Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Acworth considers designating Roberts School as a historic landmark",
+      "link": "https://cobbcountycourier.com/2026/12/acworth-considers-designating-roberts-school-as-a-historic-landmark/",
+      "published": "2026-12-02T13:17:42Z",
+      "source": "Cobb County Courier",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-02T15:46:44Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Atlanta Hawks to take on Indiana Pacers | Watch on ANF",
+      "link": "https://www.atlantanewsfirst.com/2026/12/02/atlanta-hawks-take-indiana-pacers-watch-anf/",
+      "published": "2026-12-02T13:12:22Z",
+      "source": "Atlanta News First (WANF)",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:41Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "MARTA to start cracking down on fare-evaders soon, per officials",
+      "link": "https://atlanta.urbanize.city/post/marta-fare-evasion-crackdown-station-alarms-coming-soon",
+      "published": "2026-12-02T13:07:03Z",
+      "source": "Urbanize Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:41Z",
+      "category": "Other"
+    },
+    {
+      "headline": "UNG Faculty Senate censures Board of Regents, chancellor over appointment of new president",
+      "link": "https://www.forsythnews.com/news/education/ung-faculty-senate-censures-board-of-regents-chancellor-over-appointment-of-new-president/",
+      "published": "2026-12-02T13:02:12Z",
+      "source": "Forsyth County News",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-02T15:46:44Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "This Korean BBQ and Sushi Restaurant Is Saying Goodbye After a Decade in Business",
+      "link": "https://whatnow.com/charleston/restaurants/this-korean-bbq-and-sushi-restaurant-is-saying-goodbye-after-a-decade-in-business/",
+      "published": "2026-12-02T13:00:44Z",
+      "source": "What Now Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:42Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "ARTrail murals in East Point and College Park talk back",
+      "link": "https://roughdraftatlanta.com/2026/12/02/artrail-murals-in-east-point-and-college-park-talk-back/",
+      "published": "2026-12-02T13:00:00Z",
+      "source": "Rough Draft Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:39Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Gunfire strikes parked car, hits sleeping man in LaGrange",
+      "link": "https://www.fox5atlanta.com/news/gunfire-strikes-parked-car-hits-sleeping-man-lagrange",
+      "published": "2026-12-02T12:55:47Z",
+      "source": "FOX 5 Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:41Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Marietta Christmas tree lighting, Santa’s arrival and Ugly Sweater Parade set for Thursday",
+      "link": "https://cobbcountycourier.com/2026/12/marietta-christmas-tree-lighting-santas-arrival-and-ugly-sweater-parade-set-for-thursday/",
+      "published": "2026-12-02T12:25:00Z",
+      "source": "Cobb County Courier",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-02T15:46:44Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Former mayor enters Stockbridge race after youngest mayor ousted",
+      "link": "https://www.fox5atlanta.com/news/former-mayor-enters-stockbridge-race-after-youngest-mayor-ousted",
+      "published": "2026-12-02T12:20:07Z",
+      "source": "FOX 5 Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:41Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "After Assault Allegations, Morehouse and Spelman Students Pursue Change",
+      "link": "https://atlanta.capitalbnews.org/spelman-morehouse-campus-sexual-assault/",
+      "published": "2026-12-02T12:00:00Z",
+      "source": "Capital B Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:39Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "One man’s opinion: Choosing joy",
+      "link": "https://roughdraftatlanta.com/2026/12/02/one-mans-opinion-choosing-joy/",
+      "published": "2026-12-02T11:56:01Z",
+      "source": "Rough Draft Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:39Z",
+      "category": "Other"
+    },
+    {
+      "headline": "🏆 Best New Restaurants",
+      "link": "https://roughdraftatlanta.com/2026/12/02/best-new-restaurants/",
+      "published": "2026-12-02T11:55:00Z",
+      "source": "Rough Draft Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:39Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "North Georgia weather: Rain, possible flooding later this week",
+      "link": "https://www.fox5atlanta.com/news/north-georgia-weather-rain-possible-flooding-later-week",
+      "published": "2026-12-02T11:52:56Z",
+      "source": "FOX 5 Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:41Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "LIVE: MLB Players Association addresses lockout",
+      "link": "https://www.atlantanewsfirst.com/2026/12/02/mlbs-2027-season-question-lockout-begins/",
+      "published": "2026-12-02T11:48:46Z",
+      "source": "Atlanta News First (WANF)",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:41Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "A Unique Atlanta Grocery Market and Deli Are Shutting Down After Months of Financial Struggles",
+      "link": "https://whatnow.com/atlanta/retail/a-unique-atlanta-grocery-market-and-deli-are-shutting-down-after-months-of-financial-struggles/",
+      "published": "2026-12-02T11:44:55Z",
+      "source": "What Now Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:42Z",
+      "category": "Business"
+    },
+    {
+      "headline": "Tyrie Howse shooting: Board meeting disrupted, protest planned",
+      "link": "https://www.fox5atlanta.com/news/tyrie-howse-shooting-board-meeting-disrupted-protest-planned",
+      "published": "2026-12-02T11:35:36Z",
+      "source": "FOX 5 Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:41Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "LAKO: The family CFO: Managing more than your own finances",
+      "link": "https://www.gwinnettdailypost.com/local/lako-the-family-cfo-managing-more-than-your-own-finances/article_f5cff53b-0cc1-460b-80ba-e3abb2af5cdf.html",
+      "published": "2026-12-02T11:30:00Z",
+      "source": "Gwinnett Daily Post",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-02T15:47:12Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "FIRST ALERT FORECAST: Sunny today with rain returning Friday",
+      "link": "https://www.atlantanewsfirst.com/2026/12/02/first-alert-forecast-sunny-today-with-rain-returning-friday/",
+      "published": "2026-12-02T11:06:29Z",
+      "source": "Atlanta News First (WANF)",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:41Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "Northside resurfacing in West Midtown part of larger effort to improve tricky intersection",
+      "link": "https://www.11alive.com/article/traffic/northside-resurfacing-in-west-midtown-part-of-larger-effort-to-improve-tricky-intersection/85-fd339711-5270-4f8e-9a24-a583ec126edb",
+      "published": "2026-12-02T11:01:00Z",
+      "source": "11Alive",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:39Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "AROUND TOWN: Ser Familia needs community aid to reopen damaged Lawrenceville office",
+      "link": "https://www.gwinnettdailypost.com/local/around-town-ser-familia-needs-community-aid-to-reopen-damaged-lawrenceville-office/article_e74eeeb1-62f0-45f4-b58d-873a734c2c7d.html",
+      "published": "2026-12-02T11:00:00Z",
+      "source": "Gwinnett Daily Post",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-02T15:47:12Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Not Me",
+      "link": "https://thecitizen.com/2026/12/02/not-me/",
+      "published": "2026-12-02T11:00:00Z",
+      "source": "The Citizen (Fayette & Coweta)",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-02T15:46:44Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Man, woman killed, 14-year-old critically injured in shooting, DeKalb County police say",
+      "link": "https://www.atlantanewsfirst.com/2026/12/02/man-woman-killed-14-year-old-critically-injured-shooting-dekalb-county-police-say/",
+      "published": "2026-12-02T10:56:26Z",
+      "source": "Atlanta News First (WANF)",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:41Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Nonprofit puts fresh, locally grown food into the hands of metro Atlanta families",
+      "link": "https://www.wsbtv.com/news/local/nonprofit-puts-fresh-locally-grown-food-into-hands-metro-atlanta-families/GB3N2RAL5RE4JKBHJIV32EWHE4/",
+      "published": "2026-12-02T10:50:54Z",
+      "source": "WSB-TV",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:39Z",
+      "category": "Traffic & Transit",
+      "local": true
+    },
+    {
+      "headline": "Mom, boyfriend dead; teen critically injured in DeKalb Co. shooting",
+      "link": "https://www.fox5atlanta.com/news/2-dead-teen-critically-wounded-dekalb-county-shooting",
+      "published": "2026-12-02T10:13:18Z",
+      "source": "FOX 5 Atlanta",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:41Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "2 dead, 14-year-old taken to hospital in critical condition in DeKalb County after shooting, police say",
+      "link": "https://www.11alive.com/article/news/local/large-police-presence-swat-in-dekalb-county-neighborhood/85-8b7fc8df-c248-4e4c-a3f7-6d5f6c1d0709",
+      "published": "2026-12-02T10:08:31Z",
+      "source": "11Alive",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:39Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Woman, man dead in apparent murder-suicide; victim’s son in critical condition",
+      "link": "https://www.wsbtv.com/news/local/swat-team-surrounds-home-dekalb-county-neighborhood/YBGAZY7NLZFULNNBFJWSIZNNAY/",
+      "published": "2026-12-02T10:08:01Z",
+      "source": "WSB-TV",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:39Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "SNAP recipients sue USDA over ban on soda, candy, energy drinks",
+      "link": "https://www.atlantanewsfirst.com/2026/12/02/snap-recipients-sue-usda-over-ban-soda-candy-energy-drinks/",
+      "published": "2026-12-02T10:01:48Z",
+      "source": "Atlanta News First (WANF)",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:41Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Atlanta Botanical Gardens celebrates 16 years of ‘Garden Lights, Holiday Nights’",
+      "link": "https://www.wsbtv.com/news/local/atlanta-botanical-gardens-celebrates-16-years-garden-lights-holiday-nights/ZZ6SALC7WRH4HMQWWMSG52QRCU/",
+      "published": "2026-12-02T09:27:25Z",
+      "source": "WSB-TV",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:39Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "MLB lockout begins: What Braves fans need to know",
+      "link": "https://www.wsbtv.com/news/local/mlb-lockout-owners-want-salary-cap-players-dont-what-does-it-mean-2027-season/6NWLIRIELBDZ3HWAK7S5DGCDB4/",
+      "published": "2026-12-02T09:17:31Z",
+      "source": "WSB-TV",
+      "area": "Atlanta",
+      "fetched_at": "2026-12-02T15:46:39Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Fayette County High School Honored for Voting Video",
+      "link": "https://thecitizen.com/2026/12/02/fayette-county-high-school-honored-for-voting-video/",
+      "published": "2026-12-02T08:10:53Z",
+      "source": "The Citizen (Fayette & Coweta)",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-02T15:46:44Z",
+      "category": "Education"
+    },
+    {
+      "headline": "Buddy Classes Enhance Learning at Huddleston Elementary",
+      "link": "https://thecitizen.com/2026/12/02/buddy-classes-enhance-learning-at-huddleston-elementary/",
+      "published": "2026-12-02T08:06:41Z",
+      "source": "The Citizen (Fayette & Coweta)",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-02T15:46:44Z",
+      "category": "Education"
+    },
     {
       "headline": "‘Someone just shot me’: Grandmother hurt in shooting spree that ended with suspect shot by police",
       "link": "https://www.wsbtv.com/news/local/clayton-county/someone-just-shot-me-grandmother-shot-sitting-her-car-hours-before-man-pulled-guns-police/LUXGLUZ5OZHRZH2KLJJTLPQQGA/",
@@ -18659,308 +19309,6 @@
       "area": "Atlanta",
       "fetched_at": "2026-11-18T18:51:50Z",
       "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "‘The Gates of Sushi Heaven’ Are Opening in Chelsea",
-      "link": "https://whatnow.com/new-york/restaurants/the-gates-of-sushi-heaven-are-opening-in-chelsea/",
-      "published": "2026-11-18T15:51:01Z",
-      "source": "What Now Atlanta",
-      "area": "Atlanta",
-      "fetched_at": "2026-11-18T18:51:51Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Why doing less can be the most compassionate choice for someone you love",
-      "link": "https://www.atlantanewsfirst.com/2026/11/18/why-doing-less-can-be-most-compassionate-choice-someone-you-love/",
-      "published": "2026-11-18T15:46:47Z",
-      "source": "Atlanta News First (WANF)",
-      "area": "Atlanta",
-      "fetched_at": "2026-11-18T18:51:50Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Pennsylvania Eye Care Provider Files for Chapter 11 Bankruptcy With Over $2.4 Million in Unsecured Debt",
-      "link": "https://whatnow.com/news/trending/pennsylvania-eye-care-provider-files-for-chapter-11-bankruptcy-with-over-2-4-million-in-unsecured-debt/",
-      "published": "2026-11-18T15:45:19Z",
-      "source": "What Now Atlanta",
-      "area": "Atlanta",
-      "fetched_at": "2026-11-18T18:51:51Z",
-      "category": "Business"
-    },
-    {
-      "headline": "Mableton seeks public safety input through survey",
-      "link": "https://www.mdjonline.com/news/police_fire/mableton-seeks-public-safety-input-through-survey/article_f009406e-de0c-422f-9620-ac99261ab33a.html",
-      "published": "2026-11-18T15:44:00Z",
-      "source": "Marietta Daily Journal",
-      "area": "Region-wide",
-      "fetched_at": "2026-11-19T18:59:22Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Driver killed in accident on I-20 involving fire truck identified",
-      "link": "https://www.wsbtv.com/news/local/dekalb-county/deadly-crash-interstate-has-roads-closed-metro-atlanta/7XUBBLH2HFFQ5MR6DQXRNCN63A/",
-      "published": "2026-11-18T15:43:48Z",
-      "source": "WSB-TV",
-      "area": "Atlanta",
-      "fetched_at": "2026-11-18T18:51:48Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Driver dies after SUV smashes into fire truck on I-20 E in DeKalb County",
-      "link": "https://www.atlantanewsfirst.com/2026/11/18/deadly-crash-blocks-i-20-east-turner-hill-road-dekalb-county/",
-      "published": "2026-11-18T15:37:40Z",
-      "source": "Atlanta News First (WANF)",
-      "area": "Atlanta",
-      "fetched_at": "2026-11-18T18:51:50Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Aurora Theatre’s ‘Christmas Canteen’ returns to celebrate homecoming, holiday traditions",
-      "link": "https://www.gwinnettdailypost.com/entertainment/aurora-theatre-s-christmas-canteen-returns-to-celebrate-homecoming-holiday-traditions/article_a764935e-4b11-48b1-8e45-d4e9b868131e.html",
-      "published": "2026-11-18T15:35:00Z",
-      "source": "Gwinnett Daily Post",
-      "area": "Region-wide",
-      "fetched_at": "2026-11-19T01:28:27Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "20-year-old motorcyclist dies in collision with pickup truck on Cobb Parkway",
-      "link": "https://www.mdjonline.com/news/police_fire/20-year-old-motorcyclist-dies-in-collision-with-pickup-truck-on-cobb-parkway/article_d1447410-ae94-4fa5-9835-048fdc72c8f9.html",
-      "published": "2026-11-18T15:26:00Z",
-      "source": "Marietta Daily Journal",
-      "area": "Region-wide",
-      "fetched_at": "2026-11-19T18:59:22Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Chef behind Michelin-starred Omakase Table opening Nori Yu in Decatur next month",
-      "link": "https://roughdraftatlanta.com/2026/11/18/hand-roll-nori-yu-opening-decatur/",
-      "published": "2026-11-18T15:23:24Z",
-      "source": "Rough Draft Atlanta",
-      "area": "Atlanta",
-      "fetched_at": "2026-11-18T18:51:48Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "20-year-old motorcyclist dies in crash with truck in Kennesaw, police say",
-      "link": "https://www.atlantanewsfirst.com/2026/11/18/20-year-old-motorcyclist-dies-crash-with-truck-kennesaw-police-say/",
-      "published": "2026-11-18T15:15:49Z",
-      "source": "Atlanta News First (WANF)",
-      "area": "Atlanta",
-      "fetched_at": "2026-11-18T18:51:50Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Wellstar Health named as naming rights partner for Atlanta City FC women’s soccer facility",
-      "link": "https://www.wsbtv.com/news/local/atlanta/wellstar-health-named-naming-rights-partner-atlanta-city-fc-womens-soccer-facility/5YJ3ZEMO25DXTMK63P6LRKJQWI/",
-      "published": "2026-11-18T15:12:24Z",
-      "source": "WSB-TV",
-      "area": "Atlanta",
-      "fetched_at": "2026-11-18T18:51:48Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "What new automatic enrollment rules mean for your retirement savings",
-      "link": "https://www.atlantanewsfirst.com/2026/11/18/what-new-automatic-enrollment-rules-mean-your-retirement-savings/",
-      "published": "2026-11-18T15:08:18Z",
-      "source": "Atlanta News First (WANF)",
-      "area": "Atlanta",
-      "fetched_at": "2026-11-18T18:51:50Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "DeKalb Co. Schools devise plan after bats were found at Druid Hills High",
-      "link": "https://www.11alive.com/article/life/animals/dekalb-county-schools-devise-plan-after-bats-were-found-at-druid-hills-high/85-d870845d-8406-4771-91aa-118d5a87ad37",
-      "published": "2026-11-18T14:59:42Z",
-      "source": "11Alive",
-      "area": "Atlanta",
-      "fetched_at": "2026-11-18T18:51:48Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Lawmakers call for forensic audit of Georgia child welfare agency’s spending",
-      "link": "https://www.wabe.org/lawmakers-call-for-forensic-audit-of-georgia-child-welfare-agency/",
-      "published": "2026-11-18T14:59:10Z",
-      "source": "WABE",
-      "area": "Atlanta",
-      "fetched_at": "2026-11-18T18:51:51Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Atlanta looks to snap Oklahoma City’s home win streak | Watch on ANF",
-      "link": "https://www.atlantanewsfirst.com/2026/11/18/atlanta-looks-snap-oklahoma-citys-home-win-streak/",
-      "published": "2026-11-18T14:49:03Z",
-      "source": "Atlanta News First (WANF)",
-      "area": "Atlanta",
-      "fetched_at": "2026-11-18T18:51:50Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Motorcyclist dies in Tuesday crash with pickup truck in Kennesaw",
-      "link": "https://www.fox5atlanta.com/news/motorcyclist-dies-tuesday-crash-pickup-truck-kennesaw",
-      "published": "2026-11-18T14:31:42Z",
-      "source": "FOX 5 Atlanta",
-      "area": "Atlanta",
-      "fetched_at": "2026-11-18T18:51:50Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Developer working to transform abandoned school into apartments for families",
-      "link": "https://www.wsbtv.com/news/local/atlanta/developer-transforms-100-year-old-atlanta-school-into-hub-black-owned-businesses/BPNC5VKNQ5AU5I7CDUBHN5U6LU/",
-      "published": "2026-11-18T14:00:25Z",
-      "source": "WSB-TV",
-      "area": "Atlanta",
-      "fetched_at": "2026-11-18T18:51:48Z",
-      "category": "Development & Housing",
-      "local": true
-    },
-    {
-      "headline": "Controlled burn, cold temperatures bathe north Georgia in smoke, residents heading to hotels",
-      "link": "https://www.wsbtv.com/news/local/controlled-burn-cold-temperatures-bathe-north-georgia-smoke-residents-heading-hotels/S5XTZCELERDZJHDWGUZLJLGACU/",
-      "published": "2026-11-18T13:50:45Z",
-      "source": "WSB-TV",
-      "area": "Atlanta",
-      "fetched_at": "2026-11-18T18:51:48Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "Deadly crash on I-20EB at Turner Hill Road involved fire engine",
-      "link": "https://www.fox5atlanta.com/news/deadly-crash-i-20eb-turner-hill-road-blocking-lanes",
-      "published": "2026-11-18T13:49:49Z",
-      "source": "FOX 5 Atlanta",
-      "area": "Atlanta",
-      "fetched_at": "2026-11-18T18:51:50Z",
-      "category": "Traffic & Transit",
-      "local": true
-    },
-    {
-      "headline": "Photos: Crews working to extinguish house fire in Cherokee County",
-      "link": "https://www.11alive.com/article/news/community/photos-crews-working-to-extinguish-house-fire-in-cherokee-county/85-9993dfe7-aff6-4337-a3ff-63e2850a72ad",
-      "published": "2026-11-18T13:45:01Z",
-      "source": "11Alive",
-      "area": "Atlanta",
-      "fetched_at": "2026-11-18T18:51:48Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Traffic Alert: Lanes back open on I-20 EB in DeKalb Co. after deadly collision involving SUV striking back of firetruck",
-      "link": "https://www.11alive.com/article/news/local/traffic-alert-crash-shuts-down-i-20-eastbound-in-dekalb-county/85-9e6d6dbd-900d-4ef0-8e74-84ca92081e8d",
-      "published": "2026-11-18T13:39:34Z",
-      "source": "11Alive",
-      "area": "Atlanta",
-      "fetched_at": "2026-11-18T18:51:48Z",
-      "category": "Traffic & Transit",
-      "local": true
-    },
-    {
-      "headline": "GSU opens 'one of most transformational projects in university history'",
-      "link": "https://atlanta.urbanize.city/post/georgia-state-university-images-one-most-transformational-projects-history",
-      "published": "2026-11-18T13:21:46Z",
-      "source": "Urbanize Atlanta",
-      "area": "Atlanta",
-      "fetched_at": "2026-11-18T18:51:50Z",
-      "category": "Education"
-    },
-    {
-      "headline": "Can The Atlanta Falcons Save Their NFL Franchise With A New QB?",
-      "link": "https://cobbcountycourier.com/2026/11/can-the-atlanta-falcons-save-their-nfl-franchise-with-a-new-qb/",
-      "published": "2026-11-18T12:52:29Z",
-      "source": "Cobb County Courier",
-      "area": "Region-wide",
-      "fetched_at": "2026-11-18T18:51:53Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Hoschton woman charged with smuggling meth in her body, distributing to Forsyth County Jail inmates",
-      "link": "https://www.forsythnews.com/news/crime-courts/hoschton-woman-charged-with-smuggling-meth-in-her-body-distributing-to-forsyth-county-jail-inmates/",
-      "published": "2026-11-18T12:00:35Z",
-      "source": "Forsyth County News",
-      "area": "Region-wide",
-      "fetched_at": "2026-11-18T18:51:53Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "LAKO: Has your financial situation changed, or just your outlook?",
-      "link": "https://www.gwinnettdailypost.com/local/lako-has-your-financial-situation-changed-or-just-your-outlook/article_3060da4c-a895-4540-835a-e423d1c39ea9.html",
-      "published": "2026-11-18T11:30:00Z",
-      "source": "Gwinnett Daily Post",
-      "area": "Region-wide",
-      "fetched_at": "2026-11-19T01:28:27Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "AROUND TOWN: Murphy Middle School's name under fire?",
-      "link": "https://www.gwinnettdailypost.com/local/around-town-murphy-middle-schools-name-under-fire/article_c5eb4773-0ec9-4a4a-a17e-07cf6711d8d5.html",
-      "published": "2026-11-18T11:27:00Z",
-      "source": "Gwinnett Daily Post",
-      "area": "Region-wide",
-      "fetched_at": "2026-11-19T01:28:27Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "3 unrelated fires reported overnight in metro Atlanta",
-      "link": "https://www.fox5atlanta.com/news/3-unrelated-fires-reported-overnight-metro-atlanta",
-      "published": "2026-11-18T11:20:02Z",
-      "source": "FOX 5 Atlanta",
-      "area": "Atlanta",
-      "fetched_at": "2026-11-18T18:51:50Z",
-      "category": "Traffic & Transit",
-      "local": true
-    },
-    {
-      "headline": "The Thanksgiving That Wasn’t",
-      "link": "https://thecitizen.com/2026/11/18/the-thanksgiving-that-wasnt/",
-      "published": "2026-11-18T11:00:16Z",
-      "source": "The Citizen (Fayette & Coweta)",
-      "area": "Region-wide",
-      "fetched_at": "2026-11-18T18:51:53Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Tough Days Ahead for Israel",
-      "link": "https://thecitizen.com/2026/11/18/tough-days-ahead-for-israel/",
-      "published": "2026-11-18T11:00:00Z",
-      "source": "The Citizen (Fayette & Coweta)",
-      "area": "Region-wide",
-      "fetched_at": "2026-11-18T18:51:53Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Historic home in metro Atlanta believed ‘total loss’ after early morning fire",
-      "link": "https://www.wsbtv.com/news/local/cobb-county/historic-home-metro-atlanta-believed-total-loss-after-early-morning-fire/ADKQCXQWPFEXHDKREUSVYBOMFM/",
-      "published": "2026-11-18T10:49:55Z",
-      "source": "WSB-TV",
-      "area": "Atlanta",
-      "fetched_at": "2026-11-18T18:51:48Z",
-      "category": "Traffic & Transit",
-      "local": true
-    },
-    {
-      "headline": "One person sent to hospital after house fire in DeKalb County, officials say",
-      "link": "https://www.11alive.com/article/news/community/one-person-sent-to-hospital-after-house-fire-in-dekalb-county-officials-say/85-1bbea494-8523-42b3-8186-f73bf8e72b86",
-      "published": "2026-11-18T09:45:06Z",
-      "source": "11Alive",
-      "area": "Atlanta",
-      "fetched_at": "2026-11-18T18:51:48Z",
-      "category": "Health",
       "local": true
     }
   ],
