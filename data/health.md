@@ -1,39 +1,41 @@
 # Source health
 
-Generated 2026-12-02 15:53Z.
+Generated 2026-12-03 12:44Z.
 
 Active feeds: 679 · link-only: 303 · paused: 1
 
 ## Atlanta, GA
 
 - **no stories yet** Reporter Newspapers
-- **failing** Henry Herald: 4 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 - **no stories yet** Gwinnett Citizen
 
 ## Birmingham, AL
 
-- **failing** The Daily Mountain Eagle (Jasper): 12 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **failing** The Daily Mountain Eagle (Jasper): 13 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Boston, MA
 
-- **silent** Jamaica Plain Gazette: newest story 26 days old
-- **failing** Gloucester Daily Times: 7 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **silent** Jamaica Plain Gazette: newest story 27 days old
+- **failing** Gloucester Daily Times: 8 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Charlotte, NC
 
 - **no stories yet** Mooresville Tribune
-- **failing** Independent Tribune (Concord): 14 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **failing** Independent Tribune (Concord): 15 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Chicago, IL
 
-- **silent** WTTW News: newest story 22 days old
 - **silent** South Side Weekly: newest story 12 days old
-- **silent** Better Government Association: newest story 22 days old
+- **silent** Better Government Association: newest story 23 days old
+
+## Cincinnati, OH
+
+- **failing** The News Record (UC): 3 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Columbus, OH
 
-- **failing** Delaware Gazette: 91 runs in a row (PermissionError: robots.txt disallows this feed)
-- **failing** Marysville Journal-Tribune: 26 runs in a row (PermissionError: robots.txt disallows this feed)
+- **failing** Delaware Gazette: 92 runs in a row (PermissionError: robots.txt disallows this feed)
+- **failing** Marysville Journal-Tribune: 27 runs in a row (PermissionError: robots.txt disallows this feed)
 
 ## Dallas–Fort Worth, TX
 
@@ -41,66 +43,57 @@ Active feeds: 679 · link-only: 303 · paused: 1
 
 ## Denver, CO
 
-- **failing** Douglas County News-Press: 21 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **failing** Douglas County News-Press: 22 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Indianapolis, IN
 
-- **failing** Greenfield Daily Reporter: 91 runs in a row (PermissionError: robots.txt disallows this feed)
+- **failing** Greenfield Daily Reporter: 92 runs in a row (PermissionError: robots.txt disallows this feed)
 
 ## Los Angeles, CA
 
-- **silent** Crosstown: newest story 13 days old
-- **silent** Knock LA: newest story 11 days old
-- **silent** Irvine Standard: newest story 13 days old
-
-## Louisville, KY
-
-- **failing** The News and Tribune (Jeffersonville): 12 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **silent** Crosstown: newest story 14 days old
+- **silent** Knock LA: newest story 12 days old
+- **silent** Irvine Standard: newest story 14 days old
 
 ## Minneapolis–St. Paul, MN
 
-- **failing** Stillwater Gazette: 3 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
-- **failing** Hudson Star-Observer: 5 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
-
-## Nashville, TN
-
-- **silent** Murfreesboro Pulse: newest story 26 days old
+- **failing** Stillwater Gazette: 4 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## New York, NY
 
-- **silent** Brooklyn Reporter: newest story 18 days old
+- **silent** Brooklyn Reporter: newest story 19 days old
 - **no stories yet** Queens Post
 - **no stories yet** Astoria Post
 - **no stories yet** Norwood News
-- **failing** Long Island Business News: 42 runs in a row (HTTPError: HTTP Error 403: Forbidden)
+- **failing** Long Island Business News: 43 runs in a row (HTTPError: HTTP Error 403: Forbidden)
 
 ## Oklahoma City, OK
 
-- **silent** The City Sentinel: newest story 11 days old
-- **failing** The Journal Record: 42 runs in a row (HTTPError: HTTP Error 403: Forbidden)
+- **failing** The City Sentinel: 3 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **failing** The Journal Record: 43 runs in a row (HTTPError: HTTP Error 403: Forbidden)
 
 ## Orlando, FL
 
-- **failing** Florida Courier Orlando: 35 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **failing** Florida Courier Orlando: 36 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Pittsburgh, PA
 
-- **silent** Pittsburgh Post-Gazette: newest story 15 days old
+- **silent** Pittsburgh Post-Gazette: newest story 16 days old
 
 ## Portland, OR
 
-- **silent** Portland Observer: newest story 13 days old
-- **silent** BikePortland: newest story 19 days old
+- **silent** Portland Observer: newest story 14 days old
+- **silent** BikePortland: newest story 20 days old
 
 ## Providence, RI
 
 - **no stories yet** The Public's Radio
-- **failing** Valley Breeze: 3 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
-- **failing** The Sun Chronicle (Attleboro): 7 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **failing** The Sun Chronicle (Attleboro): 8 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Riverside–San Bernardino, CA
 
-- **failing** Big Bear Grizzly: 11 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **failing** Big Bear Grizzly: 12 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **failing** Mountain News: 3 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## St. Louis, MO
 
@@ -108,9 +101,9 @@ Active feeds: 679 · link-only: 303 · paused: 1
 
 ## Tampa–St. Petersburg, FL
 
-- **silent** La Gaceta: newest story 22 days old
+- **silent** La Gaceta: newest story 23 days old
 
 ## Washington, DC
 
-- **failing** Greater Greater Washington: 58 runs in a row (HTTPError: HTTP Error 403: Forbidden)
-- **failing** Frederick News-Post: 3 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **failing** Greater Greater Washington: 59 runs in a row (HTTPError: HTTP Error 403: Forbidden)
+- **failing** Frederick News-Post: 4 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)

@@ -1,11 +1,780 @@
 {
-  "generated_at": "2026-12-02T15:53:13Z",
+  "generated_at": "2026-12-03T12:44:27Z",
   "name": "Philadelphia, PA",
   "areas": [
     "Philadelphia",
     "Region-wide"
   ],
   "articles": [
+    {
+      "headline": "What the incoming Congress could mean for the data center industry",
+      "link": "https://technical.ly/civics/data-center-energy-demands-drive-bipartisan-regulatory-push/",
+      "published": "2026-12-03T11:45:00Z",
+      "source": "Technical.ly Philly",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Why a life sciences exec traded a 20-year big pharma career to build his own startup",
+      "link": "https://technical.ly/entrepreneurship/liv-process-founder-michael-mcintyre-how-i-got-here/",
+      "published": "2026-12-03T11:30:00Z",
+      "source": "Technical.ly Philly",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Health"
+    },
+    {
+      "headline": "With Penn athletes as early clients, URacquet Shop is betting on West Philly’s growing tennis scene",
+      "link": "https://technical.ly/entrepreneurship/uracquet-shop-west-philly-tennis-retail-stringing/",
+      "published": "2026-12-03T11:15:00Z",
+      "source": "Technical.ly Philly",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "NSA calls for encryption update after AI security risk discoveries",
+      "link": "https://phl17.com/nmw/nsa-calls-for-encryption-update-after-ai-security-risk-discoveries/",
+      "published": "2026-12-03T11:08:44Z",
+      "source": "PHL17",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:45Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Holiday family fun, Philly Cheese Fest, Yo-Yo Ma and Will Downing in this week’s ‘Things to Do’",
+      "link": "https://whyy.org/articles/things-to-do-december-2026-weekend-1/",
+      "published": "2026-12-03T11:00:45Z",
+      "source": "WHYY",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Ideas We Should Steal Festival 2026: Essential Reading",
+      "link": "https://thephiladelphiacitizen.org/ideas-we-should-steal-festival-books/?utm_source=rss&utm_medium=rss&utm_campaign=ideas-we-should-steal-festival-books",
+      "published": "2026-12-03T11:00:02Z",
+      "source": "Philadelphia Citizen",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:42Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Looking for a unique gift this holiday season? Try these Philly books",
+      "link": "https://billypenn.com/2026/12/03/philly-books-holiday-gift-guide/",
+      "published": "2026-12-03T11:00:00Z",
+      "source": "Billy Penn at WHYY",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "How Maryland lawmakers plan to balance tight budgets while backing the tech economy",
+      "link": "https://technical.ly/civics/state-officials-navigate-fiscal-limits-and-housing-crisis-at-tedco-expo/",
+      "published": "2026-12-03T11:00:00Z",
+      "source": "Technical.ly Philly",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Ideas We Should Steal Festival 2026: Dr. Mona Hanna’s RxKids",
+      "link": "https://thephiladelphiacitizen.org/ideas-we-should-steal-festival-2026-dr-mona-hannas-rxkids/?utm_source=rss&utm_medium=rss&utm_campaign=ideas-we-should-steal-festival-2026-dr-mona-hannas-rxkids",
+      "published": "2026-12-03T10:50:30Z",
+      "source": "Philadelphia Citizen",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:42Z",
+      "category": "Health"
+    },
+    {
+      "headline": "Ideas We Should Steal 2026: Finding Hope In a … Phone Booth?",
+      "link": "https://thephiladelphiacitizen.org/ideas-we-should-steal-2026-hope-booth/?utm_source=rss&utm_medium=rss&utm_campaign=ideas-we-should-steal-2026-hope-booth",
+      "published": "2026-12-03T10:45:00Z",
+      "source": "Philadelphia Citizen",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:42Z",
+      "category": "Health"
+    },
+    {
+      "headline": "Is Philadelphia really done burning its trash? Here’s what to know",
+      "link": "https://whyy.org/articles/philadelphia-trash-incineration-landfilling-city-council-chester/",
+      "published": "2026-12-03T10:30:25Z",
+      "source": "WHYY",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "A lightning-fast look into Philly’s weather history",
+      "link": "https://billypenn.com/2026/12/03/52-weeks-firsts-first-weather-bureau-franklin-institute/",
+      "published": "2026-12-03T10:00:00Z",
+      "source": "Billy Penn at WHYY",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "‘Would y’all eat this?’: Philadelphia high school students and Councilmember Anthony Phillips push for better school lunches",
+      "link": "https://whyy.org/articles/philadelphia-school-lunches-improvement/",
+      "published": "2026-12-03T10:00:00Z",
+      "source": "WHYY",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "Eagles-Cardinals Week 13 injury report, with analysis",
+      "link": "https://www.phillyvoice.com/eagles-cardinals-week-13-injury-report-analysis-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+      "published": "2026-12-03T09:06:37Z",
+      "source": "PhillyVoice",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "The Eagles made a bunch of roster moves",
+      "link": "https://www.phillyvoice.com/eagles-made-bunch-roster-moves-tank-bigsby-cole-wisniewski/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+      "published": "2026-12-03T09:00:33Z",
+      "source": "PhillyVoice",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Community mourns slain Barnegat Township Police Officer Evan Sands",
+      "link": "https://www.nbcphiladelphia.com/news/local/what-we-know-about-slain-barnegat-township-police-officer-evan-sands/4506410/",
+      "published": "2026-12-03T07:40:59Z",
+      "source": "NBC10 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:47Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Penn Medicine implements masking mandate as flu, COVID cases rise",
+      "link": "https://www.nbcphiladelphia.com/news/local/penn-medicine-implements-masking-mandate-as-flu-covid-cases-rise/4506638/",
+      "published": "2026-12-03T07:40:59Z",
+      "source": "NBC10 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:47Z",
+      "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "Firefighters respond to apartment fire at the Jersey Shore",
+      "link": "https://www.nbcphiladelphia.com/news/local/apartment-fire-atlantic-city-new-jersey-wednesday/4506560/",
+      "published": "2026-12-03T07:40:59Z",
+      "source": "NBC10 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:47Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Pa. withdraws charges against alleged ringleader in Penn State drug scandal",
+      "link": "https://www.nbcphiladelphia.com/news/local/state-charges-withdrawn-penn-state-cocaine-scandal-agostino-abbatiello-pennsylvania/4506486/",
+      "published": "2026-12-03T07:40:59Z",
+      "source": "NBC10 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:47Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Philly lawmaker seeks stronger child welfare protections after girl's death",
+      "link": "https://www.nbcphiladelphia.com/news/local/philadelphia-lawmaker-seeks-stronger-child-welfare-protections-malayshia-allford/4506094/",
+      "published": "2026-12-03T07:40:59Z",
+      "source": "NBC10 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:47Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "7 arrested for illegally selling weed inside NJ stores without proper licenses",
+      "link": "https://www.nbcphiladelphia.com/news/local/illegal-weed-sales-inside-stores-arrests-burlington-county-new-jersey/4506405/",
+      "published": "2026-12-03T07:40:59Z",
+      "source": "NBC10 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:47Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Timeline of NJ shootings that left 2 children, officer and gunman dead",
+      "link": "https://www.nbcphiladelphia.com/news/local/timeline-of-nj-shootings-that-left-2-children-officer-and-gunman-dead/4506271/",
+      "published": "2026-12-03T07:40:59Z",
+      "source": "NBC10 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:47Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Nick Reiner plans to sue psychiatrist, alleging medical care led to parents' killing",
+      "link": "https://www.nbcphiladelphia.com/entertainment/entertainment-news/nick-reiner-plans-to-sue-psychiatrist-alleging-medical-care-led-to-parents-killing/4506652/",
+      "published": "2026-12-03T07:40:59Z",
+      "source": "NBC10 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:47Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Lawsuit: Business failed to screen workers in deadly Pa. home invasion",
+      "link": "https://www.nbcphiladelphia.com/news/local/lawsuit-business-failed-to-screen-workers-in-deadly-pennsylvania-home-invasion/4506482/",
+      "published": "2026-12-03T07:40:59Z",
+      "source": "NBC10 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:47Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Police seek man who posed as electric company worker in New Jersey burglary",
+      "link": "https://www.nbcphiladelphia.com/news/local/police-seek-man-posed-electric-company-worker-burglary-new-jersey/4506313/",
+      "published": "2026-12-03T07:40:59Z",
+      "source": "NBC10 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:47Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "SUV filled with Christmas gifts stolen from Philadelphia mother of four",
+      "link": "https://www.nbcphiladelphia.com/news/local/suv-christmas-gifts-stolen-philadelphia-mother/4506288/",
+      "published": "2026-12-03T07:40:59Z",
+      "source": "NBC10 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:47Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "THC-infused drinks could soon disappear from liquor store shelves. Here's why",
+      "link": "https://www.nbcphiladelphia.com/news/local/when-will-federal-ban-thc-drinks-removed-from-liquor-stores/4506372/",
+      "published": "2026-12-03T07:40:59Z",
+      "source": "NBC10 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:47Z",
+      "category": "Business",
+      "local": true
+    },
+    {
+      "headline": "Delaware County man accused of killing Penn Wood High School student arrested",
+      "link": "https://www.nbcphiladelphia.com/news/local/delaware-county-man-accused-of-killing-penn-wood-high-school-student-arrested/4506402/",
+      "published": "2026-12-03T07:40:59Z",
+      "source": "NBC10 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:47Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Man allegedly set Philadelphia home on fire over ex-girlfriend's relationship",
+      "link": "https://www.nbcphiladelphia.com/news/local/man-allegedly-set-philadelphia-home-on-fire-over-ex-girlfriends-relationship/4506274/",
+      "published": "2026-12-03T07:40:59Z",
+      "source": "NBC10 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:47Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Measles cases continue to climb across Pennsylvania. Here are the latest numbers",
+      "link": "https://www.nbcphiladelphia.com/news/local/measles-cases-continue-to-climb-across-pennsylvania-here-are-the-latest-numbers/4506250/",
+      "published": "2026-12-03T07:40:59Z",
+      "source": "NBC10 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:47Z",
+      "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "Delaware to invest $1.4M to boost access to affordable, healthy food",
+      "link": "https://www.nbcphiladelphia.com/news/local/delaware-to-invest-1-4m-to-boost-access-to-affordable-healthy-food/4506224/",
+      "published": "2026-12-03T07:40:59Z",
+      "source": "NBC10 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:47Z",
+      "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "Joe Milton named NFC Offensive Player of the Week after Dallas masterpiece",
+      "link": "https://www.nbcphiladelphia.com/news/local/joe-milton-nfc-offensive-player-of-the-week-eagles-cowboys/4506215/",
+      "published": "2026-12-03T07:40:59Z",
+      "source": "NBC10 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:47Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Flyers send rookie Knuble to struggling Phantoms",
+      "link": "https://www.nbcphiladelphia.com/news/sports/nhl/philadelphia-flyers/flyers-send-rookie-cole-knuble-to-struggling-phantoms/4506089/",
+      "published": "2026-12-03T07:40:59Z",
+      "source": "NBC10 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:47Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Down five players, Sixers dominate Nuggets behind brilliant backcourt",
+      "link": "https://www.phillyvoice.com/sixers-news-analysis-76ers-nuggets-tyrese-maxey-vj-edgecombe-nick-nurse-tacko-fall-justin-edwards/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+      "published": "2026-12-03T03:52:58Z",
+      "source": "PhillyVoice",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Amtrak shows off its new Airo trains for Northeast Regional line that offer more comfort and amenities",
+      "link": "https://www.phillyvoice.com/amtrak-aero-trains-philly-northeast-corridor-photos-preview/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+      "published": "2026-12-03T03:09:37Z",
+      "source": "PhillyVoice",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Philadelphia 76ers win 119-103 against the Denver Nuggets",
+      "link": "https://phl17.com/sports/philadelphia-76ers/philadelphia-76ers-win-119-103-against-the-denver-nuggets/",
+      "published": "2026-12-03T02:20:27Z",
+      "source": "PHL17",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:45Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Trump administration proposes major changes to school lunches: What to know",
+      "link": "https://www.fox29.com/news/trump-administration-proposes-major-changes-school-lunches",
+      "published": "2026-12-03T02:03:22Z",
+      "source": "FOX 29 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:42Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "Alice Huang asked Jensen Huang for job at Nvidia, says counsel",
+      "link": "https://phl17.com/nmw/alice-huang-asked-jensen-huang-for-job-at-nvidia-says-counsel/",
+      "published": "2026-12-03T01:53:07Z",
+      "source": "PHL17",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:45Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "South Philadelphia’s Furness High School will tap the sun for energy next year",
+      "link": "https://whyy.org/articles/solar-energy-furness-high-school/",
+      "published": "2026-12-03T01:11:06Z",
+      "source": "WHYY",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "The detention of a Princeton doctoral student highlights the Trump administration’s changes to immigration courts",
+      "link": "https://whyy.org/articles/princeton-doctoral-student-ice-detention-trump-administration/",
+      "published": "2026-12-03T00:46:45Z",
+      "source": "WHYY",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "BSR Holiday Round Up: December2-December 9",
+      "link": "https://www.broadstreetreview.com/previews/bsr-holiday-round-up-december2-december-9",
+      "published": "2026-12-03T00:17:00Z",
+      "source": "Broad Street Review",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:45Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Survey: Civic leaders consider Christmas trees the least religious way to represent the season",
+      "link": "https://www.fox29.com/news/survey-christmas-trees-least-religious-way-represent-season",
+      "published": "2026-12-02T23:54:35Z",
+      "source": "FOX 29 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:42Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Suspect arrested in western Pa. in fatal shooting of Lansdowne high schooler",
+      "link": "https://www.fox29.com/news/suspect-arrested-western-pa-fatal-shooting-lansdowne-high-schooler",
+      "published": "2026-12-02T23:05:48Z",
+      "source": "FOX 29 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:42Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Philly park groups press City Council for dedicated funding",
+      "link": "https://billypenn.com/2026/12/02/philly-parks-and-recreation-funding-city-council-hearing/",
+      "published": "2026-12-02T23:00:00Z",
+      "source": "Billy Penn at WHYY",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Former N.J. home of Alice Paul, who helped win women's right to vote, is being listed for $1.3 million",
+      "link": "https://www.phillyvoice.com/alice-paul-home-moorestown-nj-suffragette/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+      "published": "2026-12-02T22:54:43Z",
+      "source": "PhillyVoice",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Development & Housing"
+    },
+    {
+      "headline": "Study recommends limited development along Sussex County’s Route 9 despite anticipated growth",
+      "link": "https://whyy.org/articles/sussex-county-delaware-route-9-development-study/",
+      "published": "2026-12-02T22:51:07Z",
+      "source": "WHYY",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Development & Housing",
+      "local": true
+    },
+    {
+      "headline": "Delaware County man wanted for murder of high school student arrested",
+      "link": "https://phl17.com/phl17-news/delaware-county-man-wanted-for-murder-of-high-school-student-arrested/",
+      "published": "2026-12-02T22:48:15Z",
+      "source": "PHL17",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:45Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Spotify Wrapped 2026 is out. Here's what Philly has been listening to this year",
+      "link": "https://www.phillyvoice.com/spotify-wrapped-philadelphia-2026-drake-bad-bunny/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+      "published": "2026-12-02T22:37:04Z",
+      "source": "PhillyVoice",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Loco Pez's weekly $1 taco special, one of the best deals in the city for 15 years, is getting a price adjustment",
+      "link": "https://www.phillyvoice.com/loco-pez-dollar-taco-2027-rising-costs/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+      "published": "2026-12-02T22:35:59Z",
+      "source": "PhillyVoice",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Pa. AG drops state charges against alleged Penn State frat drug ring leader",
+      "link": "https://www.fox29.com/news/pa-ag-drops-state-charges-against-alleged-penn-state-frat-drug-ring-leader",
+      "published": "2026-12-02T22:08:35Z",
+      "source": "FOX 29 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:42Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Man charged with arson, attempted murder for West Philadelphia rowhome fire on Thanksgiving weekend",
+      "link": "https://www.fox29.com/news/man-charged-arson-attempted-murder-west-philadelphia-rowhome-fire-thanksgiving-weekend",
+      "published": "2026-12-02T22:01:08Z",
+      "source": "FOX 29 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:42Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Man faces attempted murder charges, held on $3 million bail for arson in West Philadelphia",
+      "link": "https://phl17.com/phl17-news/man-faces-attempted-murder-charges-held-on-3-million-bail-for-arson-in-west-philadelphia/",
+      "published": "2026-12-02T21:56:48Z",
+      "source": "PHL17",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:45Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Gen Z’s wish list for Philadelphia: Better pay, diverse industries and room to grow",
+      "link": "https://whyy.org/articles/philadelphia-gen-z-residents/",
+      "published": "2026-12-02T21:39:00Z",
+      "source": "WHYY",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "21-year-old who fatally shot knife-wielding man near Christmas Village won't be charged",
+      "link": "https://www.phillyvoice.com/fatal-shooting-christmas-village-no-charges/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+      "published": "2026-12-02T21:11:58Z",
+      "source": "PhillyVoice",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Former Eagles running back Jay Ajayi will meet fans in Plymouth Meeting this weekend",
+      "link": "https://www.phillyvoice.com/jay-ajayi-meet-and-greet-plymouth-meeting-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+      "published": "2026-12-02T21:04:50Z",
+      "source": "PhillyVoice",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Autistic teens are more likely to have problematic gaming behaviors, study finds",
+      "link": "https://www.phillyvoice.com/video-games-autism-teens-media-addiction/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+      "published": "2026-12-02T20:54:44Z",
+      "source": "PhillyVoice",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Health"
+    },
+    {
+      "headline": "What It Takes to Dress The Nutcracker",
+      "link": "https://www.phillymag.com/life-style/2026/12/02/philadelphia-ballet-nutcracker-costumes/",
+      "published": "2026-12-02T20:45:39Z",
+      "source": "Philadelphia Magazine",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:41Z",
+      "category": "Other"
+    },
+    {
+      "headline": "WHYY’s Studio 2 Presents: ‘Year in Review 2026’ Quiz Show and Holiday Party",
+      "link": "https://whyy.org/calendar/whyys-studio-2-presents-year-in-review-2026-quiz-show-and-holiday-party/",
+      "published": "2026-12-02T20:34:07Z",
+      "source": "WHYY",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Dollar Taco at Loco Pez is dead for 2027",
+      "link": "https://billypenn.com/2026/12/02/loco-pez-dollar-taco-doubles-price/",
+      "published": "2026-12-02T19:57:39Z",
+      "source": "Billy Penn at WHYY",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "From Jalen Hurts to 'Ringworm', here are the most memorable 'Abbott Elementary' guest stars and episodes",
+      "link": "https://www.phillyvoice.com/abbott-elementary-100th-episode-best-moments-guest-stars/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+      "published": "2026-12-02T19:30:49Z",
+      "source": "PhillyVoice",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Ride a train to cut down your own Christmas tree in Chester County",
+      "link": "https://www.phillyvoice.com/west-chester-railroad-christmas-tree-train-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+      "published": "2026-12-02T19:23:27Z",
+      "source": "PhillyVoice",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "LeBron James credits 'dear friend' Warren Buffett with helping him 'create something that can last beyond myself'",
+      "link": "https://www.phillyvoice.com/lebron-james-mourns-warren-buffett-friends/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+      "published": "2026-12-02T19:18:48Z",
+      "source": "PhillyVoice",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Pennsylvania measles outbreak reaches 1,771 cases across 46 counties with 64 new infections",
+      "link": "https://www.fox29.com/news/pennsylvania-measles-outbreak-reaches-1771-cases-across-46-counties-64-new-infections",
+      "published": "2026-12-02T19:14:57Z",
+      "source": "FOX 29 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:42Z",
+      "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "WHYY Newscast for Wednesday 2:00 p.m.",
+      "link": "https://whyy.org/episodes/whyy-newscast-for-wednesday-200-p-m/",
+      "published": "2026-12-02T19:00:40Z",
+      "source": "WHYY",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Ask Dr. Mike: Should I Be Taking Hormones?",
+      "link": "https://www.phillymag.com/be-well-philly/2026/12/02/should-i-take-hormones/",
+      "published": "2026-12-02T18:55:24Z",
+      "source": "Philadelphia Magazine",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:41Z",
+      "category": "Other"
+    },
+    {
+      "headline": "It’s Not So Easy Keeping Up With Ellen Yin",
+      "link": "https://www.phillymag.com/restaurants/2026/12/02/ellen-yin-fork-owner/",
+      "published": "2026-12-02T18:47:45Z",
+      "source": "Philadelphia Magazine",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:41Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Sixers' Nick Nurse named NBA Eastern Conference Coach of the Month",
+      "link": "https://www.phillyvoice.com/sixers-head-coach-nick-nurse-named-nba-eastern-conference-coach-month-76ers-news-analysis/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+      "published": "2026-12-02T18:35:32Z",
+      "source": "PhillyVoice",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Holiday Punk Rock Flea Market will bring 150 vendors a day to 23rd Street Armory Dec. 11–13",
+      "link": "https://www.phillyvoice.com/holiday-punk-rock-flea-market-philadelphia-december-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+      "published": "2026-12-02T18:25:15Z",
+      "source": "PhillyVoice",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Full injury reports for Sixers-Nuggets on Wednesday",
+      "link": "https://www.phillyvoice.com/sixers-vs-nuggets-injury-report-lebron-james-status-joel-embiid-vs-jokic-jaylen-brown-nuggets-nick-nurse-nba-rumors/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+      "published": "2026-12-02T18:06:26Z",
+      "source": "PhillyVoice",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Kenyatta Johnson pulls proposed tax on TV, print and digital ads from City Council consideration",
+      "link": "https://www.phillyvoice.com/advertising-tax-bill-withdrawn-philadelphia-city-council/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+      "published": "2026-12-02T17:53:16Z",
+      "source": "PhillyVoice",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "I Play Rocky, Part 2",
+      "link": "https://whyy.org/episodes/i-play-rocky-part-2/",
+      "published": "2026-12-02T17:47:41Z",
+      "source": "WHYY",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Barnegat officer killed in shooting remembered as loving husband, father of 2",
+      "link": "https://www.fox29.com/news/barnegat-police-officer-killed-shooting-rampage-remembered-loving-husband-father-2",
+      "published": "2026-12-02T17:22:27Z",
+      "source": "FOX 29 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:42Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Santa will arrive by helicopter at SantaFest in West Chester",
+      "link": "https://www.phillyvoice.com/santafest-santa-helicopter-museum-west-chester-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+      "published": "2026-12-02T17:10:11Z",
+      "source": "PhillyVoice",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Education"
+    },
+    {
+      "headline": "Despite affordability concerns, holiday shoppers are spending big",
+      "link": "https://whyy.org/episodes/black-friday-shopping-personal-finance/",
+      "published": "2026-12-02T17:00:24Z",
+      "source": "WHYY",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Grants up to $250k are coming for energy grid innovation in Western PA and West Virginia",
+      "link": "https://technical.ly/entrepreneurship/reti-consortium-energy-grid-grants-pa-wv/",
+      "published": "2026-12-02T16:45:00Z",
+      "source": "Technical.ly Philly",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Business"
+    },
+    {
+      "headline": "Philly City Council’s proposed 7% advertising tax withdrawn following backlash",
+      "link": "https://billypenn.com/2026/12/02/philadelphia-advertising-tax-bill-withdrawn-city-council/",
+      "published": "2026-12-02T16:39:36Z",
+      "source": "Billy Penn at WHYY",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "New Jersey officer killed in shooting remembered as devoted husband, father",
+      "link": "https://phl17.com/phl17-news/new-jersey-officer-killed-in-shooting-remembered-as-devoted-husband-father/",
+      "published": "2026-12-02T16:24:25Z",
+      "source": "PHL17",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:45Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Mailbag: Is there any value in the Eagles winning games now vs. having a better draft position",
+      "link": "https://www.phillyvoice.com/mailbag-is-there-any-value-eagles-winning-games-now-vs-having-better-draft-position/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+      "published": "2026-12-02T16:22:00Z",
+      "source": "PhillyVoice",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Richland Township police report early morning thefts from multiple cars",
+      "link": "https://www.fox29.com/news/richland-township-police-report-early-morning-thefts-from-multiple-cars",
+      "published": "2026-12-02T16:21:25Z",
+      "source": "FOX 29 Philadelphia",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:42Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Philadelphia City Council withdraws proposal to impose a 7% tax on all advertising in the city",
+      "link": "https://whyy.org/articles/philadelphia-advertising-tax-media-city-council/",
+      "published": "2026-12-02T16:19:29Z",
+      "source": "WHYY",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Government & Politics",
+      "local": true
+    },
     {
       "headline": "WHYY News continues reporting and community engagement initiative in support of underserved aging populations",
       "link": "https://whyy.org/articles/growing-golden-aging-population-sarah-ralston-foundation/",
@@ -1837,6 +2606,16 @@
       "area": "Philadelphia",
       "fetched_at": "2026-11-30T23:28:56Z",
       "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Philly weekly events calendar: November 30 to December 6",
+      "link": "https://billypenn.com/2026/11/30/philly-weekly-events-calendar-november-30-to-december-6/",
+      "published": "2026-11-30T19:00:00Z",
+      "source": "Billy Penn at WHYY",
+      "area": "Philadelphia",
+      "fetched_at": "2026-12-03T12:41:40Z",
+      "category": "Food & Events",
       "local": true
     },
     {
@@ -10081,858 +10860,6 @@
       "area": "Philadelphia",
       "fetched_at": "2026-11-19T19:02:49Z",
       "category": "Health",
-      "local": true
-    },
-    {
-      "headline": "Suspects flee into Cooper River after early morning car crash",
-      "link": "https://www.fox29.com/news/suspect-flee-cooper-river-after-early-morning-car-crash",
-      "published": "2026-11-19T12:40:36Z",
-      "source": "FOX 29 Philadelphia",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:51Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Mother asks Philadelphia for help finding son wanted in abduction, shooting",
-      "link": "https://phl17.com/phl17-news/mother-asks-philadelphia-for-help-finding-son-wanted-in-abduction-shooting/",
-      "published": "2026-11-19T12:02:40Z",
-      "source": "PHL17",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:54Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "WHYY hosts pop-up newsroom and foster care resource fair in Philadelphia",
-      "link": "https://whyy.org/articles/pop-up-newsroom-foster-care/",
-      "published": "2026-11-19T12:00:29Z",
-      "source": "WHYY",
-      "area": "Region-wide",
-      "fetched_at": "2026-11-19T19:02:49Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Delaware wants to test AI run companies. Here’s how it would work.",
-      "link": "https://technical.ly/civics/delaware-ai-companies-proposed-law-explainer/",
-      "published": "2026-11-19T11:45:00Z",
-      "source": "Technical.ly Philly",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:50Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Germantown neighbors are fighting to save a century-old Philadelphia church from demolition",
-      "link": "https://whyy.org/articles/germantown-catholic-church-save-demolition/",
-      "published": "2026-11-19T11:30:18Z",
-      "source": "WHYY",
-      "area": "Region-wide",
-      "fetched_at": "2026-11-19T19:02:49Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "This Fargo startup is growing millions of microbes to help houseplants thrive",
-      "link": "https://technical.ly/entrepreneurship/dirt-dive-startup-protozoa-helps-houseplants/",
-      "published": "2026-11-19T11:30:00Z",
-      "source": "Technical.ly Philly",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:50Z",
-      "category": "Business"
-    },
-    {
-      "headline": "Poppins raises $2M to bring its AI parenting platform to all 50 states",
-      "link": "https://technical.ly/entrepreneurship/poppins-raises-2m-to-expand-ai-parenting-platform-philadelphia-money-moves/",
-      "published": "2026-11-19T11:15:00Z",
-      "source": "Technical.ly Philly",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:50Z",
-      "category": "Business"
-    },
-    {
-      "headline": "Was buying Thanksgiving dinner in Philadelphia cheaper 50 years ago? Not when you account for inflation",
-      "link": "https://whyy.org/articles/thanksgiving-dinner-prices-inflation/",
-      "published": "2026-11-19T11:00:04Z",
-      "source": "WHYY",
-      "area": "Region-wide",
-      "fetched_at": "2026-11-19T19:02:49Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Free trials in Pittsburgh show the promise — and the wear and tear — of tabletop screens at local bars",
-      "link": "https://technical.ly/entrepreneurship/plug-in-promotions-tests-digital-table-tents-pittsburgh-bars/",
-      "published": "2026-11-19T11:00:00Z",
-      "source": "Technical.ly Philly",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:50Z",
-      "category": "Business"
-    },
-    {
-      "headline": "Xavier Taylor, an NJ boy hit by a baseball in May, has died, his family says",
-      "link": "https://www.nbcphiladelphia.com/news/local/xavier-taylor-a-nj-boy-hit-by-a-baseball-in-may-has-died-his-family-says/4499740/",
-      "published": "2026-11-19T10:59:04Z",
-      "source": "NBC10 Philadelphia",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:52Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Thieves steal $30K in meat from truck in Northeast Philly",
-      "link": "https://www.nbcphiladelphia.com/news/local/thieves-steal-30k-in-meat-from-truck-in-northeast-philly/4500037/",
-      "published": "2026-11-19T10:59:04Z",
-      "source": "NBC10 Philadelphia",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:52Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "3 arrested after woman carjacked at gunpoint in Northeast Philly ACME lot",
-      "link": "https://www.nbcphiladelphia.com/news/local/three-arrested-after-woman-carjacked-at-gunpoint-in-northeast-philadelphia-acme-lot/4500067/",
-      "published": "2026-11-19T10:59:04Z",
-      "source": "NBC10 Philadelphia",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:52Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Network connection restored for Wilmington buildings after outage",
-      "link": "https://www.nbcphiladelphia.com/news/local/network-outage-impacts-government-buildings-in-wilmington-delaware/4499958/",
-      "published": "2026-11-19T10:59:04Z",
-      "source": "NBC10 Philadelphia",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:52Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "After days of sunshine, storm to hit Philly region on Sunday",
-      "link": "https://www.nbcphiladelphia.com/weather/stories-weather/watching-a-late-weekend-storm/4500022/",
-      "published": "2026-11-19T10:59:04Z",
-      "source": "NBC10 Philadelphia",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:52Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "Cheltenham police search for armed suspects after drive-up ATM robbery",
-      "link": "https://www.nbcphiladelphia.com/news/local/cheltenham-police-search-armed-suspects-in-drive-up-atm-robbery/4499939/",
-      "published": "2026-11-19T10:59:04Z",
-      "source": "NBC10 Philadelphia",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:52Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "At least 10 shots fired during road rage incident in Cheltenham Township",
-      "link": "https://www.nbcphiladelphia.com/news/local/shooting-under-investigation-in-cheltenham-township/4499711/",
-      "published": "2026-11-19T10:59:04Z",
-      "source": "NBC10 Philadelphia",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:52Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Hershey's is selling chocolate bars for 5 cents — but only for 1 day",
-      "link": "https://www.nbcphiladelphia.com/entertainment/the-scene/hersheys-selling-chocolate-bars-5-cents-movie/4499919/",
-      "published": "2026-11-19T10:59:04Z",
-      "source": "NBC10 Philadelphia",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:52Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Police detain man believed to have jumped into river after Camden crash",
-      "link": "https://www.nbcphiladelphia.com/news/local/police-detain-man-believed-jump-into-cooper-river-after-camden-crash/4499839/",
-      "published": "2026-11-19T10:59:04Z",
-      "source": "NBC10 Philadelphia",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:52Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "City Council to vote on renaming street after slain Philly police officer",
-      "link": "https://www.nbcphiladelphia.com/news/local/city-council-to-vote-on-renaming-street-after-slain-philly-police-officer/4499845/",
-      "published": "2026-11-19T10:59:04Z",
-      "source": "NBC10 Philadelphia",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:52Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Eating beans every day is healthy — If you keep these 3 things in mind, dietitian says",
-      "link": "https://www.nbcphiladelphia.com/news/health/eating-beans-every-day-healthy-keep-these-things-in-mind/4499820/",
-      "published": "2026-11-19T10:59:04Z",
-      "source": "NBC10 Philadelphia",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:52Z",
-      "category": "Health",
-      "local": true
-    },
-    {
-      "headline": "Police warn South Jersey businesses after fake $20 bills used at Wawa",
-      "link": "https://www.nbcphiladelphia.com/news/local/warning-fake-bills-used-a-wawa-stores-new-jersey/4499712/",
-      "published": "2026-11-19T10:59:04Z",
-      "source": "NBC10 Philadelphia",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:52Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "With prices rising, here's how to get food assistance for Thanksgiving dinner",
-      "link": "https://www.nbcphiladelphia.com/news/local/with-prices-rising-heres-how-to-get-food-assistance-for-thanksgiving-dinner/4499650/",
-      "published": "2026-11-19T10:59:04Z",
-      "source": "NBC10 Philadelphia",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:52Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Observations after Sixers come back for strong shorthanded victory",
-      "link": "https://www.nbcphiladelphia.com/nba/philadelphia-76ers/sixers-vs-magic-analysis-vj-edgecombe-joel-embiid-tacko-fall/4499726/",
-      "published": "2026-11-19T10:59:04Z",
-      "source": "NBC10 Philadelphia",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:52Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "How to Really Run a City: The Rent Eats First",
-      "link": "https://thephiladelphiacitizen.org/how-to-really-run-a-city-todd-gloria-san-diego/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-really-run-a-city-todd-gloria-san-diego",
-      "published": "2026-11-19T10:45:12Z",
-      "source": "Philadelphia Citizen",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:52Z",
-      "category": "Development & Housing"
-    },
-    {
-      "headline": "Democrats are in charge in Harrisburg, but marijuana legalization is still uncertain",
-      "link": "https://whyy.org/articles/pennsylvania-marijuana-legalization-democrats-shapiro/",
-      "published": "2026-11-19T10:30:55Z",
-      "source": "WHYY",
-      "area": "Region-wide",
-      "fetched_at": "2026-11-19T19:02:49Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Temple committee takes a hard look at the university’s handling of sexual assault",
-      "link": "https://whyy.org/articles/temple-university-sexual-assault-committee/",
-      "published": "2026-11-19T10:00:34Z",
-      "source": "WHYY",
-      "area": "Region-wide",
-      "fetched_at": "2026-11-19T19:02:49Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "There's still time to donate to these Philly food drives for Thanksgiving meals",
-      "link": "https://www.phillyvoice.com/philly-food-drives-thanksgiving-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-      "published": "2026-11-19T10:00:00Z",
-      "source": "PhillyVoice",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:50Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Philadelphia waste contractor Reworld misled regulators, former employee claims during City Council hearing",
-      "link": "https://whyy.org/articles/philadelphia-waste-contractor-reworld-misled-regulators-former-employee-claims/",
-      "published": "2026-11-19T09:30:21Z",
-      "source": "WHYY",
-      "area": "Region-wide",
-      "fetched_at": "2026-11-19T19:02:49Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Philadelphia Marathon Weekend, early holiday celebrations, Sombr and Low Cut Connie in this week’s ‘Things to Do’",
-      "link": "https://whyy.org/articles/things-to-do-november-2026-weekend-3/",
-      "published": "2026-11-19T09:00:29Z",
-      "source": "WHYY",
-      "area": "Region-wide",
-      "fetched_at": "2026-11-19T19:02:49Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Young adults have no memory of AIDS at its worst – they’re still at risk of infection, even when HIV doesn’t feel like a threat",
-      "link": "https://www.phillyvoice.com/aids-epidemic-memory-young-americans-risk/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-      "published": "2026-11-19T03:58:19Z",
-      "source": "PhillyVoice",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:50Z",
-      "category": "Health"
-    },
-    {
-      "headline": "What is the latest on the Cornell fraternity rape case? Here's where things stand",
-      "link": "https://www.fox29.com/news/what-is-latest-cornell-fraternity-rape-case-heres-where-things-stand",
-      "published": "2026-11-19T02:57:47Z",
-      "source": "FOX 29 Philadelphia",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:51Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Sixers withstand several key injuries in character comeback win over Magic",
-      "link": "https://www.phillyvoice.com/sixers-news-analysis-76ers-vs-magic-joel-embiid-lebron-james-vj-edgecombe-labaron-philon-jr-nba-scores-tacko-fall/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-      "published": "2026-11-19T02:47:08Z",
-      "source": "PhillyVoice",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:50Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Musk on midterms spending: 'I feel pretty foolish'",
-      "link": "https://phl17.com/nmw/musk-on-midterms-spending-i-feel-pretty-foolish/",
-      "published": "2026-11-19T01:28:08Z",
-      "source": "PHL17",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:04Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Eagles-Steelers Week 11 injury report, with analysis",
-      "link": "https://www.phillyvoice.com/eagles-steelers-week-11-injury-report-analysis/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-      "published": "2026-11-19T00:24:48Z",
-      "source": "PhillyVoice",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:31:59Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Philly City Council’s environment committee votes to stop sending trash to Chester incinerator",
-      "link": "https://www.fox29.com/news/philly-city-councils-environment-committee-votes-stop-sending-trash-chester-incinerator",
-      "published": "2026-11-18T23:33:10Z",
-      "source": "FOX 29 Philadelphia",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:00Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Which states have the best and worst drivers in 2026? See where your state ranks",
-      "link": "https://www.fox29.com/news/which-states-have-best-worst-drivers-2026-see-where-your-state-ranks",
-      "published": "2026-11-18T23:22:45Z",
-      "source": "FOX 29 Philadelphia",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T19:02:51Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Philadelphia City Council committee rejects controversial contract with Reworld incinerator",
-      "link": "https://whyy.org/articles/philadelphia-city-council-committee-rejects-reworld-incinerator-contract/",
-      "published": "2026-11-18T23:21:53Z",
-      "source": "WHYY",
-      "area": "Region-wide",
-      "fetched_at": "2026-11-19T01:31:59Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "DRPA approves $802.7 million capital plan for bridge and PATCO upgrades",
-      "link": "https://www.phillyvoice.com/drpa-bridges-patco-upgrades-2027-capital-program/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-      "published": "2026-11-18T23:16:35Z",
-      "source": "PhillyVoice",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:31:59Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Delaware hospital regulators deny ChristianaCare’s Kent and Sussex ‘microhospital’ applications",
-      "link": "https://whyy.org/articles/delaware-hospital-regulators-deny-christianacare-microhospital-microhospital-applications-kent-sussex/",
-      "published": "2026-11-18T23:03:06Z",
-      "source": "WHYY",
-      "area": "Region-wide",
-      "fetched_at": "2026-11-19T01:31:59Z",
-      "category": "Health",
-      "local": true
-    },
-    {
-      "headline": "Why Rep.-elect Chris Rabb voted against nominating Rep. Hakeem Jeffries to be House speaker",
-      "link": "https://www.phillyvoice.com/chris-rabb-democrats-voted-no-hakeem-jeffries-speaker-house/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-      "published": "2026-11-18T22:59:47Z",
-      "source": "PhillyVoice",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:31:59Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Pa. lawmakers push to double its $7.25 minimum wage. How would that increase impact workers and businesses?",
-      "link": "https://www.phillyvoice.com/minimum-wage-increase-pennsylvania-2027/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-      "published": "2026-11-18T22:58:10Z",
-      "source": "PhillyVoice",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:31:59Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "CMA Awards 2026: Stars walk the red carpet | LIVE",
-      "link": "https://phl17.com/national-news/cma-awards-2026-stars-walk-the-red-carpet-live/",
-      "published": "2026-11-18T22:34:48Z",
-      "source": "PHL17",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:04Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Users report PlayStation issues hours before ‘GTA VI’ drop",
-      "link": "https://phl17.com/nmw/users-report-playstation-issues-hours-before-gta-vi-drop/",
-      "published": "2026-11-18T22:18:56Z",
-      "source": "PHL17",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:04Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "LeBron James sues creators of 'Bron AI,' a sports-betting research app, over AI-generated ad",
-      "link": "https://www.phillyvoice.com/lebron-james-sues-sports-betting-research-app-bron-ai/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-      "published": "2026-11-18T22:10:32Z",
-      "source": "PhillyVoice",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:31:59Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Two U.S. Educators Among Inaugural Recipients of Global Jewish Teacher Award",
-      "link": "https://jewishexponent.com/two-u-s-educators-among-inaugural-recipients-of-global-jewish-teacher-award/",
-      "published": "2026-11-18T22:04:41Z",
-      "source": "Philadelphia Jewish Exponent",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:05Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Philadelphia lands in the top 10 of WalletHub's Most Sinful Cities in America study",
-      "link": "https://phl17.com/phl17-news/philadelphia-lands-in-the-top-10-of-wallethubs-most-sinful-cities-in-america-study/",
-      "published": "2026-11-18T21:53:48Z",
-      "source": "PHL17",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:04Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Your BSR Weekly roundup: November 18-24",
-      "link": "https://www.broadstreetreview.com/previews/your-bsr-weekly-roundup-november-18-24",
-      "published": "2026-11-18T21:48:00Z",
-      "source": "Broad Street Review",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:03Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Young adults are having a harder time coping with uncertainty, study shows",
-      "link": "https://www.phillyvoice.com/young-adults-anxiety-uncertainty-intolerance/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-      "published": "2026-11-18T21:44:56Z",
-      "source": "PhillyVoice",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:31:59Z",
-      "category": "Health"
-    },
-    {
-      "headline": "8 Interesting Events Coming Up in Jewish Philly: Nov. 20-26",
-      "link": "https://jewishexponent.com/8-interesting-events-coming-up-in-jewish-philly-nov-20-26/",
-      "published": "2026-11-18T21:16:01Z",
-      "source": "Philadelphia Jewish Exponent",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:05Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Cheltenham Walmart shooting: Second man charged with encouraging fatal attack",
-      "link": "https://www.fox29.com/news/cheltenham-walmart-shooting-second-man-charged-encouraging-fatal-attack",
-      "published": "2026-11-18T21:11:22Z",
-      "source": "FOX 29 Philadelphia",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:00Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Martin Itzkowitz, Philadelphia Professor, Actor and Author, Dies at 87",
-      "link": "https://jewishexponent.com/martin-itzkowitz-philadelphia-professor-actor-and-author-dies-at-87/",
-      "published": "2026-11-18T21:03:07Z",
-      "source": "Philadelphia Jewish Exponent",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:05Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "A Fresh Perspective on Jewish Learning",
-      "link": "https://jewishexponent.com/a-fresh-perspective-on-jewish-learning/",
-      "published": "2026-11-18T21:01:12Z",
-      "source": "Philadelphia Jewish Exponent",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:05Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Gratz College Celebrates Opening of New Community Space",
-      "link": "https://jewishexponent.com/gratz-college-celebrates-opening-of-new-community-space/",
-      "published": "2026-11-18T20:45:50Z",
-      "source": "Philadelphia Jewish Exponent",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:05Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Former police lieutenant to run against embattled Philly Sheriff Rochelle Bilal",
-      "link": "https://www.phillyvoice.com/philly-sheriff-2027-election-rochelle-bilal-jennifer-vrana/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-      "published": "2026-11-18T20:44:12Z",
-      "source": "PhillyVoice",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:31:59Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Award-winning playwright AZ Espinoza on the magic of theater and Black queer joy",
-      "link": "https://www.broadstreetreview.com/profiles/award-winning-playwright-az-espinoza-on-the-magic-of-theater-and-black-queer-joy",
-      "published": "2026-11-18T20:39:00Z",
-      "source": "Broad Street Review",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:03Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Yale Bobrin, Longtime Friends Hospital Psychiatrist, Dies at 91",
-      "link": "https://jewishexponent.com/yale-bobrin-longtime-friends-hospital-psychiatrist-dies-at-91/",
-      "published": "2026-11-18T20:20:52Z",
-      "source": "Philadelphia Jewish Exponent",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:05Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Beyond the Headlines: Nov. 19",
-      "link": "https://jewishexponent.com/beyond-the-headlines-nov-19/",
-      "published": "2026-11-18T20:18:11Z",
-      "source": "Philadelphia Jewish Exponent",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Hershey bringing back original chocolate bar price for 1 day only",
-      "link": "https://phl17.com/nmw/hershey-bringing-back-original-chocolate-bar-price-for-1-day-only/",
-      "published": "2026-11-18T20:08:50Z",
-      "source": "PHL17",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:04Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Bruce Springsteen fan club disbands after 'The Boss' endorses Abdul El-Sayed",
-      "link": "https://phl17.com/nmw/bruce-springsteen-fan-club-disbands-after-the-boss-endorses-abdul-el-sayed/",
-      "published": "2026-11-18T20:08:38Z",
-      "source": "PHL17",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:04Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Philadelphia Museum of Art highlights 60 years of women's craft in new exhibition",
-      "link": "https://www.phillyvoice.com/make-her-mark-philadelphia-museum-of-art-women-contemporary-craft/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-      "published": "2026-11-18T20:07:19Z",
-      "source": "PhillyVoice",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:31:59Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "International Transgender Day of Remembrance 2026: Honoring those we have lost",
-      "link": "https://epgn.com/2026/11/18/international-transgender-day-of-remembrance-2026-honoring-those-we-have-lost/",
-      "published": "2026-11-18T20:06:43Z",
-      "source": "Philadelphia Gay News",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:02Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Philadelphia man, former employee, charged in connection with woman killed outside of Cheltenham Walmart",
-      "link": "https://phl17.com/phl17-news/philadelphia-man-former-employee-charged-in-connection-with-woman-killed-in-cheltenham-walmart-shooting/",
-      "published": "2026-11-18T20:02:21Z",
-      "source": "PHL17",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:04Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Guest Commentary: Governor Shapiro, Don’t Lower Standards for Students",
-      "link": "https://thephiladelphiacitizen.org/pssa-standards-cut-scores/?utm_source=rss&utm_medium=rss&utm_campaign=pssa-standards-cut-scores",
-      "published": "2026-11-18T19:56:48Z",
-      "source": "Philadelphia Citizen",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:01Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Announcing the 2026 Be Well Philly Health Hero",
-      "link": "https://www.phillymag.com/be-well-philly/2026/11/18/2026-be-well-philly-health-hero/",
-      "published": "2026-11-18T19:44:54Z",
-      "source": "Philadelphia Magazine",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:00Z",
-      "category": "Health"
-    },
-    {
-      "headline": "Fonthill Castle will open its decorated rooms for Christmas tree displays and candlelit tours",
-      "link": "https://www.phillyvoice.com/fonthill-castle-christmas-holiday-tours-doylestown-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-      "published": "2026-11-18T19:27:21Z",
-      "source": "PhillyVoice",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:31:59Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Philly’s three bus station options get updated layouts",
-      "link": "https://billypenn.com/2026/11/18/philadelphia-bus-terminal-location-options-update-30th-street-chinatown-vine-street/",
-      "published": "2026-11-18T19:23:21Z",
-      "source": "Billy Penn at WHYY",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:31:59Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Why Do We All Have So Many Tote Bags?",
-      "link": "https://www.phillymag.com/life-style/2026/11/18/tote-bags/",
-      "published": "2026-11-18T19:19:16Z",
-      "source": "Philadelphia Magazine",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:00Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Alleged PSU cocaine ring leader now facing federal drug charges",
-      "link": "https://phl17.com/phl17-news/alleged-psu-cocaine-ring-leader-now-facing-federal-drug-charges/",
-      "published": "2026-11-18T19:06:56Z",
-      "source": "PHL17",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:04Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Alleged Penn State fraternity cocaine supplier charged in federal indictment",
-      "link": "https://www.fox29.com/news/alleged-penn-state-fraternity-cocaine-supplier-charged-federal-indictment",
-      "published": "2026-11-18T19:01:30Z",
-      "source": "FOX 29 Philadelphia",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:32:00Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Persistant loneliness linked to higher risk of dementia",
-      "link": "https://www.phillyvoice.com/loneliness-dementia-risk-older-adults/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-      "published": "2026-11-18T18:50:40Z",
-      "source": "PhillyVoice",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-19T01:31:59Z",
-      "category": "Health"
-    },
-    {
-      "headline": "Gebhard 'Geb' Galle, Pearl Harbor survivor remembered for saving 4 shipmates, dies at 105",
-      "link": "https://phl17.com/nmw/gebhard-geb-galle-pearl-harbor-survivor-remembered-for-saving-4-shipmates-dies-at-105/",
-      "published": "2026-11-18T18:50:05Z",
-      "source": "PHL17",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-18T18:55:52Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "The best the Flyers can do now is just give an honest effort – and answer",
-      "link": "https://www.phillyvoice.com/flyers-jamie-drysdale-honest-answer-matvei-michkov-travis-konecny-rumors-roster-problems/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-      "published": "2026-11-18T18:22:27Z",
-      "source": "PhillyVoice",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-18T18:55:47Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Brandi Lerner Helps Bring Jewish Community Together Through JCC Maccabi Games",
-      "link": "https://jewishexponent.com/brandi-lerner-helps-bring-jewish-community-together-through-jcc-maccabi-games/",
-      "published": "2026-11-18T18:16:51Z",
-      "source": "Philadelphia Jewish Exponent",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-18T18:55:53Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Aldi recalls pasta sold in 4 states over botulism concerns",
-      "link": "https://phl17.com/nmw/aldi-recalls-pasta-sold-in-4-states-over-botulism-concerns/",
-      "published": "2026-11-18T18:14:44Z",
-      "source": "PHL17",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-18T18:55:52Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Taj Rauch: Immersed in Philadelphia",
-      "link": "https://epgn.com/2026/11/18/taj-rauch-immersed-in-philadelphia/",
-      "published": "2026-11-18T18:06:45Z",
-      "source": "Philadelphia Gay News",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-18T18:55:50Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Philly’s running boom is packing the starting line",
-      "link": "https://billypenn.com/2026/11/18/philadelphia-marathon-weekend-record-numbers-global-running-boom/",
-      "published": "2026-11-18T18:00:00Z",
-      "source": "Billy Penn at WHYY",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-18T18:55:46Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Restaurants open on Thanksgiving in 2026",
-      "link": "https://www.fox29.com/news/restaurants-open-thanksgiving-2026",
-      "published": "2026-11-18T17:56:18Z",
-      "source": "FOX 29 Philadelphia",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-18T18:55:48Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Ghost Soldier",
-      "link": "https://whyy.org/episodes/ghost-soldier/",
-      "published": "2026-11-18T17:48:50Z",
-      "source": "WHYY",
-      "area": "Region-wide",
-      "fetched_at": "2026-11-18T18:55:46Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Super El Niño could damage septic tanks, sump pumps. Here's how to prepare",
-      "link": "https://phl17.com/nmw/super-el-nino-could-damage-septic-tanks-sump-pumps-heres-how-to-prepare/",
-      "published": "2026-11-18T17:44:29Z",
-      "source": "PHL17",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-18T18:55:52Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "Dan Hicks’ cause of death revealed: Reports",
-      "link": "https://www.fox29.com/news/dan-hicks-cause-death-revealed",
-      "published": "2026-11-18T17:29:24Z",
-      "source": "FOX 29 Philadelphia",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-18T18:55:48Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Democrats flip 9 Senate seats - most since 1958",
-      "link": "https://phl17.com/nmw/democrats-flip-9-senate-seats-most-since-1958/",
-      "published": "2026-11-18T17:28:58Z",
-      "source": "PHL17",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-18T18:55:52Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "LesbiVeggies Brings Vegan Comfort to Camden",
-      "link": "https://www.phillymag.com/restaurants/2026/11/18/lesbiveggies-vegan-restaurant/",
-      "published": "2026-11-18T17:01:52Z",
-      "source": "Philadelphia Magazine",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-18T18:55:48Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "How family norms are shifting",
-      "link": "https://whyy.org/episodes/how-family-norms-are-shifting/",
-      "published": "2026-11-18T17:00:20Z",
-      "source": "WHYY",
-      "area": "Region-wide",
-      "fetched_at": "2026-11-19T01:31:59Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Wedding guest accused of flirting with husbands, headbutting police arrested after PA brawl",
-      "link": "https://www.fox29.com/news/wedding-guest-accused-flirting-husbands-headbutting-police-arrested-after-pa-brawl",
-      "published": "2026-11-18T16:38:55Z",
-      "source": "FOX 29 Philadelphia",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-18T18:55:48Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "The Best Wintertime Experiences in Philadelphia: A Holiday Season Guide",
-      "link": "https://mainlinetoday.com/partner/four-season-november-2026/",
-      "published": "2026-11-18T16:30:11Z",
-      "source": "Main Line Today",
-      "area": "Region-wide",
-      "fetched_at": "2026-11-18T18:55:52Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Billy Squier to meet fans and sign records at New Jersey music store on Black Friday",
-      "link": "https://www.phillyvoice.com/billy-squier-record-signing-black-friday-milltown-new-jersey-2026/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-      "published": "2026-11-18T16:07:20Z",
-      "source": "PhillyVoice",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-18T18:55:47Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Three practice squad players around the NFL the Eagles should consider poaching",
-      "link": "https://www.phillyvoice.com/three-practice-squad-players-around-nfl-eagles-should-consider-poaching-michael-trigg-red-murdock-bishop-fitzgerald/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-      "published": "2026-11-18T16:05:43Z",
-      "source": "PhillyVoice",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-18T18:55:47Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Editorial: Israel’s American Consensus Is Cracking",
-      "link": "https://jewishexponent.com/israels-american-consensus-is-cracking/",
-      "published": "2026-11-18T15:54:45Z",
-      "source": "Philadelphia Jewish Exponent",
-      "area": "Philadelphia",
-      "fetched_at": "2026-11-18T18:55:53Z",
-      "category": "Other",
       "local": true
     }
   ],
