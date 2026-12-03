@@ -1,11 +1,780 @@
 {
-  "generated_at": "2026-12-03T12:44:20Z",
+  "generated_at": "2026-12-03T20:24:38Z",
   "name": "Los Angeles, CA",
   "areas": [
     "Los Angeles County",
     "Orange County"
   ],
   "articles": [
+    {
+      "headline": "He rafted the L.A. River during the storm. Fire officials aren't amused",
+      "link": "https://ktla.com/news/local-news/los-angeles-river-rafting-stunt/",
+      "published": "2026-12-03T20:16:16Z",
+      "source": "KTLA",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:17Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "3.7 magnitude earthquake strikes Manhattan Beach",
+      "link": "https://www.latimes.com/california/story/2026-12-03/3-7-magnitude-earthquake-strikes-manhattan-beach",
+      "published": "2026-12-03T20:12:14Z",
+      "source": "Burbank Leader",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:19Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Bonta says California’s death penalty is unconstitutional, won’t defend it",
+      "link": "https://laist.com/news/politics/california-attorney-general-rob-bonta-death-penalty-unconstitutional",
+      "published": "2026-12-03T20:07:59Z",
+      "source": "LAist",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:12Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Pasadena City Council Finance Committee Cancels Dec. 8 Meeting",
+      "link": "https://pasadenanow.com/main/pasadena-city-council-finance-committee-cancels-dec-8-meeting",
+      "published": "2026-12-03T20:05:29Z",
+      "source": "Pasadena Now",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:16Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "JPL-Led Europa Clipper Set for Close Earth Flyby on Journey to Jupiter",
+      "link": "https://pasadenanow.com/main/jpl-led-europa-clipper-set-for-close-earth-flyby-on-journey-to-jupiter",
+      "published": "2026-12-03T19:59:32Z",
+      "source": "Pasadena Now",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:16Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Storm Brings More Than 3 Inches of Rain to Pasadena",
+      "link": "https://pasadenanow.com/main/storm-brings-more-than-3-inches-of-rain-to-pasadena",
+      "published": "2026-12-03T19:53:22Z",
+      "source": "Pasadena Now",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:16Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Epstein Files Reveal Disgraced Financier’s Interest in AI Long Before Nvidia Boom",
+      "link": "https://lamag.com/crimeinla/epstein-files-reveal-disgraced-financiers-interest-in-ai-long-before-nvidia-boom/",
+      "published": "2026-12-03T19:52:14Z",
+      "source": "Los Angeles Magazine",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:20Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Newsom Declares State of Emergency Following Historic Storm",
+      "link": "https://lamag.com/politics/newsom-declares-state-of-emergency-following-historic-storm/",
+      "published": "2026-12-03T19:47:25Z",
+      "source": "Los Angeles Magazine",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:20Z",
+      "category": "Weather"
+    },
+    {
+      "headline": "Culver City PD Beefs Up Patrols After Alleged Antisemitic Threat",
+      "link": "https://mynewsla.com/crime/2026/12/03/culver-city-pd-beefs-up-patrols-after-alleged-antisemitic-threat/",
+      "published": "2026-12-03T19:43:17Z",
+      "source": "MyNewsLA (City News Service)",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:20Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Police Seek Possible Glendale Groping Victims After Whole Foods Incident",
+      "link": "https://mynewsla.com/crime/2026/12/03/police-seek-possible-glendale-groping-victims-after-whole-foods-incident/",
+      "published": "2026-12-03T19:43:04Z",
+      "source": "MyNewsLA (City News Service)",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:20Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Spotify Wraps Up 2026 With Global Insights and Audio Twins",
+      "link": "https://lamag.com/music/spotify-wraps-up-2026-with-global-insights-and-audio-twins/",
+      "published": "2026-12-03T19:43:04Z",
+      "source": "Los Angeles Magazine",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:20Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Galaxy, LAFC to Play in New Southwest MLS Division",
+      "link": "https://mynewsla.com/government/2026/12/03/galaxy-lafc-to-play-in-new-southwest-mls-division/",
+      "published": "2026-12-03T19:42:52Z",
+      "source": "MyNewsLA (City News Service)",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:20Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Orange County Park Fees Set to Rise Jan. 1",
+      "link": "https://mynewsla.com/business/2026/12/03/orange-county-park-fees-set-to-rise-jan-1/",
+      "published": "2026-12-03T19:42:40Z",
+      "source": "MyNewsLA (City News Service)",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:20Z",
+      "category": "Business",
+      "local": true
+    },
+    {
+      "headline": "Palm Springs Police Department Launches $90K Traffic Enforcement Program",
+      "link": "https://mynewsla.com/crime/2026/12/03/palm-springs-police-department-launches-90k-traffic-enforcement-program-2/",
+      "published": "2026-12-03T19:42:28Z",
+      "source": "MyNewsLA (City News Service)",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:20Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "A24 Film ‘You Can See Everything’ to Receive Visionary Award at PS Film Awards",
+      "link": "https://mynewsla.com/riverside/2026/12/03/a24-film-you-can-see-everything-to-receive-visionary-award-at-ps-film-awards/",
+      "published": "2026-12-03T19:42:16Z",
+      "source": "MyNewsLA (City News Service)",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:20Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Long Beach Recovers from Storm, Prepares for King Tides",
+      "link": "https://mynewsla.com/business/2026/12/03/long-beach-recovers-from-storm-prepares-for-king-tides/",
+      "published": "2026-12-03T19:42:04Z",
+      "source": "MyNewsLA (City News Service)",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:20Z",
+      "category": "Business",
+      "local": true
+    },
+    {
+      "headline": "Rapper Blueface arrested in Beverly Hills",
+      "link": "https://beverlypress.com/2026/12/rapper-blueface-arrested-in-beverly-hills/",
+      "published": "2026-12-03T19:40:21Z",
+      "source": "Beverly Press",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:18Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Metro Chair Hahn takes bus to work, spots issue riders face",
+      "link": "https://ktla.com/news/local-news/janice-hahn-metro-bus-left-early/",
+      "published": "2026-12-03T19:37:11Z",
+      "source": "KTLA",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:17Z",
+      "category": "Traffic & Transit",
+      "local": true
+    },
+    {
+      "headline": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
+      "link": "https://laist.com/news/politics/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+      "published": "2026-12-03T19:30:00Z",
+      "source": "LAist",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:12Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Fullerton Residents Thank Councilmember Ahmad Zahra for His Service",
+      "link": "https://fullertonobserver.com/2026/12/03/fullerton-residents-thank-councilmember-ahmad-zahra-for-his-service/?utm_source=rss&utm_medium=rss&utm_campaign=fullerton-residents-thank-councilmember-ahmad-zahra-for-his-service",
+      "published": "2026-12-03T19:26:40Z",
+      "source": "Fullerton Observer",
+      "area": "Orange County",
+      "fetched_at": "2026-12-03T20:20:23Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "California OKs $50M Tax Breaks for Anduril",
+      "link": "https://www.ocbj.com/defense-2/california-oks-50m-tax-breaks-for-anduril/",
+      "published": "2026-12-03T19:20:30Z",
+      "source": "Orange County Business Journal",
+      "area": "Orange County",
+      "fetched_at": "2026-12-03T20:20:22Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Tustin Leaders Approve Church Expansion After $4 Million Land Sale",
+      "link": "https://voiceofoc.org/2026/12/tustin-leaders-approve-church-expansion-after-4-million-land-sale/",
+      "published": "2026-12-03T19:00:00Z",
+      "source": "Voice of OC",
+      "area": "Orange County",
+      "fetched_at": "2026-12-03T20:20:16Z",
+      "category": "Business"
+    },
+    {
+      "headline": "SMC Holiday Glass Sales on Dec. 6 and 12 to benefit art department, library and YMCA",
+      "link": "https://www.smdp.com/smc-holiday-glass-sales-on-dec-6-and-12-to-benefit-art-department-library-and-ymca/",
+      "published": "2026-12-03T18:59:00Z",
+      "source": "Santa Monica Daily Press",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:15Z",
+      "category": "Education"
+    },
+    {
+      "headline": "Team TMF sells out before general entries for first time ahead of 2027 LA Marathon",
+      "link": "https://www.smdp.com/team-tmf-sells-out-before-general-entries-for-first-time-ahead-of-2027-la-marathon/",
+      "published": "2026-12-03T18:59:00Z",
+      "source": "Santa Monica Daily Press",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:15Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Bilingual liaison Elena Uliantzeff helps SMMUSD families find their footing",
+      "link": "https://www.smdp.com/bilingual-liaison-elena-uliantzeff-helps-smmusd-families-find-their-footing/",
+      "published": "2026-12-03T18:59:00Z",
+      "source": "Santa Monica Daily Press",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:15Z",
+      "category": "Education"
+    },
+    {
+      "headline": "Spin scooters go into \"winter hibernation\" pending sale",
+      "link": "https://www.smdp.com/spin-scooters-go-into-winter-hibernation-pending-sale/",
+      "published": "2026-12-03T18:55:00Z",
+      "source": "Santa Monica Daily Press",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:15Z",
+      "category": "Business"
+    },
+    {
+      "headline": "Nick Reiner plans to sue psychiatrist, alleges misconduct led to parents’ deaths",
+      "link": "https://www.foxla.com/news/nick-reiner-plans-sue-psychiatrist",
+      "published": "2026-12-03T18:48:42Z",
+      "source": "FOX 11 Los Angeles",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:21Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Page 28: DSA-Backed Candidates Score Major Midterm Victories",
+      "link": "https://lamag.com/arts-and-entertainment/page-28-dsa-backed-candidates-score-major-midterm-victories/",
+      "published": "2026-12-03T18:44:24Z",
+      "source": "Los Angeles Magazine",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:20Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Anaheim Woman Sentenced to Prison for Running $2.1M Medicare Hospice Fraud",
+      "link": "https://mynewsla.com/uncategorized/2026/12/03/anaheim-woman-sentenced-to-prison-for-running-2-1m-medicare-hospice-fraud/",
+      "published": "2026-12-03T18:43:04Z",
+      "source": "MyNewsLA (City News Service)",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:20Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "World’s Largest Lagree Studio Set for Calabasas",
+      "link": "https://mynewsla.com/business/2026/12/03/worlds-largest-lagree-studio-set-for-calabasas/",
+      "published": "2026-12-03T18:42:52Z",
+      "source": "MyNewsLA (City News Service)",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:20Z",
+      "category": "Business",
+      "local": true
+    },
+    {
+      "headline": "Registered Sex-Offender on Parole Arrested for Alleged Lewd Conduct",
+      "link": "https://mynewsla.com/crime/2026/12/03/registered-sex-offender-on-parole-arrested-for-alleged-lewd-conduct/",
+      "published": "2026-12-03T18:42:40Z",
+      "source": "MyNewsLA (City News Service)",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:20Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Palm Springs Police Department Launches $90K Traffic Enforcement Program",
+      "link": "https://mynewsla.com/crime/2026/12/03/palm-springs-police-department-launches-90k-traffic-enforcement-program/",
+      "published": "2026-12-03T18:42:28Z",
+      "source": "MyNewsLA (City News Service)",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:20Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Apodaca: An expected loss still hurts. Look for comfort in a life well lived.",
+      "link": "https://www.latimes.com/socal/daily-pilot/opinion/story/2026-12-03/apodaca-expected-loss-still-hurts-look-for-comfort-in-life-well-lived",
+      "published": "2026-12-03T18:42:03Z",
+      "source": "Daily Pilot",
+      "area": "Orange County",
+      "fetched_at": "2026-12-03T20:20:21Z",
+      "category": "Other"
+    },
+    {
+      "headline": "L.A. Expands Relief for Small Businesses Impacted by ICE Raids",
+      "link": "https://lamag.com/immigration/l-a-expands-relief-for-small-businesses-impacted-by-ice-raids/",
+      "published": "2026-12-03T18:41:23Z",
+      "source": "Los Angeles Magazine",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:20Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Levi’s CEO Confirms Saint Laurent Denim Collaboration",
+      "link": "https://lamag.com/fashion/levis-ceo-confirms-saint-laurent-denim-collaboration/",
+      "published": "2026-12-03T18:37:01Z",
+      "source": "Los Angeles Magazine",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:20Z",
+      "category": "Business"
+    },
+    {
+      "headline": "Hundreds of animals died after floodwaters overwhelmed a Ventura County ranch",
+      "link": "https://www.latimes.com/california/story/2026-12-03/hundreds-of-animals-died-after-floodwaters-overwhelmed-ventura-county-ranch",
+      "published": "2026-12-03T18:34:22Z",
+      "source": "Los Angeles Times",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:13Z",
+      "category": "Weather"
+    },
+    {
+      "headline": "Trump administration wades into legal fight over NYC's pied-à-terre tax",
+      "link": "https://www.latimes.com/world-nation/story/2026-12-03/trump-administration-wades-into-legal-fight-over-nycs-pied-a-terre-tax",
+      "published": "2026-12-03T18:31:46Z",
+      "source": "Burbank Leader",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:19Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+      "link": "https://laist.com/news/health/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
+      "published": "2026-12-03T18:30:00Z",
+      "source": "LAist",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:12Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "Hannah Kobayashi’s Sister Slams Upcoming Documentary",
+      "link": "https://lamag.com/crimeinla/hannah-kobayashis-sister-slams-upcoming-documentary/",
+      "published": "2026-12-03T18:26:27Z",
+      "source": "Los Angeles Magazine",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:20Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "El Niño’s Warm Waters ‘Terrify’ Scientists, While These L.A. Fishermen Find Manta Rays, Hammerheads, and Brotherhood",
+      "link": "https://lataco.com/el-nino-fishermen",
+      "published": "2026-12-03T18:21:53Z",
+      "source": "LA Taco",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:14Z",
+      "category": "Weather"
+    },
+    {
+      "headline": "L.A.’s Most Exciting Recent Cocktail Scene Additions Are Globally Inspired Secret Bars",
+      "link": "https://lamag.com/food/globally-inspired-secret-bars-los-angeles-bar-jackalope-gilberto-perez-bar/",
+      "published": "2026-12-03T18:21:36Z",
+      "source": "Los Angeles Magazine",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:20Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "5 Ways to Fall in Love With Mexico",
+      "link": "https://lamag.com/travel/where-to-travel-in-mexico-tulum-puerto-vallarta-oaxaca-december-2026-l/",
+      "published": "2026-12-03T18:06:31Z",
+      "source": "Los Angeles Magazine",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:20Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Feds give up on attempt to force L.A. County election officials to testify before grand jury",
+      "link": "https://www.latimes.com/california/story/2026-12-03/trump-administration-doj-la-election-grand-jury-subpoenas",
+      "published": "2026-12-03T18:01:58Z",
+      "source": "Los Angeles Times",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:13Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Avid Bioservices Names Nuno Fontes COO",
+      "link": "https://www.ocbj.com/healthcare/avid-bioservices-names-nuno-fontes-coo/",
+      "published": "2026-12-03T17:47:13Z",
+      "source": "Orange County Business Journal",
+      "area": "Orange County",
+      "fetched_at": "2026-12-03T20:20:22Z",
+      "category": "Health"
+    },
+    {
+      "headline": "Advanced Real Estate Buys Santa Ana Apartment for $25.5M",
+      "link": "https://www.ocbj.com/newsletter-feed/advanced-real-estate-buys-santa-ana-apartment-for-25-5m/",
+      "published": "2026-12-03T17:46:04Z",
+      "source": "Orange County Business Journal",
+      "area": "Orange County",
+      "fetched_at": "2026-12-03T20:20:22Z",
+      "category": "Development & Housing"
+    },
+    {
+      "headline": "Thursday’s Headlines",
+      "link": "https://la.streetsblog.org/2026/12/03/thursdays-headlines-167",
+      "published": "2026-12-03T17:31:37Z",
+      "source": "Streetsblog Los Angeles",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:15Z",
+      "category": "Other"
+    },
+    {
+      "headline": "LA crypto dealer kidnapped in $108K robbery; 4 indicted",
+      "link": "https://www.foxla.com/news/la-crypto-dealer-kidnapped-108k-robbery-4-indicte",
+      "published": "2026-12-03T17:26:30Z",
+      "source": "FOX 11 Los Angeles",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:21Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "L.A. County prosecutors make arrests in Huntington Park 'Operation Dirty Pond' corruption probe",
+      "link": "https://www.latimes.com/california/story/2026-12-03/la-county-prosecutors-make-arrests-in-huntington-park-operation-dirty-pond-corruption-probe",
+      "published": "2026-12-03T17:11:12Z",
+      "source": "Los Angeles Times",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:13Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Around Town: Main Street to Montana, Let the Holidays Roll",
+      "link": "https://www.smdp.com/around-town-main-street-to-montana-let-the-holidays-roll/",
+      "published": "2026-12-03T17:00:00Z",
+      "source": "Santa Monica Daily Press",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:15Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Police data show 14th Street needs safety fixes, not a bike lane",
+      "link": "https://www.smdp.com/police-data-show-14th-street-needs-safety-fixes-not-a-bike-lane/",
+      "published": "2026-12-03T17:00:00Z",
+      "source": "Santa Monica Daily Press",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:15Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Malibu to weigh legal options over $28 million in stalled FEMA wildfire aid",
+      "link": "https://www.smdp.com/malibu-to-weigh-legal-options-over-28-million-in-stalled-fema-wildfire-aid/",
+      "published": "2026-12-03T17:00:00Z",
+      "source": "Santa Monica Daily Press",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:15Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Ventura County battered by direct hit from historic storm: What we know about damage, recovery",
+      "link": "https://www.latimes.com/california/story/2026-12-03/la-me-ventura-county-damage",
+      "published": "2026-12-03T16:52:56Z",
+      "source": "Los Angeles Times",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:13Z",
+      "category": "Weather"
+    },
+    {
+      "headline": "1 dead, 1 presumed dead, hundreds of animals killed in Southern California storm",
+      "link": "https://ktla.com/news/california/1-dead-1-presumed-dead-hundreds-of-animals-killed-in-southern-california-storm/",
+      "published": "2026-12-03T16:48:58Z",
+      "source": "KTLA",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:17Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "Caltrans crews work to shore up hillsides along 101 Freeway after emergency declaration",
+      "link": "https://www.foxla.com/news/caltrans-crews-work-to-shore-up-hillsides-along-101-freeway-after-emergency-declaration",
+      "published": "2026-12-03T16:32:40Z",
+      "source": "FOX 11 Los Angeles",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:21Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Report of armed man forces major backups on 101 Freeway",
+      "link": "https://ktla.com/news/local-news/report-of-armed-man-forces-major-backups-on-101-freeway/",
+      "published": "2026-12-03T16:30:57Z",
+      "source": "KTLA",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:17Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "“De Gaulle: Liberté” – The Battle [MOVIE REVIEW]",
+      "link": "https://easyreadernews.com/de-gaulle-liberte-the-battle-movie",
+      "published": "2026-12-03T16:26:02Z",
+      "source": "Easy Reader (South Bay)",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:19Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "710 Freeway lanes reopen after flooding in Long Beach",
+      "link": "https://ktla.com/news/local-news/710-freeway-reopens-long-beach-flooding/",
+      "published": "2026-12-03T16:00:56Z",
+      "source": "KTLA",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:17Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "New prostate cancer guidelines could worsen estrogen patch shortage",
+      "link": "https://www.foxla.com/news/men-prostate-cancer-estrogen-patch-shortage",
+      "published": "2026-12-03T15:37:32Z",
+      "source": "FOX 11 Los Angeles",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:21Z",
+      "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "L.A. Weekend Guide: Rams v. Chiefs, LACMA NexGenLA Celebration, Palisades Village Tree & Menorah Lightings",
+      "link": "https://lamag.com/arts-and-entertainment/la-weekend-guide-rams-chiefs-game-lacma-nextgenla-palisades-village-tree-menorah-lightings/",
+      "published": "2026-12-03T15:29:00Z",
+      "source": "Los Angeles Magazine",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:20Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Fullerton School District Campus Receives $10,000 Hyundai Grant to Expand Hands-On STEM Learning",
+      "link": "https://fullertonobserver.com/2026/12/03/fullerton-school-district-campus-receives-10000-hyundai-grant-to-expand-hands-on-stem-learning/?utm_source=rss&utm_medium=rss&utm_campaign=fullerton-school-district-campus-receives-10000-hyundai-grant-to-expand-hands-on-stem-learning",
+      "published": "2026-12-03T15:15:55Z",
+      "source": "Fullerton Observer",
+      "area": "Orange County",
+      "fetched_at": "2026-12-03T20:20:23Z",
+      "category": "Education"
+    },
+    {
+      "headline": "E-Bike Owners Urged to Protect Their Bikes From Theft",
+      "link": "https://fullertonobserver.com/2026/12/03/e-bike-owners-urged-to-protect-their-bikes-from-theft/?utm_source=rss&utm_medium=rss&utm_campaign=e-bike-owners-urged-to-protect-their-bikes-from-theft",
+      "published": "2026-12-03T15:10:05Z",
+      "source": "Fullerton Observer",
+      "area": "Orange County",
+      "fetched_at": "2026-12-03T20:20:23Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "California commission backs controversial Dodger Stadium gondola",
+      "link": "https://ktla.com/news/local-news/dodger-stadium-gondola-commission-approval/",
+      "published": "2026-12-03T14:59:40Z",
+      "source": "KTLA",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:17Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "More rain is coming to Southern California. Here's how long it could last",
+      "link": "https://www.latimes.com/california/story/2026-12-03/more-rain-is-coming-to-southern-california-heres-how-long-it-should-last",
+      "published": "2026-12-03T14:57:25Z",
+      "source": "Los Angeles Times",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:13Z",
+      "category": "Weather"
+    },
+    {
+      "headline": "Dodger Stadium gondola project stays alive, but barely, after parks commission vote",
+      "link": "https://www.latimes.com/sports/dodgers/story/2026-12-03/dodger-stadium-gondola-project-barely-stays-alive-after-close-vote",
+      "published": "2026-12-03T14:48:35Z",
+      "source": "Los Angeles Times",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:13Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "City Seeks Community Input Today on Washington Park Stormwater Capture Project",
+      "link": "https://pasadenanow.com/main/city-seeks-community-input-today-on-washington-park-stormwater-capture-project",
+      "published": "2026-12-03T14:48:07Z",
+      "source": "Pasadena Now",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:16Z",
+      "category": "Other"
+    },
+    {
+      "headline": "City Committee Backs Hydrogen Bus Program, Leaves Fueling Decision to City Council",
+      "link": "https://pasadenanow.com/main/city-committee-backs-hydrogen-bus-program-leaves-fueling-decision-to-city-council",
+      "published": "2026-12-03T14:46:18Z",
+      "source": "Pasadena Now",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:16Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Construction Workers Threatened by Motorist in Pasadena",
+      "link": "https://pasadenanow.com/main/construction-workers-threatened-by-motorist-in-pasadena",
+      "published": "2026-12-03T14:43:19Z",
+      "source": "Pasadena Now",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:16Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Pasadena Mayor to Light City’s Holiday Tree Friday at City Hall",
+      "link": "https://pasadenanow.com/main/pasadena-mayor-to-light-citys-holiday-tree-friday-at-city-hall",
+      "published": "2026-12-03T14:42:03Z",
+      "source": "Pasadena Now",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:16Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Estelle to Headline Rose Parade Grand Finale",
+      "link": "https://pasadenanow.com/main/estelle-to-headline-rose-parade-grand-finale",
+      "published": "2026-12-03T14:28:25Z",
+      "source": "Pasadena Now",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:16Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "If two cars blow past a speed camera, who gets the ticket? You asked; we found out",
+      "link": "https://thelalocal.org/neighborhoods/long-beach/long-beach-speed-cameras-two-cars-speeding/",
+      "published": "2026-12-03T14:19:00Z",
+      "source": "Boyle Heights Beat",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:15Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Caltech Presents JPL Archival Exhibition, Celebrating 90 Years of Discovery, Innovation, and Exploration",
+      "link": "https://pasadenanow.com/main/caltech-presents-jpl-archival-exhibition-celebrating-90-years-of-discovery-innovation-and-exploration",
+      "published": "2026-12-03T14:16:24Z",
+      "source": "Pasadena Now",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:16Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "City Council Reaffirms Five Budget Priorities Amid Projected $8 Million Shortfall",
+      "link": "https://pasadenanow.com/main/city-council-reaffirms-five-budget-priorities-amid-projected-8-million-shortfall",
+      "published": "2026-12-03T14:14:18Z",
+      "source": "Pasadena Now",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:16Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Will a Secretive Election Mean a Leadership Shake Up For Santa Ana’s Police Union?",
+      "link": "https://voiceofoc.org/2026/12/will-a-secretive-election-mean-a-leadership-shake-up-for-santa-anas-police-union/",
+      "published": "2026-12-03T13:58:00Z",
+      "source": "Voice of OC",
+      "area": "Orange County",
+      "fetched_at": "2026-12-03T20:20:16Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "New storm brings light rain, cooler temps to Southern California",
+      "link": "https://ktla.com/weather/southern-california-light-rain-cold-front/",
+      "published": "2026-12-03T13:26:49Z",
+      "source": "KTLA",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:17Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "Gas market manipulation cost Californians millions, state lawsuit alleges",
+      "link": "https://lbpost.com/news/state/gas-market-manipulation-cost-californians-millions-state-lawsuit-alleges",
+      "published": "2026-12-03T13:00:20Z",
+      "source": "Long Beach Post",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:13Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "AI weapons maker Anduril gets $50 million tax break to finish Long Beach campus, spur hiring",
+      "link": "https://laist.com/news/ai-weapons-maker-anduril-gets-50-million-tax-break-to-finish-long-beach-campus-spur-hiring",
+      "published": "2026-12-03T13:00:00Z",
+      "source": "LAist",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:12Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "Commentary: How Orange County claimed John Wayne as one of its own — and dumped the Duke 47 years later",
+      "link": "https://www.latimes.com/california/story/2026-12-03/how-orange-county-claimed-john-wayne-as-one-of-its-own-dumped-duke-47-years-later",
+      "published": "2026-12-03T13:00:00Z",
+      "source": "Los Angeles Times",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:13Z",
+      "category": "Other"
+    },
+    {
+      "headline": "More rare sea turtles released in Orange County",
+      "link": "https://www.nbclosangeles.com/news/local/more-rare-sea-turtles-released-in-orange-county/3978212/",
+      "published": "2026-12-03T12:16:58Z",
+      "source": "NBC Los Angeles",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:17Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "All southbound lanes, two northbound lanes reopened on 710 Freeway",
+      "link": "https://www.nbclosangeles.com/news/local/closure-of-710-freeway-in-long-beach-continues-into-thursday-after-flooding/3978109/",
+      "published": "2026-12-03T12:16:58Z",
+      "source": "NBC Los Angeles",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:17Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Preliminary magnitude-3.7 quake shakes Manhattan Beach",
+      "link": "https://www.nbclosangeles.com/news/earthquakes/preliminary-magnitude-3-7-quake-shakes-manhattan-beach/3978256/",
+      "published": "2026-12-03T12:16:58Z",
+      "source": "NBC Los Angeles",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:17Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "‘Operation Dirty Pond' targets Huntington Park officials over corruption allegations",
+      "link": "https://www.nbclosangeles.com/news/local/operation-dirty-pond-huntington-park-corruption-probe/3978235/",
+      "published": "2026-12-03T12:16:58Z",
+      "source": "NBC Los Angeles",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:17Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Nearly half of Americans are cutting back on food and other necessities to pay for healthcare",
+      "link": "https://www.nbclosangeles.com/news/national-international/americans-cutting-back-food-necessities-pay-healthcare-survey/3978097/",
+      "published": "2026-12-03T12:16:58Z",
+      "source": "NBC Los Angeles",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:17Z",
+      "category": "Health",
+      "local": true
+    },
     {
       "headline": "Storm-Rescued Puppies Need Donations, Foster Homes",
       "link": "https://pasadenanow.com/main/storm-rescued-puppies-need-donations-foster-homes",
@@ -609,6 +1378,16 @@
       "local": true
     },
     {
+      "headline": "Trump administration proposes major changes to school lunches: What to know",
+      "link": "https://www.foxla.com/news/trump-administration-proposes-major-changes-school-lunches",
+      "published": "2026-12-03T02:03:22Z",
+      "source": "FOX 11 Los Angeles",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:21Z",
+      "category": "Education",
+      "local": true
+    },
+    {
       "headline": "Sage Hill football falls to Faith Baptist in CIF Division 1 title game",
       "link": "https://www.latimes.com/socal/daily-pilot/sports/story/2026-12-02/sage-hill-football-falls-to-faith-baptist-in-cif-division-1-title-game",
       "published": "2026-12-03T01:52:13Z",
@@ -637,6 +1416,15 @@
       "category": "Weather"
     },
     {
+      "headline": "Long Beach Playhouse’s annual ‘A Christmas Carol’ rings in the season with a refreshed telling",
+      "link": "https://lbpost.com/eat-see-do-2/long-beach-playhouses-charles-dickens-a-christmas-carol",
+      "published": "2026-12-03T01:30:15Z",
+      "source": "Long Beach Post",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:13Z",
+      "category": "Food & Events"
+    },
+    {
       "headline": "Winter storm leaves minimal flooding across Koreatown, Pico Union and Westlake",
       "link": "https://thelalocal.org/los-angeles-city/minimal-flooding-across-neighborhoods-winter-storm-december-2026/",
       "published": "2026-12-03T01:07:22Z",
@@ -644,6 +1432,16 @@
       "area": "Los Angeles County",
       "fetched_at": "2026-12-03T12:40:11Z",
       "category": "Weather"
+    },
+    {
+      "headline": "Stubborn flooding keeps 710 Freeway closed even after record-breaking storm subsides",
+      "link": "https://laist.com/news/transportation/stubborn-flooding-keeps-710-freeway-closed-even-after-record-breaking-storm-subsides",
+      "published": "2026-12-03T01:06:32Z",
+      "source": "LAist",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:12Z",
+      "category": "Weather",
+      "local": true
     },
     {
       "headline": "Man found dead in submerged car after severe storms in Ventura County",
@@ -832,6 +1630,15 @@
       "source": "Orange County Business Journal",
       "area": "Orange County",
       "fetched_at": "2026-12-03T12:40:17Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Tilly’s Falls 33% on Q3 Report",
+      "link": "https://www.ocbj.com/retail/apparel-retail/tillys-falls-33-on-q3-report/",
+      "published": "2026-12-02T23:17:37Z",
+      "source": "Orange County Business Journal",
+      "area": "Orange County",
+      "fetched_at": "2026-12-03T20:20:22Z",
       "category": "Other"
     },
     {
@@ -2423,6 +3230,15 @@
       "area": "Los Angeles County",
       "fetched_at": "2026-12-03T12:40:15Z",
       "category": "Sports"
+    },
+    {
+      "headline": "Culver City Hires Dameon Booker as Chief Information Officer",
+      "link": "HTTPS://www.culvercityobserver.com/story/2026/12/03/news/culver-city-hires-dameon-booker-as-chief-information-officer/16755.html",
+      "published": "2026-12-01T22:53:00Z",
+      "source": "Culver City Observer",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:20Z",
+      "category": "Crime & Safety"
     },
     {
       "headline": "If two cars blow past a speed camera, who gets the ticket? You asked; we found out",
@@ -5772,6 +6588,16 @@
       "source": "KTLA",
       "area": "Los Angeles County",
       "fetched_at": "2026-11-29T18:44:37Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Screen-free tweens try their hand at Dungeons & Dragons",
+      "link": "https://laist.com/news/arts-and-entertainment/screen-free-tweens-try-their-hand-at-dungeons-dragons",
+      "published": "2026-11-29T17:26:00Z",
+      "source": "LAist",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:12Z",
       "category": "Other",
       "local": true
     },
@@ -10073,6 +10899,16 @@
       "area": "Los Angeles County",
       "fetched_at": "2026-11-25T19:59:17Z",
       "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Feature: A new book on Frank Capra examines his films and his life",
+      "link": "https://laist.com/news/arts-and-entertainment/feature-a-new-book-on-frank-capra-examines-his-films-and-his-life",
+      "published": "2026-11-25T17:11:05Z",
+      "source": "LAist",
+      "area": "Los Angeles County",
+      "fetched_at": "2026-12-03T20:20:12Z",
+      "category": "Other",
       "local": true
     },
     {
@@ -18460,791 +19296,6 @@
       "area": "Los Angeles County",
       "fetched_at": "2026-11-20T01:28:26Z",
       "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Millions in CalKIDS Scholarships available for community college students",
-      "link": "https://fullertonobserver.com/2026/11/19/millions-in-calkids-scholarships-available-for-community-college-students/?utm_source=rss&utm_medium=rss&utm_campaign=millions-in-calkids-scholarships-available-for-community-college-students",
-      "published": "2026-11-19T20:13:49Z",
-      "source": "Fullerton Observer",
-      "area": "Orange County",
-      "fetched_at": "2026-11-20T01:28:27Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Restaurant News",
-      "link": "https://beverlypress.com/2026/11/restaurant-news-717/",
-      "published": "2026-11-19T20:06:28Z",
-      "source": "Beverly Press",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-20T01:28:24Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Hermosa Beach launches short-term rental dashboard",
-      "link": "https://easyreadernews.com/hermosa-beach-launches-short-term-rental-dashboard",
-      "published": "2026-11-19T20:01:41Z",
-      "source": "Easy Reader (South Bay)",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-20T01:28:24Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Nancy Silverton Square unveiled at Melrose and Highland, home of Mozza",
-      "link": "https://beverlypress.com/2026/11/nancy-silverton-square-unveiled-at-melrose-and-highland-home-of-mozza/",
-      "published": "2026-11-19T19:59:47Z",
-      "source": "Beverly Press",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-20T01:28:24Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "The Grove celebrates 25 years of holiday magic",
-      "link": "https://beverlypress.com/2026/11/the-grove-celebrates-25-years-of-holiday-magic/",
-      "published": "2026-11-19T19:53:35Z",
-      "source": "Beverly Press",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-20T01:28:24Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "U.S. Secret Service Meets With Local Law Enforcement to Plan Security Strategy for LA28",
-      "link": "https://lamag.com/news/u-s-secret-service-meets-with-local-law-enforcement-to-plan-security-strategy-for-la28/",
-      "published": "2026-11-19T19:51:17Z",
-      "source": "Los Angeles Magazine",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-20T01:28:25Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "‘Godzilla Minus Zero’ can’t compete with ‘Minus One’",
-      "link": "https://beverlypress.com/2026/11/godzilla-minus-zero-cant-compete-with-minus-one/",
-      "published": "2026-11-19T19:51:09Z",
-      "source": "Beverly Press",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-20T01:28:24Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Scrooge gets tipsy in holiday comedy",
-      "link": "https://beverlypress.com/2026/11/scrooge-gets-tipsy-in-holiday-comedy/",
-      "published": "2026-11-19T19:48:33Z",
-      "source": "Beverly Press",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-20T01:28:24Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "From Farmers’ Market to the Dinner Table: L.A. Restaurants Putting Seasonal Produce First",
-      "link": "https://lamag.com/food/from-farmers-market-to-the-dinner-table-l-a-restaurants-putting-seasonal-produce-first/",
-      "published": "2026-11-19T19:46:08Z",
-      "source": "Los Angeles Magazine",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-20T01:28:25Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Dubb’s Organic Coffee Roasters Leaving West Hollywood After Four Years",
-      "link": "https://wehotimes.com/dubbs-organic-coffee-roasters-leaving-west-hollywood-after-four-years/",
-      "published": "2026-11-19T19:25:11Z",
-      "source": "WEHO Times",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-20T01:28:25Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Here’s your guide to turkey giveaways in Inglewood and South LA",
-      "link": "https://thelalocal.org/resources/heres-your-guide-to-turkey-giveaways-in-inglewood-and-south-la/",
-      "published": "2026-11-19T19:23:06Z",
-      "source": "Boyle Heights Beat",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-20T01:28:21Z",
-      "category": "Health"
-    },
-    {
-      "headline": "Mark Walter reportedly close to selling L.A. Sparks for $750M",
-      "link": "https://ktla.com/sports/mark-walter-selling-la-sparks-750m/",
-      "published": "2026-11-19T19:11:28Z",
-      "source": "KTLA",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-20T01:28:22Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "California told schools to make sure kids see a dentist. Then the state didn’t follow up",
-      "link": "https://laist.com/news/education/california-told-schools-make-sure-kids-see-dentist-state-didnt-follow-up",
-      "published": "2026-11-19T19:03:20Z",
-      "source": "LAist",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-20T01:28:18Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Family seeks help finding Los Angeles County woman missing 3 days",
-      "link": "https://ktla.com/news/local-news/missing-lynwood-woman-lelis-patricia-henriquez/",
-      "published": "2026-11-19T18:59:33Z",
-      "source": "KTLA",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:33Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Vernon has one data center per square mile. Can residents stop another one next to an LAUSD school?",
-      "link": "https://lapublicpress.org/2026/11/la-vernon-data-center-lausd-digital-realty-city-council/",
-      "published": "2026-11-19T18:59:15Z",
-      "source": "LA Public Press",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:34Z",
-      "category": "Education"
-    },
-    {
-      "headline": "SMC Wind Ensemble to perform ‘Winter Concert’ Nov. 22",
-      "link": "https://www.smdp.com/smc-wind-ensemble-to-perform-winter-concert-nov-22/",
-      "published": "2026-11-19T18:59:00Z",
-      "source": "Santa Monica Daily Press",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:31Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "LA County Sheriff Robert Luna estimates Olympics security will cost nearly $3B",
-      "link": "https://lbpost.com/news/cost-of-olympic-security-taxpayers-sheriff",
-      "published": "2026-11-19T18:57:40Z",
-      "source": "Long Beach Post",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:29Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Manhattan beach physician was also accomplishted musician, ultramarathoner",
-      "link": "https://easyreadernews.com/manhattan-beach-physician-was-also-accomplishted-musician-ultramarathoner",
-      "published": "2026-11-19T18:55:33Z",
-      "source": "Easy Reader (South Bay)",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:34Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Heavy Rain Hits SoCal, Flooding Threat Puts LA Burn Areas on Alert",
-      "link": "https://mynewsla.com/business/2026/11/19/heavy-rain-hits-socal-flooding-threat-puts-la-burn-areas-on-alert-3/",
-      "published": "2026-11-19T18:42:51Z",
-      "source": "MyNewsLA (City News Service)",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:35Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "Voyager 1 Makes History, Phones Home to Pasadena",
-      "link": "https://mynewsla.com/life/2026/11/19/voyager-1-makes-history-phones-home-to-pasadena/",
-      "published": "2026-11-19T18:42:39Z",
-      "source": "MyNewsLA (City News Service)",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:35Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Man’s Conviction Upheld in Death of Man Found in Burning RV",
-      "link": "https://mynewsla.com/life/2026/11/19/mans-conviction-upheld-in-death-of-man-found-in-burning-rv/",
-      "published": "2026-11-19T18:42:27Z",
-      "source": "MyNewsLA (City News Service)",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:35Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "12th Annual Cathedral City Hot Air Balloon Festival Set to Start Friday",
-      "link": "https://mynewsla.com/riverside/2026/11/19/12th-annual-cathedral-city-hot-air-balloon-festival-set-to-start-friday/",
-      "published": "2026-11-19T18:42:15Z",
-      "source": "MyNewsLA (City News Service)",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:35Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Heavy Rain Hits SoCal, Flooding Threat Puts LA Burn Areas on Alert",
-      "link": "https://mynewsla.com/business/2026/11/19/heavy-rain-hits-socal-flooding-threat-puts-la-burn-areas-on-alert-2/",
-      "published": "2026-11-19T18:42:04Z",
-      "source": "MyNewsLA (City News Service)",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:35Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "Anheuser-Busch Acquires Anaheim-based Straub Distributing",
-      "link": "https://www.ocbj.com/manufacturing/anheuser-busch-acquires-anaheim-based-straub-distributing/",
-      "published": "2026-11-19T18:36:15Z",
-      "source": "Orange County Business Journal",
-      "area": "Orange County",
-      "fetched_at": "2026-11-19T19:01:37Z",
-      "category": "Other"
-    },
-    {
-      "headline": "LAPD keeps stopping Black Angelenos at higher rates — often without a ticket or arrest",
-      "link": "https://laist.com/news/politics/lapd-keeps-stopping-black-angelenos-at-higher-rates-often-without-a-ticket-or-arrest",
-      "published": "2026-11-19T18:32:00Z",
-      "source": "LAist",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:29Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Perry Park Teen Center to be renamed for former city attorney Webb",
-      "link": "https://easyreadernews.com/perry-park-teen-center-to-be-renamed-for-former-city-attorney-webb",
-      "published": "2026-11-19T18:30:12Z",
-      "source": "Easy Reader (South Bay)",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:34Z",
-      "category": "Other"
-    },
-    {
-      "headline": "O.C. settles lawsuit over blind man fatally shot by sheriff's deputies for $8 million",
-      "link": "https://www.latimes.com/socal/daily-pilot/entertainment/story/2026-11-19/oc-lawsuit-paul-mono-shooting-settlement",
-      "published": "2026-11-19T18:27:36Z",
-      "source": "Daily Pilot",
-      "area": "Orange County",
-      "fetched_at": "2026-11-19T19:01:36Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "LIVE: Atmospheric river timeline, rain and wind for SoCal",
-      "link": "https://www.foxla.com/live-blog/news/southern-california-atmospheric-river-timeline",
-      "published": "2026-11-19T18:23:46Z",
-      "source": "FOX 11 Los Angeles",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:36Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "Missing Scientists Mystery: Investigators Offer No New Answers",
-      "link": "https://lamag.com/science/missing-scientists-mystery-investigators-offer-no-new-answers/",
-      "published": "2026-11-19T18:20:45Z",
-      "source": "Los Angeles Magazine",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:36Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Obituary: Judy Morr, Segerstrom Center for the Arts' first programming director dies at 85",
-      "link": "https://www.latimes.com/socal/daily-pilot/news/story/2026-11-19/obituary-judy-morr-segerstrom-center-for-arts-first-programming-director-dies-at-85",
-      "published": "2026-11-19T18:15:52Z",
-      "source": "Daily Pilot",
-      "area": "Orange County",
-      "fetched_at": "2026-11-19T19:01:36Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Torrential rain from powerful storm floods Southern California streets",
-      "link": "https://ktla.com/news/local-news/los-angeles-storm-flooding-heavy-rain/",
-      "published": "2026-11-19T18:12:52Z",
-      "source": "KTLA",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:33Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "Newsom touts an AI kill switch to halt dangerous OpenAI, Anthropic releases",
-      "link": "https://lbpost.com/news/state/ai-kill-switch-openai-anthropic-california-governor",
-      "published": "2026-11-19T18:11:25Z",
-      "source": "Long Beach Post",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:29Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Thursday’s Headlines",
-      "link": "https://la.streetsblog.org/2026/11/19/thursdays-headlines-166",
-      "published": "2026-11-19T17:55:26Z",
-      "source": "Streetsblog Los Angeles",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:31Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Go Rentals Taps Terence Heflin-Connolly as Chief People Officer",
-      "link": "https://www.ocbj.com/services/go-rentals-taps-terence-heflin-connolly-as-chief-people-officer/",
-      "published": "2026-11-19T17:53:35Z",
-      "source": "Orange County Business Journal",
-      "area": "Orange County",
-      "fetched_at": "2026-11-19T19:01:37Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Fountain Valley seeks input for fire department strategic planning",
-      "link": "https://www.latimes.com/socal/daily-pilot/news/story/2026-11-19/fountain-valley-seeks-input-for-fire-department-strategic-planning",
-      "published": "2026-11-19T17:49:34Z",
-      "source": "Daily Pilot",
-      "area": "Orange County",
-      "fetched_at": "2026-11-19T19:01:36Z",
-      "category": "Other"
-    },
-    {
-      "headline": "DCFS Employee Arrested on Suspicion of Abusing Children",
-      "link": "https://mynewsla.com/crime/2026/11/19/dcfs-employee-arrested-on-suspicion-of-abusing-children-2/",
-      "published": "2026-11-19T17:42:30Z",
-      "source": "MyNewsLA (City News Service)",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:35Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Judge Grants Man Limited Bid to Remain Anonymous in Suit vs. Ye",
-      "link": "https://mynewsla.com/life/2026/11/19/judge-grants-man-limited-bid-to-remain-anonymous-in-suit-vs-ye/",
-      "published": "2026-11-19T17:42:18Z",
-      "source": "MyNewsLA (City News Service)",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:35Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "DCFS Employee Arrested on Suspicion of Abusing Children",
-      "link": "https://mynewsla.com/crime/2026/11/19/dcfs-employee-arrested-on-suspicion-of-abusing-children/",
-      "published": "2026-11-19T17:42:07Z",
-      "source": "MyNewsLA (City News Service)",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:35Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "L.A. beach city reports sharp decline in street homelessness, reaches historic milestone",
-      "link": "https://ktla.com/news/local-news/l-a-beach-city-reports-sharp-decline-in-street-homelessness-reaches-historic-milestone/",
-      "published": "2026-11-19T17:34:30Z",
-      "source": "KTLA",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:33Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Masked men reportedly tried to break into Hollywood Hills home of Madison Beer, Chargers quarterback Justin Herbert's fiancée",
-      "link": "https://www.latimes.com/sports/story/2026-11-19/madison-beer-justin-herbert-fiancee-home-burglary-attempt",
-      "published": "2026-11-19T17:19:58Z",
-      "source": "Los Angeles Times",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:29Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Evacuation warning issued for Palisades, Hurst and Sunset burn scars as storm hits LA",
-      "link": "https://www.smdp.com/evacuation-warning-issued-for-palisades-hurst-and-sunset-burn-scars-as-storm-hits-la/",
-      "published": "2026-11-19T17:13:16Z",
-      "source": "Santa Monica Daily Press",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:31Z",
-      "category": "Weather"
-    },
-    {
-      "headline": "DOJ taps L.A. prosecutor Essayli to help in federal probe of Mar-a-Lago raid",
-      "link": "https://www.latimes.com/politics/story/2026-11-19/doj-bill-essayli-mar-a-lago-raid-probe",
-      "published": "2026-11-19T17:12:58Z",
-      "source": "Los Angeles Times",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:29Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Around Town: Trees, Turkey & Tinsel",
-      "link": "https://www.smdp.com/around-town-trees-turkey-tinsel/",
-      "published": "2026-11-19T17:00:00Z",
-      "source": "Santa Monica Daily Press",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:31Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "We love to bike, but this 14th street plan doesn’t work",
-      "link": "https://www.smdp.com/we-love-to-bike-but-this-14th-street-plan-doesnt-work/",
-      "published": "2026-11-19T17:00:00Z",
-      "source": "Santa Monica Daily Press",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:31Z",
-      "category": "Other"
-    },
-    {
-      "headline": "A century-old Downtown Los Angeles diner is back, with a new mission",
-      "link": "https://ktla.com/news/local-news/original-pantry-cafe-reopens-los-angeles/",
-      "published": "2026-11-19T16:57:18Z",
-      "source": "KTLA",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:33Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "6 Best Online Slots Casinos for Sweepstakes Play (2026)",
-      "link": "https://easyreadernews.com/6-best-online-slots-casinos-for-sweepstakes-play-2026",
-      "published": "2026-11-19T16:34:15Z",
-      "source": "Easy Reader (South Bay)",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:34Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Ring in the Holidays at Via Lido Plaza, VEA Newport Beach and Muldoon’s",
-      "link": "https://www.newportbeachindy.com/ring-in-the-holidays-at-via-lido-plaza-vea-newport-beach-and-muldoons/",
-      "published": "2026-11-19T16:22:21Z",
-      "source": "Newport Beach Indy",
-      "area": "Orange County",
-      "fetched_at": "2026-11-27T19:31:13Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "How Darren Kennedy Built a Career By Always Being Flexible in the Ever-Evolving Media Landscape",
-      "link": "https://lamag.com/arts-and-entertainment/how-darren-kennedy-built-a-career-by-always-being-flexible-in-the-ever-evolving-media-landscape/",
-      "published": "2026-11-19T16:18:58Z",
-      "source": "Los Angeles Magazine",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:36Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Planes landed safely despite empty control tower at Burbank Airport",
-      "link": "https://ktla.com/news/local-news/burbank-airport-atc-zero-staffing-issue/",
-      "published": "2026-11-19T16:13:00Z",
-      "source": "KTLA",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:33Z",
-      "category": "Traffic & Transit",
-      "local": true
-    },
-    {
-      "headline": "Lindsay Clancy Scores Court Victory in Fight to Stop Second Murder Trial",
-      "link": "https://lamag.com/crimeinla/lindsay-clancy-scores-court-victory-in-fight-to-stop-second-murder-trial/",
-      "published": "2026-11-19T16:02:59Z",
-      "source": "Los Angeles Magazine",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:36Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "L.A. mourned when Cole's closed. Now the French dip icon has reopened. Here's a first look",
-      "link": "https://www.latimes.com/food/story/2026-11-19/first-look-inside-l-a-s-just-reopened-french-dip-icon-coles",
-      "published": "2026-11-19T16:00:00Z",
-      "source": "Los Angeles Times",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:29Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Motorcyclist bursts into flames after crashing into Tesla in Los Angeles, video shows",
-      "link": "https://www.foxla.com/news/motorcyclist-bursts-flames-after-crashing-tesla-los-angeles-video-shows",
-      "published": "2026-11-19T15:53:02Z",
-      "source": "FOX 11 Los Angeles",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:36Z",
-      "category": "Traffic & Transit",
-      "local": true
-    },
-    {
-      "headline": "'Days of Our Lives' and 'S.W.A.T.' actor dies days after being hit by car in Studio City",
-      "link": "https://ktla.com/entertainment/days-of-our-lives-and-s-w-a-t-actor-dies-days-after-being-hit-by-car-in-studio-city/",
-      "published": "2026-11-19T15:43:19Z",
-      "source": "KTLA",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:33Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Heavy Rain Hits SoCal, Flooding Threat Puts LA Burn Areas on Alert",
-      "link": "https://mynewsla.com/orange-county/2026/11/19/heavy-rain-hits-socal-flooding-threat-puts-la-burn-areas-on-alert/",
-      "published": "2026-11-19T15:42:18Z",
-      "source": "MyNewsLA (City News Service)",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:35Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "Man Rescued By Firefighters After Falling Into Trash Compactor in South Gate",
-      "link": "https://mynewsla.com/crime/2026/11/19/man-rescued-by-firefighters-after-falling-into-trash-compactor-in-south-gate/",
-      "published": "2026-11-19T15:42:06Z",
-      "source": "MyNewsLA (City News Service)",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:35Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "USA Volleyball Buys Irvine Sports Center for $63M",
-      "link": "https://www.ocbj.com/newsletter-feed/usa-volleyball-buys-irvine-sports-center-for-63m/",
-      "published": "2026-11-19T15:37:48Z",
-      "source": "Orange County Business Journal",
-      "area": "Orange County",
-      "fetched_at": "2026-11-19T19:01:37Z",
-      "category": "Development & Housing"
-    },
-    {
-      "headline": "Feds Bust Russian Spy Who Slipped Into CA To Spy On Silicon Valley",
-      "link": "https://lamag.com/crimeinla/feds-bust-russian-spy-who-slipped-into-ca-to-spy-on-silicon-valley/",
-      "published": "2026-11-19T15:14:40Z",
-      "source": "Los Angeles Magazine",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:36Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Driver in custody after striking 2 in deadly Canoga Park crash",
-      "link": "https://ktla.com/news/local-news/canoga-park-fatal-crash-driver-custody/",
-      "published": "2026-11-19T15:14:35Z",
-      "source": "KTLA",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:33Z",
-      "category": "Traffic & Transit",
-      "local": true
-    },
-    {
-      "headline": "Fullerton Approves Tobacco Retail Licensing and Flavored Tobacco Restrictions",
-      "link": "https://fullertonobserver.com/2026/11/19/fullerton-approves-tobacco-retail-licensing-and-flavored-tobacco-restrictions/?utm_source=rss&utm_medium=rss&utm_campaign=fullerton-approves-tobacco-retail-licensing-and-flavored-tobacco-restrictions",
-      "published": "2026-11-19T15:10:44Z",
-      "source": "Fullerton Observer",
-      "area": "Orange County",
-      "fetched_at": "2026-11-19T19:01:38Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Christmas Comes to Disneyland and Brings a Cuddly Monster",
-      "link": "https://lamag.com/disneyland/christmas-comes-to-disneyland-and-brings-a-cuddly-monster/",
-      "published": "2026-11-19T15:06:23Z",
-      "source": "Los Angeles Magazine",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:36Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Update on Toxins at property on Raymond",
-      "link": "https://fullertonobserver.com/2026/11/19/update-on-toxins-at-property-on-raymond/?utm_source=rss&utm_medium=rss&utm_campaign=update-on-toxins-at-property-on-raymond",
-      "published": "2026-11-19T15:05:06Z",
-      "source": "Fullerton Observer",
-      "area": "Orange County",
-      "fetched_at": "2026-11-19T19:01:38Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "L.A. Weekend Guide: Regent Santa Monica Beach Tree Lighting Ceremony, Dreamstate SoCal, The Win~Dow West Adams Opens",
-      "link": "https://lamag.com/arts-and-entertainment/la-weekend-guide-regent-santa-monica-beach-tree-lighting-ceremony-dreamstate-socal-the-window-west-adams-opens/",
-      "published": "2026-11-19T14:59:44Z",
-      "source": "Los Angeles Magazine",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:36Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Heavy rain drenches Southern California, triggers flash flood, evacuation warnings",
-      "link": "https://www.latimes.com/california/story/2026-11-19/socal-atmospheric-river-storm",
-      "published": "2026-11-19T14:56:07Z",
-      "source": "Los Angeles Times",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:29Z",
-      "category": "Weather"
-    },
-    {
-      "headline": "Pasadena Research Institute Opens Applications for Competitive 2027 Summer Science Programs",
-      "link": "https://pasadenanow.com/main/pasadena-research-institute-opens-applications-for-competitive-2027-summer-science-programs",
-      "published": "2026-11-19T14:40:36Z",
-      "source": "Pasadena Now",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:32Z",
-      "category": "Education"
-    },
-    {
-      "headline": "Absence of Air Traffic Controller at Burbank Airport Triggers Safety Concerns",
-      "link": "https://mynewsla.com/traffic/2026/11/19/pilots-scramble-to-land-at-burbank-airport-without-air-traffic-controller/",
-      "published": "2026-11-19T14:40:00Z",
-      "source": "MyNewsLA (City News Service)",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:35Z",
-      "category": "Traffic & Transit",
-      "local": true
-    },
-    {
-      "headline": "Rose Queen and Royal Court to Join Volunteers at John J. Kennedy Turkey Harvest Market Friday",
-      "link": "https://pasadenanow.com/main/rose-queen-and-royal-court-to-join-volunteers-at-john-j-kennedy-turkey-harvest-market-friday",
-      "published": "2026-11-19T14:37:45Z",
-      "source": "Pasadena Now",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:32Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Pasadena Unified Still Weighing Fate of Eliot Arts Magnet Tower as Rebuilding Plans Advance",
-      "link": "https://pasadenanow.com/main/pasadena-unified-still-weighing-fate-of-eliot-arts-magnet-tower-as-rebuilding-plans-advance",
-      "published": "2026-11-19T14:34:50Z",
-      "source": "Pasadena Now",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:32Z",
-      "category": "Education"
-    },
-    {
-      "headline": "LA County Film Production Falls 52%, Supervisors Seek Federal Tax Credit",
-      "link": "https://pasadenanow.com/main/la-county-film-production-falls-52-supervisors-seek-federal-tax-credit",
-      "published": "2026-11-19T14:32:16Z",
-      "source": "Pasadena Now",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:32Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "City Seeks Residents’ Ideas for Washington Park Stormwater Project",
-      "link": "https://pasadenanow.com/main/city-seeks-residents-ideas-for-washington-park-stormwater-project",
-      "published": "2026-11-19T14:30:36Z",
-      "source": "Pasadena Now",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:32Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Homeowners Face November 25 Deadline for County-Funded Lead Soil Cleanup",
-      "link": "https://pasadenanow.com/main/homeowners-face-november-25-deadline-for-county-funded-lead-soil-cleanup",
-      "published": "2026-11-19T14:28:16Z",
-      "source": "Pasadena Now",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:32Z",
-      "category": "Development & Housing"
-    },
-    {
-      "headline": "UCLA to Remove Rose Bowl Tarps for Rivalry Game Against USC",
-      "link": "https://pasadenanow.com/main/ucla-to-remove-rose-bowl-tarps-for-rivalry-game-against-usc",
-      "published": "2026-11-19T14:19:50Z",
-      "source": "Pasadena Now",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:32Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Committee to Discuss Opening of Bad Weather Shelter, Possible Expansion of Motel Vouchers",
-      "link": "https://pasadenanow.com/main/committee-to-discuss-opening-of-bad-weather-shelter-possible-expansion-of-motel-vouchers",
-      "published": "2026-11-19T14:19:20Z",
-      "source": "Pasadena Now",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:32Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Pasadena Humane Removes 38 Dogs From Home Under Search Warrant",
-      "link": "https://pasadenanow.com/main/pasadena-humane-removes-38-dogs-from-home-under-search-warrant",
-      "published": "2026-11-19T14:16:02Z",
-      "source": "Pasadena Now",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:32Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Federal Appeals Court in Pasadena to Hear Challenge to ICE Home-Arrest Policy",
-      "link": "https://pasadenanow.com/main/federal-appeals-court-in-pasadena-to-hear-challenge-to-ice-home-arrest-policy",
-      "published": "2026-11-19T14:14:51Z",
-      "source": "Pasadena Now",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:32Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "LBUSD says it can’t find anything wrong with classrooms where dozens of kids got sick",
-      "link": "https://lbpost.com/news/education/mysterious-sickness-long-beach-unified-monroe",
-      "published": "2026-11-19T14:00:00Z",
-      "source": "Long Beach Post",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:29Z",
-      "category": "Education"
-    },
-    {
-      "headline": "What goes more than 60 mph and was probably built by a 13-year-old? These Eastside minibikes",
-      "link": "https://thelalocal.org/neighborhoods/east-la/eastside-minibikes-culture-teen-mechanics/",
-      "published": "2026-11-19T14:00:00Z",
-      "source": "Boyle Heights Beat",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:31Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Does Orange County Disown the Duke?",
-      "link": "https://voiceofoc.org/2026/11/does-orange-county-disown-the-duke/",
-      "published": "2026-11-19T13:58:00Z",
-      "source": "Voice of OC",
-      "area": "Orange County",
-      "fetched_at": "2026-11-19T19:01:32Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Powerful storm targets Southern California, triggers flood threat",
-      "link": "https://ktla.com/news/california/southern-california-storm-flood-watch-rain-2/",
-      "published": "2026-11-19T13:33:04Z",
-      "source": "KTLA",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:33Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "Dune: The Experience preview",
-      "link": "https://ktla.com/news/local-news/dune-the-experience-preview/",
-      "published": "2026-11-19T13:26:07Z",
-      "source": "KTLA",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:33Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Universities came down hard on student encampments. Where did the protest energy go?",
-      "link": "https://laist.com/news/education/highered-ucla-protest-movement-israel-palestine-gaza-encampments",
-      "published": "2026-11-19T13:00:00Z",
-      "source": "LAist",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:29Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "UCLA police will add a weapon in their collection that LAPD was banned from using on crowds",
-      "link": "https://laist.com/news/education/ucla-police-weapon-purchase-authorization-40mm-drones-pepperballs",
-      "published": "2026-11-19T13:00:00Z",
-      "source": "LAist",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:29Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Newsom touts an AI kill switch to halt dangerous OpenAI, Anthropic releases",
-      "link": "https://laist.com/news/politics/newsom-touts-an-ai-kill-switch-to-halt-dangerous-openai-anthropic-releases",
-      "published": "2026-11-19T13:00:00Z",
-      "source": "LAist",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:29Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Lopez: From moats and waterfalls to sagging floors and no hot water, L.A. real estate has it all",
-      "link": "https://www.latimes.com/california/story/2026-11-19/from-moats-waterfalls-to-sagging-floors-no-hot-water-la-real-estate-has-it-all",
-      "published": "2026-11-19T13:00:00Z",
-      "source": "Los Angeles Times",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:29Z",
-      "category": "Development & Housing"
-    },
-    {
-      "headline": "Vibrant Vegan Chinese",
-      "link": "https://www.theeastsiderla.com/news/daily_digest_morning_edition/vibrant-vegan-chinese/article_132b8ea2-7568-45d8-a226-efee550bafe7.html",
-      "published": "2026-11-19T13:00:00Z",
-      "source": "The Eastsider LA",
-      "area": "Los Angeles County",
-      "fetched_at": "2026-11-19T19:01:38Z",
-      "category": "Other",
       "local": true
     }
   ],
