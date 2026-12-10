@@ -1,11 +1,586 @@
 {
-  "generated_at": "2026-12-09T04:25:12Z",
+  "generated_at": "2026-12-10T01:01:26Z",
   "name": "Richmond, VA",
   "areas": [
     "Richmond",
     "Henrico & Hanover"
   ],
   "articles": [
+    {
+      "headline": "New bill would give Virginia localities a say in where Valley Link can put controversial transmission lines",
+      "link": "https://www.wric.com/news/local-news/new-bill-local-government-authority-valley-link-projects/",
+      "published": "2026-12-10T00:48:35Z",
+      "source": "WRIC 8 News",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "First Alert Forecast: Spotty shower chance tonight",
+      "link": "https://www.12onyourside.com/2026/12/09/first-alert-forecast-seasonally-cold-wednesday-ahead-next-system/",
+      "published": "2026-12-10T00:38:02Z",
+      "source": "NBC12",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "MAP: Where Virginians sick with measles live as second outbreak hits state in 2026",
+      "link": "https://www.wric.com/health/map-where-virginians-with-measles-live-updated-dec-2026/",
+      "published": "2026-12-10T00:21:39Z",
+      "source": "WRIC 8 News",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Health"
+    },
+    {
+      "headline": "‘America’s first extreme sport’: See Indian relay racing",
+      "link": "https://www.12onyourside.com/2026/12/10/americas-first-extreme-sport-see-indian-relay-racing/",
+      "published": "2026-12-10T00:16:25Z",
+      "source": "NBC12",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Capital Area Health Network failed to fulfill $2M Medicaid repayment plan, state says",
+      "link": "https://www.wtvr.com/news/local-news/capital-area-health-network-failed-to-fulfill-2m-medicaid-repayment-plan-state-says",
+      "published": "2026-12-10T00:09:05Z",
+      "source": "WTVR CBS 6",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:11Z",
+      "category": "Health"
+    },
+    {
+      "headline": "2 arrested in shooting death of grandmother working at Popeyes",
+      "link": "https://www.12onyourside.com/2026/12/09/2-arrested-shooting-death-grandmother-working-popeyes/",
+      "published": "2026-12-09T23:32:31Z",
+      "source": "NBC12",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Henrico’s $20 million ‘Living Building’ aims to bring sustainability lessons to life",
+      "link": "https://www.wric.com/news/local-news/henrico-county/henricos-20-million-living-building-aims-to-bring-sustainability-lessons-to-life/",
+      "published": "2026-12-09T23:20:43Z",
+      "source": "WRIC 8 News",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Other"
+    },
+    {
+      "headline": "8News talks with a furry friend to learn about Butt Rub and Scrub Dog Wash",
+      "link": "https://www.wric.com/in-studio-interviews/8news-learns-butt-rub-and-scrub-dog-wash/",
+      "published": "2026-12-09T23:08:13Z",
+      "source": "WRIC 8 News",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Other"
+    },
+    {
+      "headline": "50+ measles cases in Virginia since mid-October",
+      "link": "https://www.12onyourside.com/2026/12/09/50-measles-cases-virginia-since-mid-october/",
+      "published": "2026-12-09T22:59:55Z",
+      "source": "NBC12",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "Another measles outbreak hits Central Virginia, nearly 60 people sick",
+      "link": "https://www.wric.com/health/second-measles-outbreak-central-virginia-2026/",
+      "published": "2026-12-09T22:58:39Z",
+      "source": "WRIC 8 News",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Health"
+    },
+    {
+      "headline": "VDH confirms measles outbreak in multiple central, southwest Virginia counties",
+      "link": "https://www.wtvr.com/news/local-news/vdh-confirms-measles-outbreak-in-multiple-central-southwest-virginia-counties",
+      "published": "2026-12-09T22:39:11Z",
+      "source": "WTVR CBS 6",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:11Z",
+      "category": "Health"
+    },
+    {
+      "headline": "Henrico sees 12th rabies case in 2026 after dogs exposed to rabid raccoon",
+      "link": "https://www.wric.com/news/local-news/henrico-county/rabid-raccoon-dogs-12th-rabies-case-2026/",
+      "published": "2026-12-09T22:37:03Z",
+      "source": "WRIC 8 News",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Republican state senator proposes temporary gas tax suspension",
+      "link": "https://www.wric.com/news/politics/capitol-connection/republican-state-senator-proposes-temporary-gas-tax-suspension/",
+      "published": "2026-12-09T22:22:01Z",
+      "source": "WRIC 8 News",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Henrico planners to hear proposal for four warehouses, Beulah Road realignment • RIC plans nearly $880M in projects, including new security checkpoint",
+      "link": "https://www.henricocitizen.com/henriconewsflashdec92026/",
+      "published": "2026-12-09T22:12:36Z",
+      "source": "The Henrico Citizen",
+      "area": "Henrico & Hanover",
+      "fetched_at": "2026-12-10T00:59:14Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Infant among 2 dead after crash involving EMS vehicle",
+      "link": "https://www.12onyourside.com/2026/12/09/infant-among-2-dead-after-crash-involving-ems-vehicle/",
+      "published": "2026-12-09T22:03:15Z",
+      "source": "NBC12",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Two inmates die after incident at Pocahontas State Correctional Center, officials investigating",
+      "link": "https://www.wric.com/news/virginia-news/western-virginia/two-inmates-dead-pocahontas-state-correctional-center/",
+      "published": "2026-12-09T22:00:11Z",
+      "source": "WRIC 8 News",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Two dogs exposed to rabies along Barksdale Road in Henrico",
+      "link": "https://richmond.com/news/local/article_65d2b6c4-d0e4-4369-9cca-08f28a430e82.html",
+      "published": "2026-12-09T21:45:00Z",
+      "source": "Richmond Times-Dispatch",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:11Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Shannon Taylor announces when she’ll step down as commonwealth’s attorney",
+      "link": "https://www.12onyourside.com/2026/12/09/shannon-taylor-announces-when-shell-step-down-commonwealths-attorney/",
+      "published": "2026-12-09T21:40:33Z",
+      "source": "NBC12",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Man who posed as a pilot to get hundreds of free flights banned from US",
+      "link": "https://www.12onyourside.com/2026/12/09/man-who-posed-pilot-get-hundreds-free-flights-banned-us/",
+      "published": "2026-12-09T21:37:01Z",
+      "source": "NBC12",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Traffic & Transit",
+      "local": true
+    },
+    {
+      "headline": "'An Evening of Alton Brown' comes to Richmond in March",
+      "link": "https://www.wric.com/news/local-news/richmond/an-evening-of-alton-brown-march/",
+      "published": "2026-12-09T21:25:26Z",
+      "source": "WRIC 8 News",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Trinity Episcopal finishes independent investigation into alleged sexual misconduct",
+      "link": "https://www.wric.com/news/local-news/richmond/trinity-independent-investigation-concluded/",
+      "published": "2026-12-09T21:24:19Z",
+      "source": "WRIC 8 News",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Poppy the pygmy hippo celebrates her 2nd birthday at Metro Richmond Zoo",
+      "link": "https://www.wtvr.com/news/local-news/poppy-the-pygmy-hippo-celebrates-her-2nd-birthday-at-metro-richmond-zoo",
+      "published": "2026-12-09T21:09:55Z",
+      "source": "WTVR CBS 6",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:11Z",
+      "category": "Traffic & Transit"
+    },
+    {
+      "headline": "Sadler Road closure to begin Dec. 14 as improvement project continues",
+      "link": "https://www.henricocitizen.com/sadler-road-closure-to-begin-dec-14-as-improvement-project-continues/",
+      "published": "2026-12-09T20:54:38Z",
+      "source": "The Henrico Citizen",
+      "area": "Henrico & Hanover",
+      "fetched_at": "2026-12-10T00:59:14Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Henrico students, county leaders celebrate construction milestone at Wilton Farm Living Building",
+      "link": "https://www.12onyourside.com/2026/12/09/henricos-living-building-takes-shape/",
+      "published": "2026-12-09T20:41:58Z",
+      "source": "NBC12",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "Prince George native makes it to ‘The Voice’ finals",
+      "link": "https://www.12onyourside.com/2026/12/09/prince-george-native-makes-it-voice-finals/",
+      "published": "2026-12-09T20:39:12Z",
+      "source": "NBC12",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "12th case of rabies confirmed in Henrico",
+      "link": "https://www.12onyourside.com/2026/12/09/12th-case-rabies-confirmed-henrico/",
+      "published": "2026-12-09T20:04:12Z",
+      "source": "NBC12",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Older adults reported losing more than $3 billion to fraud in 2025, FTC says",
+      "link": "https://www.12onyourside.com/2026/12/09/older-adults-reported-losing-more-than-3-billion-fraud-2025-ftc-says/",
+      "published": "2026-12-09T19:43:42Z",
+      "source": "NBC12",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "The RH&G Report",
+      "link": "https://richmondmagazine.com/home/latest/rhg-report-december-2026/",
+      "published": "2026-12-09T19:40:00Z",
+      "source": "Richmond Magazine",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:11Z",
+      "category": "Other"
+    },
+    {
+      "headline": "‘Senseless act’: Mom dies days after being hit by brick while riding bus",
+      "link": "https://www.12onyourside.com/2026/12/09/senseless-act-mom-dies-days-after-being-hit-by-brick-while-riding-bus/",
+      "published": "2026-12-09T19:33:42Z",
+      "source": "NBC12",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Purveyor: Firdaus Chocolate",
+      "link": "https://richmondmagazine.com/restaurants-in-richmond/purveyor-firdaus-chocolate/",
+      "published": "2026-12-09T19:02:00Z",
+      "source": "Richmond Magazine",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:11Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Taylor Swift, ‘Yesteryear’ are top Google trends in Richmond",
+      "link": "https://richmond.com/news/local/article_b5dd6547-3e10-4549-98f3-a2504a802dc8.html",
+      "published": "2026-12-09T19:00:00Z",
+      "source": "Richmond Times-Dispatch",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:11Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Coffee carts, breakfast cocktails and a cat lounge: Here’s what’s new in RVA in December",
+      "link": "https://www.12onyourside.com/2026/12/09/coffee-carts-breakfast-cocktails-cat-lounge-heres-whats-new-rva-december/",
+      "published": "2026-12-09T18:53:44Z",
+      "source": "NBC12",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Feeling the Grind",
+      "link": "https://styleweekly.com/feeling-the-grind/",
+      "published": "2026-12-09T18:45:18Z",
+      "source": "Style Weekly",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:12Z",
+      "category": "Health"
+    },
+    {
+      "headline": "Richmond-area real estate groups name 2027 leaders, honor Gauthier",
+      "link": "https://www.henricocitizen.com/richmond-area-real-estate-groups-name-2027-leaders-honor-gauthier/",
+      "published": "2026-12-09T18:41:45Z",
+      "source": "The Henrico Citizen",
+      "area": "Henrico & Hanover",
+      "fetched_at": "2026-12-10T00:59:14Z",
+      "category": "Development & Housing"
+    },
+    {
+      "headline": "Henrico Fur Finder: Dec. 9, 2026",
+      "link": "https://www.henricocitizen.com/henrico-fur-finder-dec-9-2026/",
+      "published": "2026-12-09T18:02:00Z",
+      "source": "The Henrico Citizen",
+      "area": "Henrico & Hanover",
+      "fetched_at": "2026-12-10T00:59:14Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "'It Takes a Village: Richmond's Approach to Gun Violence' documentary trailer released",
+      "link": "https://www.wric.com/news/taking-action/it-takes-a-village-richmonds-approach-to-gun-violence-doc-trailer/",
+      "published": "2026-12-09T17:19:20Z",
+      "source": "WRIC 8 News",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Drive Electric RVA plans holiday EV light show at Libbie Mill",
+      "link": "https://www.henricocitizen.com/drive-electric-rva-plans-holiday-ev-light-show-at-libbie-mill/",
+      "published": "2026-12-09T17:17:00Z",
+      "source": "The Henrico Citizen",
+      "area": "Henrico & Hanover",
+      "fetched_at": "2026-12-10T00:59:14Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Fun Lovers",
+      "link": "https://styleweekly.com/fun-lovers/",
+      "published": "2026-12-09T17:05:31Z",
+      "source": "Style Weekly",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:12Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Adult, infant killed in crash involving Buckingham Emergency Medical Services SUV",
+      "link": "https://www.wric.com/news/local-news/buckingham-county/adult-infant-killed-in-crash-involving-buckingham-emergency-medical-services-suv/",
+      "published": "2026-12-09T17:03:43Z",
+      "source": "WRIC 8 News",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Holiday Concerts",
+      "link": "https://styleweekly.com/holiday-concerts/",
+      "published": "2026-12-09T17:00:56Z",
+      "source": "Style Weekly",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:12Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "8News gets a decorating lesson from The Caring Cookie",
+      "link": "https://www.wric.com/in-studio-interviews/8news-decorating-lesson-the-caring-cookie/",
+      "published": "2026-12-09T16:28:06Z",
+      "source": "WRIC 8 News",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Other"
+    },
+    {
+      "headline": "NOTICE OF APPLICATION FOR VIRGINIA ABC LICENSE",
+      "link": "https://www.henricocitizen.com/notice-of-application-for-virginia-abc-license-5/",
+      "published": "2026-12-09T16:20:44Z",
+      "source": "The Henrico Citizen",
+      "area": "Henrico & Hanover",
+      "fetched_at": "2026-12-10T00:59:14Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Richmond Christmas Mother Fund reaches $207,153",
+      "link": "https://richmond.com/exclusive/christmas-mother/article_2fd2838a-1e6c-4348-96a4-ca99413cb8b7.html",
+      "published": "2026-12-09T16:00:00Z",
+      "source": "Richmond Times-Dispatch",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:11Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Henrico Property Transactions: Nov. 18-24, 2026",
+      "link": "https://www.henricocitizen.com/henrico-property-transactions-nov-18-24-2026/",
+      "published": "2026-12-09T15:59:00Z",
+      "source": "The Henrico Citizen",
+      "area": "Henrico & Hanover",
+      "fetched_at": "2026-12-10T00:59:14Z",
+      "category": "Development & Housing"
+    },
+    {
+      "headline": "Richmond turning up the volume for 36 Hours for Kids Radiothon",
+      "link": "https://www.wric.com/news/local-news/richmond/chor-vcu-radiothon-2026/",
+      "published": "2026-12-09T15:43:05Z",
+      "source": "WRIC 8 News",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Other"
+    },
+    {
+      "headline": "County moves to buy former Kmart off Nine Mile Road as part of its Rebuild Henrico initiative",
+      "link": "https://www.henricocitizen.com/county-moves-to-buy-former-kmart-off-nine-mile-road-as-part-of-its-rebuild-henrico-initiative/",
+      "published": "2026-12-09T15:10:53Z",
+      "source": "The Henrico Citizen",
+      "area": "Henrico & Hanover",
+      "fetched_at": "2026-12-10T00:59:14Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Henrico planners to hear proposal for four warehouses, Beulah Road realignment",
+      "link": "https://www.henricocitizen.com/henrico-planners-to-hear-proposal-for-four-warehouses-beulah-road-realignment/",
+      "published": "2026-12-09T15:04:04Z",
+      "source": "The Henrico Citizen",
+      "area": "Henrico & Hanover",
+      "fetched_at": "2026-12-10T00:59:14Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Task force nabs Henrico man accused of illegally dumping 500 tires in Richmond",
+      "link": "https://www.henricocitizen.com/task-force-nabs-henrico-man-accused-of-illegally-dumping-500-tires-in-richmond/",
+      "published": "2026-12-09T14:57:36Z",
+      "source": "The Henrico Citizen",
+      "area": "Henrico & Hanover",
+      "fetched_at": "2026-12-10T00:59:14Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Henrico Environmental Watch: Sewage overflow reported at Almond Creek, comments sought on Henrico gas pipeline work",
+      "link": "https://www.henricocitizen.com/henrico-environmental-watch-sewage-overflow-reported-at-almond-creek-comments-sought-on-henrico-gas-pipeline-work/",
+      "published": "2026-12-09T14:47:57Z",
+      "source": "The Henrico Citizen",
+      "area": "Henrico & Hanover",
+      "fetched_at": "2026-12-10T00:59:14Z",
+      "category": "Other"
+    },
+    {
+      "headline": "A Major Progression",
+      "link": "https://richmondmagazine.com/life-style/style/fan-guitar-ukulele/",
+      "published": "2026-12-09T14:44:00Z",
+      "source": "Richmond Magazine",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:11Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Hanover's Winter on the Green to return with Santa, holiday fun",
+      "link": "https://www.wric.com/news/local-news/hanover-county/winter-on-the-green-returning-dec-12/",
+      "published": "2026-12-09T14:10:50Z",
+      "source": "WRIC 8 News",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Atlantic Union Bank opens 2027 paid internship grant applications",
+      "link": "https://www.henricocitizen.com/atlantic-union-bank-opens-2027-paid-internship-grant-applications/",
+      "published": "2026-12-09T13:58:12Z",
+      "source": "The Henrico Citizen",
+      "area": "Henrico & Hanover",
+      "fetched_at": "2026-12-10T00:59:14Z",
+      "category": "Business"
+    },
+    {
+      "headline": "Henrico News Minute – Dec. 9, 2026",
+      "link": "https://www.henricocitizen.com/henrico-news-minute-dec-9-2026/",
+      "published": "2026-12-09T12:24:42Z",
+      "source": "The Henrico Citizen",
+      "area": "Henrico & Hanover",
+      "fetched_at": "2026-12-10T00:59:14Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Richmond photographer captures Hollywood Cemetery with new book, donates all proceeds",
+      "link": "https://richmond.com/life-entertainment/local/art-theater/article_7ebfba40-7c5f-4c81-bdd6-23c50b191998.html",
+      "published": "2026-12-09T12:00:00Z",
+      "source": "Richmond Times-Dispatch",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:11Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "This Day in Henrico History: Dec. 9 – A central Virginia earthquake shakes Henrico",
+      "link": "https://www.henricocitizen.com/this-day-in-henrico-history-2026-12-09/",
+      "published": "2026-12-09T11:13:00Z",
+      "source": "The Henrico Citizen",
+      "area": "Henrico & Hanover",
+      "fetched_at": "2026-12-10T00:59:14Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Up All Night Bakery in Northside sold again, this time to owners of nearby Little House Green Grocery",
+      "link": "https://richmondbizsense.com/2026/12/09/up-all-night-bakery-in-northside-sold-again-this-time-to-owners-of-nearby-little-house-green-grocery/",
+      "published": "2026-12-09T07:04:33Z",
+      "source": "Richmond BizSense",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:11Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "S.C. firm planning four-building warehouse park near RIC",
+      "link": "https://richmondbizsense.com/2026/12/09/s-c-firm-planning-four-building-warehouse-park-near-ric/",
+      "published": "2026-12-09T07:03:48Z",
+      "source": "Richmond BizSense",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:11Z",
+      "category": "Development & Housing"
+    },
+    {
+      "headline": "Former Vagabond restaurant next to The National to become Social House 700",
+      "link": "https://richmondbizsense.com/2026/12/09/former-vagabond-restaurant-next-to-the-national-to-become-social-house-700/",
+      "published": "2026-12-09T07:02:43Z",
+      "source": "Richmond BizSense",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:11Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Local dog kibble startup HumanFood expands with new flavors as it enters second year",
+      "link": "https://richmondbizsense.com/2026/12/09/local-dog-kibble-startup-humanfood-launches-expands-with-new-flavors-as-it-enters-second-year/",
+      "published": "2026-12-09T07:01:29Z",
+      "source": "Richmond BizSense",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:11Z",
+      "category": "Business"
+    },
+    {
+      "headline": "Breaking Ground: Local building permits for 12.9.26",
+      "link": "https://richmondbizsense.com/2026/12/09/breaking-ground-local-building-permits-for-12-9-26/",
+      "published": "2026-12-09T07:00:19Z",
+      "source": "Richmond BizSense",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:11Z",
+      "category": "Development & Housing"
+    },
+    {
+      "headline": "Commonwealth of Virginia, County of Henrico",
+      "link": "https://www.henricocitizen.com/commonwealth-of-virginia-county-of-henrico-22/",
+      "published": "2026-12-09T05:01:00Z",
+      "source": "The Henrico Citizen",
+      "area": "Henrico & Hanover",
+      "fetched_at": "2026-12-10T00:59:14Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Homicide victims honored at candlelight vigil in Henrico",
+      "link": "https://www.wric.com/news/local-news/henrico-county/homicide-victims-candlelight-vigil-2026/",
+      "published": "2026-12-09T04:30:51Z",
+      "source": "WRIC 8 News",
+      "area": "Richmond",
+      "fetched_at": "2026-12-10T00:59:13Z",
+      "category": "Crime & Safety"
+    },
     {
       "headline": "Parents, school leaders push for safety measures to stop fights at Thomas Dale High School",
       "link": "https://www.12onyourside.com/2026/12/09/parents-school-leaders-push-safety-measures-stop-fights-thomas-dale-high-school/",
@@ -6530,620 +7105,6 @@
       "area": "Henrico & Hanover",
       "fetched_at": "2026-11-26T02:30:22Z",
       "category": "Sports"
-    },
-    {
-      "headline": "The Macy’s Thanksgiving Day Parade has been postponed: When and how to watch it now",
-      "link": "https://www.12onyourside.com/2026/11/26/macys-thanksgiving-day-parade-has-been-postponed-when-how-watch-it-now/",
-      "published": "2026-11-26T00:48:27Z",
-      "source": "NBC12",
-      "area": "Richmond",
-      "fetched_at": "2026-11-26T02:30:21Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Ombudsman warns of dangers to children from Virginia's marijuana market",
-      "link": "https://www.wric.com/news/virginia-news/ombudsman-warns-dangers-children-marijuana/",
-      "published": "2026-11-25T23:23:37Z",
-      "source": "WRIC 8 News",
-      "area": "Richmond",
-      "fetched_at": "2026-11-26T02:30:21Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Storms postpone Macy’s Thanksgiving Day Parade",
-      "link": "https://www.12onyourside.com/2026/11/25/storms-postpone-macys-thanksgiving-day-parade/",
-      "published": "2026-11-25T23:22:30Z",
-      "source": "NBC12",
-      "area": "Richmond",
-      "fetched_at": "2026-11-26T02:30:21Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "'It's crazy:' Virginia couple out $20k after wedding venue catches on fire",
-      "link": "https://www.wric.com/news/taking-action/couple-out-20k-wedding-venue-catches-fire/",
-      "published": "2026-11-25T23:18:34Z",
-      "source": "WRIC 8 News",
-      "area": "Richmond",
-      "fetched_at": "2026-11-26T02:30:21Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Spanberger joins volunteers at The Giving Heart to prepare Thanksgiving meals",
-      "link": "https://www.wric.com/news/local-news/richmond/spanberger-volunteers-giving-heart-prepare-thanksgiving-meals/",
-      "published": "2026-11-25T23:10:22Z",
-      "source": "WRIC 8 News",
-      "area": "Richmond",
-      "fetched_at": "2026-11-26T02:30:21Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Henrico Fire shares safety tips on decorating for the holidays",
-      "link": "https://www.wric.com/news/local-news/henrico-county/safety-tips-decorating-for-holidays/",
-      "published": "2026-11-25T22:38:14Z",
-      "source": "WRIC 8 News",
-      "area": "Richmond",
-      "fetched_at": "2026-11-26T02:30:21Z",
-      "category": "Other"
-    },
-    {
-      "headline": "From Henrico firefighter to food influencer: The story behind 'Keep Keen Fed' • Henrico completes pedestrian beacon projects near two Three Chopt Road schools",
-      "link": "https://www.henricocitizen.com/henriconewsflashnov252026/",
-      "published": "2026-11-25T21:23:20Z",
-      "source": "The Henrico Citizen",
-      "area": "Henrico & Hanover",
-      "fetched_at": "2026-11-26T02:30:22Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Three dead after fiery early morning crash in Louisa",
-      "link": "https://www.wric.com/news/local-news/louisa-county/three-dead-after-fiery-early-morning-crash-in-louisa/",
-      "published": "2026-11-25T21:20:21Z",
-      "source": "WRIC 8 News",
-      "area": "Richmond",
-      "fetched_at": "2026-11-26T02:30:21Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Macy's Thanksgiving Day Parade postponed",
-      "link": "https://www.wric.com/news/macys-thanksgiving-day-parade-postponed/",
-      "published": "2026-11-25T21:19:53Z",
-      "source": "WRIC 8 News",
-      "area": "Richmond",
-      "fetched_at": "2026-11-26T02:30:21Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "3 people killed in fiery crash in Louisa County, VSP says",
-      "link": "https://www.wtvr.com/news/local-news/3-people-killed-in-fiery-crash-on-in-louisa-county-vsp-says",
-      "published": "2026-11-25T21:12:47Z",
-      "source": "WTVR CBS 6",
-      "area": "Richmond",
-      "fetched_at": "2026-11-26T02:30:20Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Three killed in Louisa County car crash",
-      "link": "https://www.12onyourside.com/2026/11/25/three-killed-louisa-county-car-crash/",
-      "published": "2026-11-25T21:09:16Z",
-      "source": "NBC12",
-      "area": "Richmond",
-      "fetched_at": "2026-11-26T02:30:21Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "‘Bless the people’: Henrico business owner donates hundreds of turkeys ahead of Thanksgiving",
-      "link": "https://www.12onyourside.com/2026/11/25/bless-people-henrico-business-owner-donates-hundreds-turkeys-ahead-thanksgiving/",
-      "published": "2026-11-25T21:06:17Z",
-      "source": "NBC12",
-      "area": "Richmond",
-      "fetched_at": "2026-11-26T02:30:21Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "‘A card that Henrico can play’: Water supply looms over Goochland data center debate",
-      "link": "https://www.wtvr.com/news/local-news/henrico-county/a-card-that-henrico-can-play-water-supply-looms-over-goochland-data-center-debate",
-      "published": "2026-11-25T20:57:10Z",
-      "source": "WTVR CBS 6",
-      "area": "Richmond",
-      "fetched_at": "2026-11-26T02:30:20Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Richmond Public Schools sees highest graduation rates in 19 years for class of 2026",
-      "link": "https://www.wric.com/news/local-news/richmond/rps-highest-graduation-rates-2026/",
-      "published": "2026-11-25T20:47:21Z",
-      "source": "WRIC 8 News",
-      "area": "Richmond",
-      "fetched_at": "2026-11-26T02:30:21Z",
-      "category": "Education"
-    },
-    {
-      "headline": "Henrico’s First Dog brings joy to all around him at Circuit Court",
-      "link": "https://www.12onyourside.com/2026/11/25/henricos-first-dog-brings-joy-all-around-him-circuit-court/",
-      "published": "2026-11-25T20:44:25Z",
-      "source": "NBC12",
-      "area": "Richmond",
-      "fetched_at": "2026-11-26T02:30:21Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Northbound Libbie Avenue closure planned Nov. 30-Dec. 4",
-      "link": "https://www.henricocitizen.com/northbound-libbie-avenue-closure-planned-nov-30-dec-4/",
-      "published": "2026-11-25T20:42:32Z",
-      "source": "The Henrico Citizen",
-      "area": "Henrico & Hanover",
-      "fetched_at": "2026-11-26T02:30:22Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Chesterfield Food Bank Outreach Center helping students this holiday season",
-      "link": "https://www.12onyourside.com/2026/11/25/chesterfield-food-bank-outreach-center-helping-students-this-holiday-season/",
-      "published": "2026-11-25T19:52:31Z",
-      "source": "NBC12",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:05Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Virginia judge dismisses charges against former Mormon bishop accused of sexually abusing daughter",
-      "link": "https://www.wtvr.com/news/local-news/virginia-judge-dismisses-charges-against-former-mormon-bishop-accused-of-sexually-abusing-daughter",
-      "published": "2026-11-25T19:44:21Z",
-      "source": "WTVR CBS 6",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:05Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Demolition for Richmond Coliseum set for 2027",
-      "link": "https://www.wric.com/news/local-news/richmond/demolition-for-richmond-coliseum-set-for-2027/",
-      "published": "2026-11-25T19:26:35Z",
-      "source": "WRIC 8 News",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:06Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Moving the needle on Route 5: How Varina High School is building champions on and off the field",
-      "link": "https://www.henricocitizen.com/moving-the-needle-on-route-5-how-varina-high-school-is-building-champions-on-and-off-the-field/",
-      "published": "2026-11-25T19:01:55Z",
-      "source": "The Henrico Citizen",
-      "area": "Henrico & Hanover",
-      "fetched_at": "2026-11-25T20:01:06Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Pay and job growth differ by industry, analysis finds",
-      "link": "https://www.12onyourside.com/2026/11/25/pay-job-growth-differ-by-industry-analysis-finds/",
-      "published": "2026-11-25T18:54:01Z",
-      "source": "NBC12",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Q&A: Kirsten Kaiser on playing Ralphie's mom ahead of 'A Christmas Story' opening in Richmond",
-      "link": "https://www.wric.com/news/local-news/richmond/qa-kirsten-kaiser-on-playing-ralphies-mom-ahead-of-a-christmas-story-opening-in-richmond/",
-      "published": "2026-11-25T18:44:31Z",
-      "source": "WRIC 8 News",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:06Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Remains found in Lunenburg County identified as missing 28-year-old man",
-      "link": "https://www.wtvr.com/news/local-news/remains-found-in-lunenburg-county-identified-as-missing-28-year-old-man",
-      "published": "2026-11-25T18:23:29Z",
-      "source": "WTVR CBS 6",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:05Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "28-year-old man missing out of Petersburg found dead in Lunenburg",
-      "link": "https://www.wric.com/news/local-news/lunenburg-county/28-year-old-man-missing-out-of-petersburg-found-dead-in-lunenburg/",
-      "published": "2026-11-25T18:09:28Z",
-      "source": "WRIC 8 News",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:06Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "8News learns about shopping local with Small Business Saturday",
-      "link": "https://www.wric.com/in-studio-interviews/shop-local-small-business-saturday/",
-      "published": "2026-11-25T18:05:45Z",
-      "source": "WRIC 8 News",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:06Z",
-      "category": "Business"
-    },
-    {
-      "headline": "An Opening for Adventure",
-      "link": "https://styleweekly.com/an-opening-for-adventure/",
-      "published": "2026-11-25T18:00:17Z",
-      "source": "Style Weekly",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:04Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "The Elizabeth Holmes Scandal: Crisis expert talks new film and Richmond's Theranos connection",
-      "link": "https://www.wtvr.com/news/local-news/the-elizabeth-holmes-scandal-crisis-expert-talks-new-film-and-richmonds-theranos-connection",
-      "published": "2026-11-25T17:37:46Z",
-      "source": "WTVR CBS 6",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:05Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Red Cross helping woman displaced by Chesterfield house explosion",
-      "link": "https://www.12onyourside.com/2026/11/25/red-cross-helping-woman-displaced-by-chesterfield-house-explosion/",
-      "published": "2026-11-25T17:35:07Z",
-      "source": "NBC12",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Former teacher arrested after alleged sexual relationship with student",
-      "link": "https://www.12onyourside.com/2026/11/25/former-teacher-arrested-after-alleged-sexual-relationship-with-student/",
-      "published": "2026-11-25T17:27:39Z",
-      "source": "NBC12",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:05Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Henrico Schools adds 20 electric buses to fleet",
-      "link": "https://www.henricocitizen.com/henrico-schools-adds-20-electric-buses-to-fleet/",
-      "published": "2026-11-25T17:21:00Z",
-      "source": "The Henrico Citizen",
-      "area": "Henrico & Hanover",
-      "fetched_at": "2026-11-25T20:01:06Z",
-      "category": "Education"
-    },
-    {
-      "headline": "VCU expert discusses cybersecurity concerns after technology outages",
-      "link": "https://www.12onyourside.com/2026/11/25/vcu-expert-discusses-cybersecurity-concerns-after-technology-outages/",
-      "published": "2026-11-25T17:03:49Z",
-      "source": "NBC12",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Time After Time",
-      "link": "https://styleweekly.com/time-after-time-2/",
-      "published": "2026-11-25T17:00:10Z",
-      "source": "Style Weekly",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:04Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "8News talks about healthy sides ahead of Thanksgiving",
-      "link": "https://www.wric.com/in-studio-interviews/healthy-sides-thanksgiving/",
-      "published": "2026-11-25T16:56:12Z",
-      "source": "WRIC 8 News",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:06Z",
-      "category": "Health"
-    },
-    {
-      "headline": "Virginia's premature birth rate below U.S. average, but remains higher for Black moms",
-      "link": "https://www.wric.com/news/virginia-news/virginia-premature-birth-rate-black-moms/",
-      "published": "2026-11-25T16:52:50Z",
-      "source": "WRIC 8 News",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:06Z",
-      "category": "Health"
-    },
-    {
-      "headline": "First Alert Forecast: Cloudy and breezy Wednesday, rain tonight",
-      "link": "https://www.12onyourside.com/2026/11/25/first-alert-forecast-nor-easter-aims-virginia-with-heavy-rain-wind-ahead/",
-      "published": "2026-11-25T16:45:59Z",
-      "source": "NBC12",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:05Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "Students put Sikh faith into action with Thanksgiving food drive",
-      "link": "https://richmond.com/news/local/article_2f5c70c6-57fb-4ad6-a4d3-b0864fbe17ff.html",
-      "published": "2026-11-25T16:45:00Z",
-      "source": "Richmond Times-Dispatch",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:03Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Henrico Fur Finder: Nov. 25, 2026",
-      "link": "https://www.henricocitizen.com/henrico-fur-finder-nov-25-2026/",
-      "published": "2026-11-25T16:41:30Z",
-      "source": "The Henrico Citizen",
-      "area": "Henrico & Hanover",
-      "fetched_at": "2026-11-25T20:01:06Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "What time do stores open on Black Friday? Your Central Virginia shopping guide",
-      "link": "https://www.12onyourside.com/2026/11/25/what-time-do-stores-open-black-friday-your-central-virginia-shopping-guide/",
-      "published": "2026-11-25T16:03:51Z",
-      "source": "NBC12",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:05Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "Virginia Down Syndrome Association pauses all programs, events amid 'financial crisis'",
-      "link": "https://www.henricocitizen.com/virginia-down-syndrome-association-pauses-all-programs-events-amid-financial-crisis/",
-      "published": "2026-11-25T15:51:00Z",
-      "source": "The Henrico Citizen",
-      "area": "Henrico & Hanover",
-      "fetched_at": "2026-11-25T20:01:06Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "12 Out the Door: Wednesday, November 25",
-      "link": "https://www.12onyourside.com/2026/11/25/12-out-door-wednesday-november-25/",
-      "published": "2026-11-25T15:26:01Z",
-      "source": "NBC12",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Sneak Peek: Inside Richmond Magazine’s December Issue",
-      "link": "https://richmondmagazine.com/sneak-peek-inside-december-2026-issue/",
-      "published": "2026-11-25T15:15:00Z",
-      "source": "Richmond Magazine",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:03Z",
-      "category": "Other"
-    },
-    {
-      "headline": "TSA officers discover blade concealed inside Sharpie at Richmond International Airport",
-      "link": "https://www.henricocitizen.com/tsa-officers-discover-blade-concealed-inside-sharpie-at-richmond-international-airport/",
-      "published": "2026-11-25T15:03:38Z",
-      "source": "The Henrico Citizen",
-      "area": "Henrico & Hanover",
-      "fetched_at": "2026-11-25T20:01:06Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "The 8-Bit Show: 2026 pop culture moments we're thankful for",
-      "link": "https://www.wric.com/livestreams/the-8-bit-show-2026-pop-culture-moments-were-thankful-for/",
-      "published": "2026-11-25T15:00:00Z",
-      "source": "WRIC 8 News",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:06Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Henrico Environmental Watch: Sewage spill reported in Flippen Creek, Three Lakes Park stream restoration out for bid",
-      "link": "https://www.henricocitizen.com/henrico-environmental-watch-sewage-spill-reported-in-flippen-creek-three-lakes-park-stream-restoration-out-for-bid/",
-      "published": "2026-11-25T14:51:10Z",
-      "source": "The Henrico Citizen",
-      "area": "Henrico & Hanover",
-      "fetched_at": "2026-11-25T20:01:06Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Henrico Property Transactions: Nov. 4-10, 2026",
-      "link": "https://www.henricocitizen.com/henrico-property-transactions-nov-4-10-2026/",
-      "published": "2026-11-25T14:23:37Z",
-      "source": "The Henrico Citizen",
-      "area": "Henrico & Hanover",
-      "fetched_at": "2026-11-25T20:01:06Z",
-      "category": "Development & Housing"
-    },
-    {
-      "headline": "Ashland Police seek help finding vehicle of interest in deadly hit-and-run",
-      "link": "https://www.wric.com/news/local-news/hanover-county/ashland-police-vehicle-deadly-hit-and-run/",
-      "published": "2026-11-25T14:00:06Z",
-      "source": "WRIC 8 News",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:06Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Virginia electric bills could rank fifth-highest in the country, analysis finds",
-      "link": "https://www.wric.com/news/virginia-news/virginia-electric-bills-fifth-highest/",
-      "published": "2026-11-25T12:29:02Z",
-      "source": "WRIC 8 News",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:06Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Southampton Elementary names interim principal after surprise exit",
-      "link": "https://www.12onyourside.com/2026/11/23/southampton-elementary-principal-steps-down-after-2-years/",
-      "published": "2026-11-25T12:28:01Z",
-      "source": "NBC12",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:05Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Richmond Christmas Mother Fund reaches $130,446",
-      "link": "https://richmond.com/exclusive/christmas-mother/article_cc4bd345-655f-4e13-a82d-39f22f7e8725.html",
-      "published": "2026-11-25T12:00:00Z",
-      "source": "Richmond Times-Dispatch",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:03Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Could the Nor'easter knock out power? Here’s how to check and report outages",
-      "link": "https://www.12onyourside.com/2026/11/25/could-noreaster-knock-out-power-heres-how-check-report-outages/",
-      "published": "2026-11-25T11:56:12Z",
-      "source": "NBC12",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:05Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "1 dead after Forest Hill Avenue motorcycle crash",
-      "link": "https://www.12onyourside.com/2026/11/25/1-dead-after-forest-hill-avenue-motorcycle-crash/",
-      "published": "2026-11-25T11:46:55Z",
-      "source": "NBC12",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:05Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "This Day in Henrico History: Nov. 25 – Future Virginia judge William Wood Crump is born",
-      "link": "https://www.henricocitizen.com/this-day-in-henrico-history-nov-25-2026/",
-      "published": "2026-11-25T11:45:00Z",
-      "source": "The Henrico Citizen",
-      "area": "Henrico & Hanover",
-      "fetched_at": "2026-11-25T20:01:06Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Traveling for Thanksgiving? Here’s how to check traffic and weather",
-      "link": "https://www.12onyourside.com/2026/11/24/traveling-thanksgiving-heres-how-check-traffic-weather-virginia/",
-      "published": "2026-11-25T11:24:42Z",
-      "source": "NBC12",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:05Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "Man returns home after months away to find 5 strangers living there, police say",
-      "link": "https://www.12onyourside.com/2026/11/25/man-returns-home-after-months-away-find-5-strangers-living-there-police-say/",
-      "published": "2026-11-25T11:06:08Z",
-      "source": "NBC12",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:05Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Lego about halfway to hiring goal for $1B Chesterfield factory slated to open next year",
-      "link": "https://richmondbizsense.com/2026/11/25/lego-about-halfway-to-hiring-goal-for-1b-chesterfield-factory-slated-to-open-next-year/",
-      "published": "2026-11-25T07:04:57Z",
-      "source": "Richmond BizSense",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:04Z",
-      "category": "Business"
-    },
-    {
-      "headline": "RIC issues RFP for new ‘premium passenger’ lounge",
-      "link": "https://richmondbizsense.com/2026/11/25/airport-commission-issues-rfp-for-new-premium-passenger-lounge/",
-      "published": "2026-11-25T07:03:19Z",
-      "source": "Richmond BizSense",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:04Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Capital Region Land Conservancy secures largest-ever easement with 1,100-acre deal in Hanover",
-      "link": "https://richmondbizsense.com/2026/11/25/capital-region-land-conservancy-secures-largest-ever-easement-with-1100-acre-deal-in-hanover/",
-      "published": "2026-11-25T07:02:26Z",
-      "source": "Richmond BizSense",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:04Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Sister business owners opening dual design-tutoring office in West End",
-      "link": "https://richmondbizsense.com/2026/11/25/sister-business-owners-opening-dual-design-tutoring-office-in-west-end/",
-      "published": "2026-11-25T07:01:44Z",
-      "source": "Richmond BizSense",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:04Z",
-      "category": "Development & Housing"
-    },
-    {
-      "headline": "The Docket: Local court roundup for 11.25.26",
-      "link": "https://richmondbizsense.com/2026/11/25/the-docket-local-court-roundup-for-11-25-26/",
-      "published": "2026-11-25T07:01:13Z",
-      "source": "Richmond BizSense",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:04Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Breaking Ground: Local building permits for 11.25.26",
-      "link": "https://richmondbizsense.com/2026/11/25/breaking-ground-local-building-permits-for-11-25-26/",
-      "published": "2026-11-25T07:00:52Z",
-      "source": "Richmond BizSense",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:04Z",
-      "category": "Development & Housing"
-    },
-    {
-      "headline": "CLOSURE OF LAKESIDE PRIMARY CARE",
-      "link": "https://www.henricocitizen.com/closure-of-lakeside-primary-care/",
-      "published": "2026-11-25T05:01:00Z",
-      "source": "The Henrico Citizen",
-      "area": "Henrico & Hanover",
-      "fetched_at": "2026-11-25T20:01:06Z",
-      "category": "Other"
-    },
-    {
-      "headline": "ORDER OF PUBLICATION",
-      "link": "https://www.henricocitizen.com/order-of-publication-321/",
-      "published": "2026-11-25T05:01:00Z",
-      "source": "The Henrico Citizen",
-      "area": "Henrico & Hanover",
-      "fetched_at": "2026-11-25T20:01:06Z",
-      "category": "Other"
-    },
-    {
-      "headline": "ORDER OF PUBLICATION",
-      "link": "https://www.henricocitizen.com/order-of-publication-318/",
-      "published": "2026-11-25T05:01:00Z",
-      "source": "The Henrico Citizen",
-      "area": "Henrico & Hanover",
-      "fetched_at": "2026-11-25T20:01:06Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Trustee's Sale",
-      "link": "https://www.henricocitizen.com/trustees-sale-264/",
-      "published": "2026-11-25T05:01:00Z",
-      "source": "The Henrico Citizen",
-      "area": "Henrico & Hanover",
-      "fetched_at": "2026-11-25T20:01:06Z",
-      "category": "Other"
-    },
-    {
-      "headline": "TRUSTEE’S SALE",
-      "link": "https://www.henricocitizen.com/trustees-sale-199/",
-      "published": "2026-11-25T05:01:00Z",
-      "source": "The Henrico Citizen",
-      "area": "Henrico & Hanover",
-      "fetched_at": "2026-11-25T20:01:06Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Measles on the rise again in Virginia, sickening dozens in just over a month",
-      "link": "https://www.wric.com/health/virginia-measles-surge-october-november-vdh/",
-      "published": "2026-11-25T04:26:52Z",
-      "source": "WRIC 8 News",
-      "area": "Richmond",
-      "fetched_at": "2026-11-25T20:01:06Z",
-      "category": "Health"
     }
   ],
   "link_only": [
