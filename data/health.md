@@ -1,12 +1,14 @@
 # Source health
 
-Generated 2026-12-11 09:58Z.
+Generated 2026-12-12 03:29Z.
 
 Active feeds: 679 · link-only: 303 · paused: 1
 
 ## Atlanta, GA
 
 - **no stories yet** Reporter Newspapers
+- **failing** Marietta Daily Journal: 3 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **silent** Henry Herald: newest story 10 days old
 - **no stories yet** Gwinnett Citizen
 
 ## Birmingham, AL
@@ -16,53 +18,50 @@ Active feeds: 679 · link-only: 303 · paused: 1
 ## Boston, MA
 
 - **no stories yet** Jamaica Plain Gazette
-- **failing** Gloucester Daily Times: 6 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Charlotte, NC
 
 - **no stories yet** Mooresville Tribune
 
-## Cincinnati, OH
-
-- **failing** The News Record (UC): 4 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
-
 ## Cleveland, OH
 
-- **silent** The Cleveland Heights Patch / Heights Observer: newest story 10 days old
+- **silent** The Cleveland Heights Patch / Heights Observer: newest story 11 days old
 
 ## Columbus, OH
 
-- **failing** Delaware Gazette: 107 runs in a row (PermissionError: robots.txt disallows this feed)
-- **failing** Marysville Journal-Tribune: 42 runs in a row (PermissionError: robots.txt disallows this feed)
-- **failing** Circleville Herald: 3 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **failing** Delaware Gazette: 108 runs in a row (PermissionError: robots.txt disallows this feed)
+- **failing** Marysville Journal-Tribune: 43 runs in a row (PermissionError: robots.txt disallows this feed)
+- **silent** Circleville Herald: newest story 16 days old
 
 ## Dallas–Fort Worth, TX
 
 - **no stories yet** Plano Star Courier (Star Local Media)
 
-## Denver, CO
-
-- **failing** Douglas County News-Press: 5 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
-
 ## Indianapolis, IN
 
-- **failing** Greenfield Daily Reporter: 107 runs in a row (PermissionError: robots.txt disallows this feed)
+- **failing** Greenfield Daily Reporter: 108 runs in a row (PermissionError: robots.txt disallows this feed)
 
 ## Jacksonville, FL
 
-- **silent** WJCT News: newest story 16 days old
+- **silent** WJCT News: newest story 17 days old
 
 ## Los Angeles, CA
 
-- **silent** Irvine Standard: newest story 22 days old
+- **silent** Irvine Standard: newest story 23 days old
 
 ## Louisville, KY
 
-- **silent** LEO Weekly: newest story 10 days old
-- **failing** The News and Tribune (Jeffersonville): 14 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **silent** LEO Weekly: newest story 11 days old
+- **failing** The News and Tribune (Jeffersonville): 15 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+
+## Memphis, TN
+
+- **failing** The Evening Times (West Memphis): 3 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Minneapolis–St. Paul, MN
 
+- **silent** Park Bugle: newest story 10 days old
+- **silent** Hmong Times: newest story 10 days old
 - **no stories yet** Stillwater Gazette
 
 ## New York, NY
@@ -70,52 +69,45 @@ Active feeds: 679 · link-only: 303 · paused: 1
 - **no stories yet** Queens Post
 - **no stories yet** Astoria Post
 - **no stories yet** Norwood News
-- **failing** Long Island Business News: 58 runs in a row (HTTPError: HTTP Error 403: Forbidden)
+- **failing** Long Island Business News: 59 runs in a row (HTTPError: HTTP Error 403: Forbidden)
 
 ## Oklahoma City, OK
 
-- **silent** The City Sentinel: newest story 19 days old
-- **failing** The Journal Record: 58 runs in a row (HTTPError: HTTP Error 403: Forbidden)
-- **silent** Oklahoma Magazine: newest story 10 days old
+- **silent** The City Sentinel: newest story 20 days old
+- **failing** The Journal Record: 59 runs in a row (HTTPError: HTTP Error 403: Forbidden)
+- **silent** Oklahoma Magazine: newest story 11 days old
+- **silent** Edmond Life & Leisure: newest story 10 days old
 
 ## Orlando, FL
 
-- **failing** Florida Courier Orlando: 8 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **failing** Florida Courier Orlando: 9 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Pittsburgh, PA
 
-- **silent** Pittsburgh Post-Gazette: newest story 24 days old
+- **silent** Pittsburgh Post-Gazette: newest story 25 days old
 
 ## Portland, OR
 
-- **silent** Southeast Examiner: newest story 13 days old
+- **silent** Southeast Examiner: newest story 14 days old
 
 ## Providence, RI
 
 - **no stories yet** The Public's Radio
-- **failing** The Sun Chronicle (Attleboro): 3 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **failing** The Sun Chronicle (Attleboro): 4 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Raleigh, NC
 
-- **silent** Walter Magazine: newest story 15 days old
+- **silent** Walter Magazine: newest story 16 days old
 
 ## Riverside–San Bernardino, CA
 
-- **silent** Highlander (UCR): newest story 10 days old
-- **failing** Big Bear Grizzly: 27 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
-
-## Sacramento, CA
-
-- **failing** Mountain Democrat (Placerville): 3 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **silent** Highlander (UCR): newest story 11 days old
+- **failing** Big Bear Grizzly: 28 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Seattle, WA
 
-- **failing** West Seattle Blog: 4 runs in a row (HTTPError: HTTP Error 503: Service Unavailable)
-
-## Tampa–St. Petersburg, FL
-
-- **failing** Bay Soundings: 4 runs in a row (PermissionError: robots.txt disallows this feed)
+- **failing** West Seattle Blog: 5 runs in a row (HTTPError: HTTP Error 503: Service Unavailable)
 
 ## Washington, DC
 
-- **failing** Greater Greater Washington: 74 runs in a row (HTTPError: HTTP Error 403: Forbidden)
+- **failing** Greater Greater Washington: 75 runs in a row (HTTPError: HTTP Error 403: Forbidden)
