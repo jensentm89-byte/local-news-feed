@@ -1,11 +1,412 @@
 {
-  "generated_at": "2026-12-13T08:17:02Z",
+  "generated_at": "2026-12-14T02:02:43Z",
   "name": "Indianapolis, IN",
   "areas": [
     "Indianapolis",
     "Surrounding Counties"
   ],
   "articles": [
+    {
+      "headline": "Neem leaf powder recalled nationwide due to salmonella concerns",
+      "link": "https://www.wthr.com/article/news/nation-world/neem-leaf-powder-recalled-nationwide-salmonella/507-98ad1e50-b84f-4086-9076-c35bee19318b",
+      "published": "2026-12-14T01:19:21Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "IMPD investigating shooting on Indy's northeast side",
+      "link": "https://www.wthr.com/article/news/crime/impd-investigating-shooting-indianapolis-northeast-side-3900-strathmore-drive/531-85dea394-5d17-4ff3-9f44-1d9ca1538d12",
+      "published": "2026-12-14T01:14:42Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "19-year-old man killed after being shot inside Foot Locker store at College Mall in Bloomington",
+      "link": "https://www.wthr.com/article/news/crime/active-shooter-college-mall-bloomington-indiana/531-dd9bb773-99b7-400e-8626-20499b880127",
+      "published": "2026-12-14T00:43:19Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Judge blocks Trump’s DC golf course redo in latest setback for the president’s Washington revamp",
+      "link": "https://www.wthr.com/article/news/nation-world/judge-blocks-trumps-dc-golf-course-redo/507-f9a447ad-1846-49bb-b47f-1ef755e7080e",
+      "published": "2026-12-13T23:53:09Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Carmel PD: 20-year-old man arrested after four month old's death",
+      "link": "https://fox59.com/news/carmel-pd-20-year-old-man-arrested-after-four-month-olds-death/",
+      "published": "2026-12-13T22:45:23Z",
+      "source": "FOX59",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:08Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "19-year-old dead after shooting at College Mall near Indiana University",
+      "link": "https://fox59.com/news/police-investigating-an-active-shooter-at-college-mall-near-indiana-university/",
+      "published": "2026-12-13T22:24:15Z",
+      "source": "FOX59",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:08Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "No ongoing threat after shooting kills 1 at College Mall in Bloomington, IU police say",
+      "link": "https://www.wishtv.com/news/crime-watch-8/no-ongoing-threat-after-shooting-kills-1-at-college-mall-in-bloomington-iu-police-say/",
+      "published": "2026-12-13T22:11:02Z",
+      "source": "WISH-TV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "19-year-old shot and killed inside Foot Locker store at College Mall in Bloomington",
+      "link": "https://www.wrtv.com/news/crime/19-year-old-shot-and-killed-inside-foot-locker-store-at-college-mall-in-bloomington/",
+      "published": "2026-12-13T22:11:02Z",
+      "source": "WRTV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Indianapolis City-County Council to consider $5.4M increase for Fieldhouse District",
+      "link": "https://www.wthr.com/article/news/local/indianapolis-city-county-council-to-consider-54-million-dollar-increase-fieldhouse-district/531-2e8e256a-65bd-4596-987d-0d778f48b081",
+      "published": "2026-12-13T21:41:57Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Benton County Sheriff's Office searching for missing teen",
+      "link": "https://fox59.com/news/benton-county-sheriffs-office-searching-for-missing-teen/",
+      "published": "2026-12-13T21:37:30Z",
+      "source": "FOX59",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:08Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Indianapolis father arrested in his 4-month-old son’s death",
+      "link": "https://www.wishtv.com/news/crime-watch-8/indianapolis-father-arrested-in-his-4-month-old-sons-death/",
+      "published": "2026-12-13T21:04:24Z",
+      "source": "WISH-TV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Carmel police arrest father after his 4-month-old son’s death",
+      "link": "https://www.wrtv.com/news/crime/carmel-police-arrest-father-after-his-4-month-old-sons-death/",
+      "published": "2026-12-13T21:04:24Z",
+      "source": "WRTV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Carmel police arrest 20-year-old Indy man after infant's death",
+      "link": "https://www.wthr.com/article/news/crime/carmel-indiana-police-arrest-20-year-old-indianapolis-man-four-month-old-infants-death/531-0081139a-8c19-4cdd-b168-ef192b079aca",
+      "published": "2026-12-13T20:59:16Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "A standstill over IPS contracts with charter schools prompts a mediation offer",
+      "link": "https://www.wishtv.com/news/education/a-standstill-over-ips-contracts-with-charter-schools-prompts-a-mediation-offer/",
+      "published": "2026-12-13T20:59:11Z",
+      "source": "WISH-TV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "IPS and charter school talks stall over who pays for buildings and services",
+      "link": "https://www.wrtv.com/news/education/ips-and-charter-school-talks-stall-over-who-pays-for-buildings-and-services/",
+      "published": "2026-12-13T20:59:11Z",
+      "source": "WRTV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "Colts dominate Eagles, 27-0 for 4th win of season",
+      "link": "https://fox59.com/sports/colts/colts-dominate-eagles-27-0-for-4th-win-of-season/",
+      "published": "2026-12-13T20:51:44Z",
+      "source": "FOX59",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:08Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Colts shut out Eagles on the road, 27-0",
+      "link": "https://www.wishtv.com/sports/indianapolis-colts/colts-shut-out-eagles-on-the-road-27-0/",
+      "published": "2026-12-13T20:50:49Z",
+      "source": "WISH-TV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Colts shut out Eagles on the road, 27-0",
+      "link": "https://www.wrtv.com/sports/indianapolis-colts/colts-shut-out-eagles-on-the-road-27-0/",
+      "published": "2026-12-13T20:50:49Z",
+      "source": "WRTV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Marian University to partner with employers to offer training",
+      "link": "https://www.wishtv.com/news/local-news/marian-university-to-partner-with-employers-to-offer-training/",
+      "published": "2026-12-13T20:29:46Z",
+      "source": "WISH-TV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "Marian University expands job training for Indianapolis workers and students",
+      "link": "https://www.wrtv.com/news/local-news/marian-university-expands-job-training-for-indianapolis-workers-and-students/",
+      "published": "2026-12-13T20:29:46Z",
+      "source": "WRTV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "Actor Lee Majors of 'The Six Million Dollar Man' and 'The Fall Guy' has died",
+      "link": "https://www.wthr.com/article/news/nation-world/actor-lee-majors-six-million-dollar-man-fall-guy-obit/507-72b914f9-af18-4024-b3cb-9debecd34716",
+      "published": "2026-12-13T20:24:42Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "No. 9 Notre Dame routs Bowling Green behind Hidalgo's 28 points, 7 assists and 5 steals",
+      "link": "https://fox59.com/sports/no-9-notre-dame-routs-bowling-green-behind-hidalgos-28-points-7-assists-and-5-steals/",
+      "published": "2026-12-13T20:10:22Z",
+      "source": "FOX59",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:08Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "How to join the annual Christmas Bird Count and help scientists track birds",
+      "link": "https://www.wthr.com/article/news/nation-world/how-to-join-the-annual-christmas-bird-count-help-scientists-track-birds/507-ae53137c-9194-4532-841a-50cc5c65daaf",
+      "published": "2026-12-13T19:56:33Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown",
+      "link": "https://www.wthr.com/article/news/nation-world/credit-card-interest-rate-cap-banks-rally-to-block-bipartisan-effort/507-a3372181-5c2e-431c-87d2-db65c8e22e90",
+      "published": "2026-12-13T18:55:37Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "All INdiana Politics: Concerns raised over AES Indiana’s private equity sale",
+      "link": "https://www.wishtv.com/news/allindianapolitics/all-indiana-politics/",
+      "published": "2026-12-13T18:47:18Z",
+      "source": "WISH-TV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "All INdiana Politics: Concerns raised over AES Indiana’s private equity sale",
+      "link": "https://www.wrtv.com/news/allindianapolitics/all-indiana-politics/",
+      "published": "2026-12-13T18:47:18Z",
+      "source": "WRTV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Pelosi says she chooses to ‘just ignore’ Trump antics as she leaves Congress after 40 years",
+      "link": "https://www.wrtv.com/news/national/pelosi-says-she-chooses-to-just-ignore-trump-antics-as-she-leaves-congress-after-40-years/",
+      "published": "2026-12-13T18:32:39Z",
+      "source": "WRTV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Indianapolis high school basketball game leads to brawl",
+      "link": "https://fox59.com/news/indianapolis-high-school-basketball-game-leads-to-brawl/",
+      "published": "2026-12-13T18:25:30Z",
+      "source": "FOX59",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:08Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Deen Castronovo, longtime Journey drummer who also worked with Ozzy, has died at age 62",
+      "link": "https://www.wthr.com/article/news/nation-world/deen-castronovo-journey-drummer-ozzy-osbourne-dies-obit/507-859ef6e6-d4e6-4efe-a8d9-75f9298e9aca",
+      "published": "2026-12-13T18:24:43Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Indiana Attorney General confirms hemp ban enforcement despite agency divide",
+      "link": "https://fox59.com/news/politics/indiana-attorney-general-confirms-hemp-ban-enforcement-despite-agency-divide/",
+      "published": "2026-12-13T18:13:21Z",
+      "source": "FOX59",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:08Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "MISSING TEEN | Sheriff's office asks for help finding missing 16-year-old",
+      "link": "https://www.wthr.com/article/news/community/missing-teen-sheriffs-office-asks-for-help-finding-missing-16-year-old-law-enforcement-police-search-share/531-09fe085a-4fec-486c-91bd-e2d6597bf56f",
+      "published": "2026-12-13T18:03:56Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Person critically injured after shooting on Indy's northeast side",
+      "link": "https://fox59.com/news/person-critically-injured-after-shooting-on-indys-northeast-side/",
+      "published": "2026-12-13T16:15:44Z",
+      "source": "FOX59",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:08Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "First measurable snow for many arrives Monday in central Indiana",
+      "link": "https://fox59.com/weather/first-measurable-snow-for-many-arrives-monday-in-central-indiana/",
+      "published": "2026-12-13T15:39:31Z",
+      "source": "FOX59",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:08Z",
+      "category": "Weather"
+    },
+    {
+      "headline": "Lebanon Leprechauns prepare for new league, sixth season",
+      "link": "https://www.wishtv.com/news/local-news/lebanon-leprechauns-prepare-for-new-league-sixth-season/",
+      "published": "2026-12-13T14:36:08Z",
+      "source": "WISH-TV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Wayne Township fire crews battle intense garage fire on Indy's west side",
+      "link": "https://www.wthr.com/article/news/community/photos-wayne-township-fire-crews-battle-intense-garage-fire-on-west-side-of-indianapolis-flames-ingomar-street-indy-firefighters/531-647a2e74-c423-47b3-863d-38e9585dcf48",
+      "published": "2026-12-13T13:51:16Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Trees for Troops gives military families free Christmas trees through holiday tradition",
+      "link": "https://www.wthr.com/article/news/nation-world/trees-for-troops-fedex-holiday-cheer-free-christmas-military-families/507-f3d24510-acf3-47ce-ac36-aed43a6bf3ee",
+      "published": "2026-12-13T13:24:00Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Pat Sullivan shares tips on how to take care of popular household Christmas plants",
+      "link": "https://www.wthr.com/article/life/home-garden/home-garden-pat-sullivan/pat-sullivan-shares-tips-on-how-to-take-care-of-popular-household-christmas-plants-home-and-garden/531-3f4ea1d5-ace7-4aa0-ac56-e285ea13281f",
+      "published": "2026-12-13T13:21:18Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Rain arrives tonight, followed by snow Monday in central Indiana",
+      "link": "https://www.wrtv.com/weather/weather-blog/rain-arrives-tonight-followed-by-snow-monday-in-central-indiana/",
+      "published": "2026-12-13T11:41:19Z",
+      "source": "WRTV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "Shooting on Indianapolis’ northeast side leaves one person in critical condition",
+      "link": "https://www.wishtv.com/news/local-news/shooting-on-indianapolis-northeast-side-leaves-one-person-in-critical-condition/",
+      "published": "2026-12-13T11:27:31Z",
+      "source": "WISH-TV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Shooting on Indianapolis’ northeast side leaves one person in critical condition",
+      "link": "https://www.wrtv.com/news/local-news/shooting-on-indianapolis-northeast-side-leaves-one-person-in-critical-condition/",
+      "published": "2026-12-13T11:27:31Z",
+      "source": "WRTV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Person injured in shooting on Indy's northeast side",
+      "link": "https://www.wthr.com/article/news/crime/person-hurt-in-shooting-on-northeast-side-of-indianapolis-crime-gun-violence-weapon-indy-shots-fired/531-06fee0f9-9cf1-4225-ac67-da09bbf27eb1",
+      "published": "2026-12-13T10:32:36Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:06Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
     {
       "headline": "How to get a free medication review | Check Up 13",
       "link": "https://www.wthr.com/article/news/community/check-up-13/how-to-get-a-free-medication-review-check-up-13-indianapolis-ascension-st-vincent-heealth-mediine/531-41da13a4-f784-4bc5-bd1f-c8d56768a097",
@@ -266,6 +667,15 @@
       "category": "Sports"
     },
     {
+      "headline": "No. 15 Indiana takes advantage of late goaltending call to remain unbeaten with 82-80 win over UCF",
+      "link": "https://fox59.com/sports/big-10-sports/no-15-indiana-takes-advantage-of-late-goaltending-call-to-remain-unbeaten-with-82-80-win-over-ucf/",
+      "published": "2026-12-12T22:11:38Z",
+      "source": "FOX59",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:08Z",
+      "category": "Sports"
+    },
+    {
       "headline": "Rain returns tonight before accumulating snow becomes possible Monday | Dec. 12, 2026",
       "link": "https://www.wishtv.com/weather/weather-blog/rain-returns-tonight-before-accumulating-snow-becomes-possible-monday-dec-12-2026/",
       "published": "2026-12-12T22:01:00Z",
@@ -360,6 +770,15 @@
       "source": "FOX59",
       "area": "Indianapolis",
       "fetched_at": "2026-12-13T02:02:24Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Colts at Eagles: What to watch for",
+      "link": "https://fox59.com/sports/colts/colts-at-eagles-what-to-watch-for/",
+      "published": "2026-12-12T19:51:53Z",
+      "source": "FOX59",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-14T01:58:08Z",
       "category": "Sports"
     },
     {
@@ -11519,426 +11938,6 @@
       "area": "Indianapolis",
       "fetched_at": "2026-11-30T23:27:08Z",
       "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Anthony Richardson Sr.: Tears, then nearly leading Colts to upset of Giants",
-      "link": "https://fox59.com/sports/colts/anthony-richardson-sr-tears-then-nearly-leading-colts-to-upset-of-giants/",
-      "published": "2026-11-30T01:42:38Z",
-      "source": "FOX59",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T23:27:09Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "How to protect yourself: Eskenazi Health data breach affects more than 17,000 patients",
-      "link": "https://www.wishtv.com/news/local-news/how-to-protect-yourself-eskenazi-health-data-breach-affects-more-than-17000-patients/",
-      "published": "2026-11-30T01:26:16Z",
-      "source": "WISH-TV",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T01:39:38Z",
-      "category": "Health",
-      "local": true
-    },
-    {
-      "headline": "Northern Indiana deputy arrests wanted felon despite crashing into tree during chase",
-      "link": "https://www.wthr.com/article/news/crime/northern-indiana-pulaski-county-deputy-arrests-wanted-felon-despite-crashing-into-tree-during-chase/531-518775a5-c8e0-4c8c-8061-0502b079e307",
-      "published": "2026-11-30T01:17:16Z",
-      "source": "WTHR",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T01:39:38Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "3 arrested after multi-agency investigation into southwestern Indiana theft",
-      "link": "https://www.wthr.com/article/news/crime/3-arrested-multi-agency-investigation-southwestern-indiana-theft-state-police-linton/531-fbd80e0d-12eb-482d-8711-d6f255ab1ce1",
-      "published": "2026-11-30T00:16:35Z",
-      "source": "WTHR",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T01:39:38Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Thanksgiving travel weekend ends with foul weather in the forecast in some areas",
-      "link": "https://www.wthr.com/article/news/nation-world/thanksgiving-travel-weekend-ends/507-b11b4838-0169-49f1-a315-1a308480372a",
-      "published": "2026-11-29T23:48:47Z",
-      "source": "WTHR",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T01:39:38Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "Sister's commitment leads to murder arrest",
-      "link": "https://fox59.com/news/sisters-commitment-leads-to-murder-arrest/",
-      "published": "2026-11-29T23:21:32Z",
-      "source": "FOX59",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T01:39:39Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Man dead, 2 others injured following possibly connected Elkhart park shootings",
-      "link": "https://www.wishtv.com/news/crime-watch-8/man-dead-2-others-injured-following-possibly-connected-elkhart-park-shootings/",
-      "published": "2026-11-29T23:18:26Z",
-      "source": "WISH-TV",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T01:39:38Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Warsaw man dead, 2 others injured following possibly connected Elkhart park shootings",
-      "link": "https://www.wrtv.com/news/crime/warsaw-man-dead-2-others-injured-following-possibly-connected-elkhart-park-shootings/",
-      "published": "2026-11-29T23:18:26Z",
-      "source": "WRTV",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T01:39:39Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Man killed, 2 others injured after possibly connected shootings at northern Indiana park",
-      "link": "https://www.wthr.com/article/news/crime/man-killed-2-others-injured-possibly-connected-shootings-northern-indiana-elkhart-studebaker-park/531-4307469e-b338-424a-80c8-23410776982d",
-      "published": "2026-11-29T22:01:04Z",
-      "source": "WTHR",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T01:39:38Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Breezy with rain tonight, warmer end to the week | Nov. 29, 2026",
-      "link": "https://www.wrtv.com/weather/weather-blog/breezy-with-rain-tonight-warmer-end-to-the-week-nov-29-2026/",
-      "published": "2026-11-29T21:48:48Z",
-      "source": "WRTV",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T01:39:39Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "Carmel mayor says city reviewing impacts of United Fidelity Bank closure",
-      "link": "https://www.wishtv.com/news/business/carmel-mayor-says-city-reviewing-impacts-of-united-fidelity-bank-closure/",
-      "published": "2026-11-29T21:11:20Z",
-      "source": "WISH-TV",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T01:39:38Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "Carmel mayor says few city projects likely affected by United Fidelity Bank closure",
-      "link": "https://www.wrtv.com/news/business/carmel-mayor-says-few-city-projects-likely-affected-by-united-fidelity-bank-closure/",
-      "published": "2026-11-29T21:11:20Z",
-      "source": "WRTV",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T01:39:39Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "Giants rally to beat Colts in Richardson's first start in two years",
-      "link": "https://fox59.com/sports/colts/big-day-from-taylor-is-not-enough-as-giants-rally-to-beat-colts/",
-      "published": "2026-11-29T21:07:03Z",
-      "source": "FOX59",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T01:39:39Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Colts lose to Giants, fall to 3-9 on the season",
-      "link": "https://www.wishtv.com/sports/indianapolis-colts/colts-lose-to-giants-fall-to-3-9-on-the-season/",
-      "published": "2026-11-29T21:06:18Z",
-      "source": "WISH-TV",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T01:39:38Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Colts lose to Giants, fall to 3-9 on the season",
-      "link": "https://www.wrtv.com/sports/indianapolis-colts/colts-lose-to-giants-fall-to-3-9-on-the-season/",
-      "published": "2026-11-29T21:06:18Z",
-      "source": "WRTV",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T01:39:39Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Hoosiers travel through Indianapolis International Airport on busiest travel day of Thanksgiving weekend",
-      "link": "https://www.wthr.com/article/travel/hoosiers-travel-through-indianapolis-international-airport-busiest-travel-day-thanksgiving-weekend/531-45a739ae-dd9b-48c4-bd67-9b9c17ad8443",
-      "published": "2026-11-29T20:31:22Z",
-      "source": "WTHR",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T01:39:38Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Gusty winds tonight; quiet start to the week with warmer days ahead",
-      "link": "https://www.wishtv.com/weather/gusty-winds-tonight-quiet-start-to-the-week-with-warmer-days-ahead/",
-      "published": "2026-11-29T20:00:09Z",
-      "source": "WISH-TV",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T01:39:38Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "The death of Mike Love of the Beach Boys brings tributes and sorrow from family, admirers",
-      "link": "https://www.wthr.com/article/news/nation-world/mike-love-beach-boys-tributes/507-cd7f7368-61a1-4550-a97d-6b91d524d1e1",
-      "published": "2026-11-29T19:04:39Z",
-      "source": "WTHR",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T01:39:38Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Columbus Fire Department appoints new training officer",
-      "link": "https://www.wishtv.com/news/local-news/columbus-fire-department-appoints-new-training-officer/",
-      "published": "2026-11-29T18:15:47Z",
-      "source": "WISH-TV",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T01:39:38Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Columbus Fire Department appoints new training officer",
-      "link": "https://www.wrtv.com/news/local-news/columbus-fire-department-appoints-new-training-officer/",
-      "published": "2026-11-29T18:15:47Z",
-      "source": "WRTV",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T01:39:39Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "IMPD investigating critical shooting on Indy's east side",
-      "link": "https://fox59.com/indiana-news/impd-investigating-critical-shooting-on-indys-east-side/",
-      "published": "2026-11-29T17:50:25Z",
-      "source": "FOX59",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-29T18:44:23Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Fatal crash caused all lanes of I-65 northbound to close Sunday morning",
-      "link": "https://fox59.com/news/fatal-crash-caused-all-lanes-of-i-65-northbound-to-close-sunday-morning/",
-      "published": "2026-11-29T17:38:35Z",
-      "source": "FOX59",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-29T18:44:23Z",
-      "category": "Traffic & Transit"
-    },
-    {
-      "headline": "Woman taken to hospital in critical condition after house fire in Madison County",
-      "link": "https://www.wishtv.com/news/local-news/woman-taken-to-hospital-in-critical-condition-after-house-fire-in-madison-county/",
-      "published": "2026-11-29T17:11:09Z",
-      "source": "WISH-TV",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T01:39:38Z",
-      "category": "Health",
-      "local": true
-    },
-    {
-      "headline": "Woman critically injured in Madison County house fire",
-      "link": "https://www.wrtv.com/news/local-news/woman-taken-to-hospital-in-critical-condition-after-house-fire-in-madison-county/",
-      "published": "2026-11-29T17:11:09Z",
-      "source": "WRTV",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T01:39:39Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Chuck Pagano shares excitement for IU football back in Big Ten Championship Game",
-      "link": "https://www.wishtv.com/sports/indianapolis-colts/chuck-pagano-shares-excitement-for-iu-football-back-in-big-ten-championship-game/",
-      "published": "2026-11-29T17:07:14Z",
-      "source": "WISH-TV",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T01:39:38Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Man dead following shooting on Indy's northeast side",
-      "link": "https://fox59.com/news/man-dead-following-shooting-on-indys-northeast-side/",
-      "published": "2026-11-29T17:05:09Z",
-      "source": "FOX59",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-29T18:44:23Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Woman in critical condition following explosion in Madison County residence",
-      "link": "https://fox59.com/news/woman-in-critical-condition-following-explosion-in-madison-county-residence/",
-      "published": "2026-11-29T16:42:06Z",
-      "source": "FOX59",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-29T18:44:23Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Dog rescue seeks $30,000 for roof repairs to keep helping strays",
-      "link": "https://www.wishtv.com/news/local-news/dog-rescue-seeks-30000-for-roof-repairs-to-keep-helping-strays/",
-      "published": "2026-11-29T16:34:49Z",
-      "source": "WISH-TV",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T01:39:38Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Woman in critical condition after house fire, possible explosion in southern Madison County Saturday night",
-      "link": "https://www.wthr.com/article/news/community/crews-battle-house-fire-in-southern-madison-county-fortville-ingalls-1050/531-37d63bdd-0c3e-4130-bfa5-63e54312c6e1",
-      "published": "2026-11-29T16:05:30Z",
-      "source": "WTHR",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-29T18:44:22Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Watch Countdown to Kickoff at 11 a.m. on Sunday on WRTV",
-      "link": "https://www.wrtv.com/sports/indianapolis-colts/watch-countdown-to-kickoff-at-11-a-m-on-sunday-on-wrtv-5/",
-      "published": "2026-11-29T15:51:05Z",
-      "source": "WRTV",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-29T18:44:23Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Pat Sullivan shares tips on how to properly shape an artificial Christmas tree",
-      "link": "https://www.wthr.com/article/life/home-garden/home-garden-pat-sullivan/pat-sullivan-shares-tips-on-how-to-properly-shape-an-artificial-christmas-tree/531-40989a49-04de-4420-9381-bfaf7ad306af",
-      "published": "2026-11-29T15:17:21Z",
-      "source": "WTHR",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-29T18:44:22Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Outreach Indiana connects young people with housing and school support",
-      "link": "https://www.wishtv.com/news/local-news/outreach-indiana-connects-young-people-with-housing-and-school-support/",
-      "published": "2026-11-29T14:57:55Z",
-      "source": "WISH-TV",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-29T18:44:23Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "No. 12 Indiana gets the breaks it needs to survive the waiting game and return to Big Ten title game",
-      "link": "https://fox59.com/sports/big-10-sports/no-12-indiana-gets-the-breaks-it-needs-to-survive-the-waiting-game-and-return-to-big-ten-title-game/",
-      "published": "2026-11-29T14:54:46Z",
-      "source": "FOX59",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-29T18:44:23Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Firefighters battle Saturday night house fire in Fortville",
-      "link": "https://www.heraldbulletin.com/news/firefighters-battle-saturday-night-house-fire-in-fortville/article_a3accd45-d8fa-4600-ae65-1062bd6c70e2.html",
-      "published": "2026-11-29T14:13:00Z",
-      "source": "Anderson Herald Bulletin",
-      "area": "Surrounding Counties",
-      "fetched_at": "2026-11-29T18:44:24Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Community Link: Mouratoglou Racquet Club to open in Noblesville in December",
-      "link": "https://www.wishtv.com/community/community-link/community-link-mouratoglou-racquet-club-to-open-in-noblesville-in-december/",
-      "published": "2026-11-29T13:14:46Z",
-      "source": "WISH-TV",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-29T18:44:23Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Widespread rain today, turns windy tonight | November 29, 2026",
-      "link": "https://www.wrtv.com/weather/weather-blog/widespread-rain-today-turns-windy-tonight/",
-      "published": "2026-11-29T11:42:12Z",
-      "source": "WRTV",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-29T18:44:23Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "Man killed in overnight shooting on Indianapolis’ northeast side",
-      "link": "https://www.wishtv.com/news/crime-watch-8/person-killed-in-overnight-shooting-on-indianapolis-east-side/",
-      "published": "2026-11-29T11:03:19Z",
-      "source": "WISH-TV",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-29T18:44:23Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Man shot and killed Sunday morning on Indianapolis’ northeast side",
-      "link": "https://www.wrtv.com/news/crime/person-killed-in-overnight-shooting-on-indianapolis-east-side/",
-      "published": "2026-11-29T11:03:19Z",
-      "source": "WRTV",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-29T18:44:23Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Man arrested after 3-hour standoff with Hendricks County Sherriff's Office",
-      "link": "https://www.wthr.com/article/news/crime/man-arrested-after-3-hour-standoff-with-hendricks-county-sherriffs-office-crime-domestic-disturbance-brownsburg-stuart-drive/531-17a24df1-e1fb-474e-868f-7ee1bc750feb",
-      "published": "2026-11-29T10:49:56Z",
-      "source": "WTHR",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-29T18:44:22Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Man shot, killed on northeast side of Indianapolis early Sunday morning",
-      "link": "https://www.wthr.com/article/news/crime/man-shot-killed-on-northeast-side-of-indianapolis-early-sunday-morning-crime-gun-violence-fallwood-drive/531-b3ddbc18-ca5a-4dc5-803c-b71316c75fbd",
-      "published": "2026-11-29T10:29:04Z",
-      "source": "WTHR",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-29T18:44:22Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Blustery, rainy Sunday ahead central Indiana's next front",
-      "link": "https://fox59.com/weather/blustery-and-rainy-sunday-ahead-central-indianas-next-cold-front/",
-      "published": "2026-11-29T10:24:58Z",
-      "source": "FOX59",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-29T18:44:23Z",
-      "category": "Weather"
-    },
-    {
-      "headline": "Bobby Plump’s First Shot At Fame",
-      "link": "https://www.indianapolismonthly.com/featured/bobby-plumps-first-shot-at-fame/",
-      "published": "2026-11-29T10:00:35Z",
-      "source": "Indianapolis Monthly",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-30T23:27:09Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Soaking Sunday turns windy before a quick midweek warm-up | Nov. 29, 2026",
-      "link": "https://www.wishtv.com/weather/soaking-sunday-turns-windy-before-a-quick-midweek-warm-up-nov-29-2026/",
-      "published": "2026-11-29T08:25:00Z",
-      "source": "WISH-TV",
-      "area": "Indianapolis",
-      "fetched_at": "2026-11-29T18:44:23Z",
-      "category": "Weather",
       "local": true
     }
   ],
