@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:51:17Z",
+  "generated_at": "2026-12-15T07:46:55Z",
   "name": "Boston, MA",
   "areas": [
     "Boston",
@@ -7,6 +7,823 @@
     "Southern NH"
   ],
   "articles": [
+    {
+      "headline": "A mushroom forest takes root in Harvard Square. Will it change the KiOSK’s future?",
+      "link": "https://www.cambridgeday.com/2026/12/15/mycorrhiza-opening-kiosk-residency/",
+      "published": "2026-12-15T05:22:12Z",
+      "source": "Cambridge Day",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:18Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Baylor Scheierman does everything as Celtics blowout Wizards start to finish: 7 takeaways",
+      "link": "https://www.boston.com/sports/boston-celtics/2026/12/14/baylor-scheierman-does-everything-as-celtics-blowout-wizards-start-to-finish-7-takeaways/",
+      "published": "2026-12-15T04:57:10Z",
+      "source": "Boston.com",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Two women fight off intruders in separate, North End break-ins, police say",
+      "link": "https://www.boston25news.com/news/local/two-women-fight-off-intruders-separate-north-end-break-ins-police-say/FMSBE4JOXNHKBOI5W6B2RUTH2A/",
+      "published": "2026-12-15T04:21:17Z",
+      "source": "Boston 25 News",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:14Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Michelin Recognizes 34 Greater Boston Restaurants in 2026",
+      "link": "https://www.bostonmagazine.com/restaurants/2026/12/14/michelin-boston-restaurants-2026/",
+      "published": "2026-12-15T03:57:32Z",
+      "source": "Boston Magazine",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:15Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Baylor Scheierman scores 25, Celtics roll past Wizards 134-103, spoil AJ Dybantsa’s return",
+      "link": "https://www.boston25news.com/news/local/baylor-scheierman-scores-25-celtics-roll-past-wizards-134-103-spoil-aj-dybantsas-return/AHT4DUQN7FCHLF37P3A46UH6WY/",
+      "published": "2026-12-15T03:45:58Z",
+      "source": "Boston 25 News",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:14Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "High school filmmakers adapt to change at Youth Media Institute",
+      "link": "https://www.cambridgeday.com/2026/12/14/high-school-filmmakers-cctv/",
+      "published": "2026-12-15T03:37:42Z",
+      "source": "Cambridge Day",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:18Z",
+      "category": "Education"
+    },
+    {
+      "headline": "Haverhill police officer stabbed during well-being check; neighbors describe chaos caught on camera",
+      "link": "https://www.boston25news.com/news/local/haverhill-police-officer-stabbed-during-well-being-check-neighbors-describe-chaos-caught-camera/GHLEVMF4A5G4RESYPBCTTLZVTI/",
+      "published": "2026-12-15T03:16:53Z",
+      "source": "Boston 25 News",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:14Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Powerful and compelling, ‘Mexodus’ is a feast for the ears and the eyes",
+      "link": "https://www.cambridgeday.com/2026/12/14/mexodus-review/",
+      "published": "2026-12-15T03:08:47Z",
+      "source": "Cambridge Day",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:18Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Off-duty Canton police officer allegedly broke into Quincy home, punched owner in the head",
+      "link": "https://www.boston.com/news/crime/2026/12/14/off-duty-canton-police-officer-michael-antonelli-arraigned-quincy/",
+      "published": "2026-12-15T02:44:45Z",
+      "source": "Boston.com",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Tommy DeVito brushes aside concerns about missing Chiefs game due to injury",
+      "link": "https://www.boston.com/sports/new-england-patriots/2026/12/14/new-england-patriots-tommy-devito-injury-update-kansas-city-chiefs-rib/",
+      "published": "2026-12-15T02:21:42Z",
+      "source": "Boston.com",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Nahant police officer saves life by stepping in to perform Heimlich maneuver at function hall dinner",
+      "link": "https://www.boston25news.com/news/local/nahant-police-officer-saves-life-by-stepping-perform-heimlich-maneuver-function-hall-dinner/CFUF4C67Z5HE5PWMQUANSOL7CA/",
+      "published": "2026-12-15T02:12:56Z",
+      "source": "Boston 25 News",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:14Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Documents reveal Canton officer charged in Quincy assault has history of alcohol-related incidents",
+      "link": "https://www.boston25news.com/news/local/documents-reveal-canton-officer-charged-quincy-assault-has-history-alcohol-related-incidents/RJIQRHIW3RBMHK2357AAG62DX4/",
+      "published": "2026-12-15T01:18:27Z",
+      "source": "Boston 25 News",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:14Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "311 Omakase remains Boston's only Michelin star restaurant, but more are honored",
+      "link": "https://www.nbcboston.com/news/local/311-omakase-remains-bostons-only-michelin-star-restaurant-but-more-are-honored/4064257/",
+      "published": "2026-12-15T01:10:00Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Teenager seriously injured after being hit by car on Cape Cod",
+      "link": "https://www.boston25news.com/news/local/teenager-seriously-injured-after-being-hit-by-car-cape-cod/FLNXGKPG4JFXFEYQO5D45JK54I/",
+      "published": "2026-12-15T00:56:18Z",
+      "source": "Boston 25 News",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:14Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Mitchell Robinson says Knicks ‘kicked me out,’ has ‘new friends’ with Celtics",
+      "link": "https://www.boston.com/sports/boston-celtics/2026/12/14/boston-celtics-mitchell-robinson-nba-basketball-new-york-knicks-contract/",
+      "published": "2026-12-15T00:55:18Z",
+      "source": "Boston.com",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Red Sox reportedly sign former All-Star closer to minor league deal",
+      "link": "https://www.boston.com/sports/boston-red-sox/2026/12/14/boston-red-sox-alexis-diaz-closer-minor-league-contract-craig-breslow/",
+      "published": "2026-12-15T00:11:39Z",
+      "source": "Boston.com",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Obituary: Joan Marie (Heafey) Colbert",
+      "link": "https://www.thesomervilletimes.com/archives/152665",
+      "published": "2026-12-15T00:09:01Z",
+      "source": "Somerville Times",
+      "area": "Suburbs",
+      "fetched_at": "2026-12-15T07:41:23Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Wait, are roses supposed to be doing this in Boston in mid-December?",
+      "link": "https://www.universalhub.com/2026/wait-are-roses-supposed-be-doing-boston-mid-december",
+      "published": "2026-12-14T22:36:29Z",
+      "source": "Universal Hub",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:17Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Police officer hospitalized after stabbing in Haverhill",
+      "link": "https://www.boston25news.com/news/local/police-officer-hospitalized-after-stabbing-haverhill/Z5U7CUFM2NBA3MXJIZLHJG6TSU/",
+      "published": "2026-12-14T22:25:17Z",
+      "source": "Boston 25 News",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:14Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "No bail for man charged with climbing into North End neighbor's apartment to watch her sleep",
+      "link": "https://www.universalhub.com/2026/no-bail-man-charged-climbing-north-end-neighbors-apartment-watch-her",
+      "published": "2026-12-14T22:16:40Z",
+      "source": "Universal Hub",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:17Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Newton roadway closed after pole snaps across roadway",
+      "link": "https://www.boston25news.com/news/local/newton-roadway-closed-after-pole-snaps-across-roadway/NDVE4CS22FEQVAP5XLR6T2F3PI/",
+      "published": "2026-12-14T22:12:33Z",
+      "source": "Boston 25 News",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:14Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Karen Read settles with Canton in civil suit over murder investigation",
+      "link": "https://www.boston.com/news/local-news/2026/12/14/karen-read-settles-with-canton-lawsuit/",
+      "published": "2026-12-14T21:38:39Z",
+      "source": "Boston.com",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Former Brockton Public Schools employee indicted on child sex trafficking, exploitation charges",
+      "link": "https://www.boston25news.com/news/local/former-brockton-public-schools-employee-indicted-child-sex-trafficking-exploitation-charges/G5QA2TZ6WVBAZNBAB6RYH4R7BE/",
+      "published": "2026-12-14T21:17:02Z",
+      "source": "Boston 25 News",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:14Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Health care costs hit hard in poorer and rural areas, according to new report",
+      "link": "https://www.wgbh.org/news/health/2026-12-14/health-care-costs-hit-hard-in-poorer-and-rural-areas-according-to-new-report",
+      "published": "2026-12-14T21:13:12Z",
+      "source": "GBH News",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:13Z",
+      "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "Bom Dough is closing its Inman Square cafe",
+      "link": "https://www.boston.com/food/food-news/2026/12/14/bom-dough-closing-inman-square-cambridge/",
+      "published": "2026-12-14T21:05:27Z",
+      "source": "Boston.com",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "‘Go back to your country’: Asian American veteran says he was targeted in MBTA station attack",
+      "link": "https://www.boston.com/news/local-news/2026/12/14/go-back-to-your-country-asian-american-veteran-says-he-was-targeted-in-mbta-station-attack/",
+      "published": "2026-12-14T20:58:11Z",
+      "source": "Boston.com",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Boston's Asian community reacts to racial attack in Roxbury, weeks after fatal beating in Brooklyn",
+      "link": "https://www.wgbh.org/news/local/2026-12-14/bostons-asian-community-reacts-to-racial-attack-in-roxbury-weeks-after-fatal-beating-in-brooklyn",
+      "published": "2026-12-14T20:50:36Z",
+      "source": "GBH News",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:13Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Tuesday’s warm, breezy temps could break records",
+      "link": "https://www.wgbh.org/news/local/2026-12-14/tuesdays-warm-breezy-temps-could-break-records",
+      "published": "2026-12-14T20:37:27Z",
+      "source": "GBH News",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:13Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "More than 150 flights delayed, cancelled at Logan Airport due to severe weather",
+      "link": "https://www.boston.com/travel/flights/2026/12/14/lights-delayed-cancelled-at-logan-airport/",
+      "published": "2026-12-14T20:25:12Z",
+      "source": "Boston.com",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Canton officer accused of assaulting Quincy couple resigned from BPD amid misconduct probe",
+      "link": "https://www.boston25news.com/news/local/canton-officer-accused-assaulting-quincy-couple-resigned-bpd-amid-misconduct-probe/QRVGHYKY6FEAJE44RNHJLYCUFQ/",
+      "published": "2026-12-14T20:23:50Z",
+      "source": "Boston 25 News",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:14Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Karen Read reaches settlement with Town of Canton in civil lawsuit, court filing reveals",
+      "link": "https://www.boston25news.com/news/local/karen-read-reaches-settlement-with-town-canton-civil-lawsuit-court-filing-reveals/JUTXW2VJ55D73EEMQFZ3CHU5JQ/",
+      "published": "2026-12-14T20:21:36Z",
+      "source": "Boston 25 News",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:14Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "20-year-old nursing student identified as victim in fatal rollover crash",
+      "link": "https://www.boston.com/news/local-news/2026/12/14/20-year-old-nursing-student-identified-as-victim-in-fatal-rollover-crash/",
+      "published": "2026-12-14T19:56:38Z",
+      "source": "Boston.com",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Traffic & Transit"
+    },
+    {
+      "headline": "Mass. social media law won't just face lawsuits. Kids and companies will find workarounds.",
+      "link": "https://www.wgbh.org/news/local/2026-12-14/mass-social-media-law-wont-just-face-lawsuits-kids-and-companies-will-find-workarounds",
+      "published": "2026-12-14T19:49:21Z",
+      "source": "GBH News",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:13Z",
+      "category": "Business",
+      "local": true
+    },
+    {
+      "headline": "High wind warning: Gusts up to 65 mph, heavy rain could knock out power in Massachusetts",
+      "link": "https://www.boston25news.com/news/local/high-wind-warning-gusts-up-65-mph-heavy-rain-could-knock-out-power-massachusetts/ICW5IBLNABB5BJHTZYIFGTR2EI/",
+      "published": "2026-12-14T19:28:37Z",
+      "source": "Boston 25 News",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:14Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "Large crowd welcomes new Fields Corner Library branch",
+      "link": "https://www.dotnews.com/2026/12/14/large-crowd-welcomes-new-fields-corner-library-branch/",
+      "published": "2026-12-14T19:10:06Z",
+      "source": "Dorchester Reporter",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:18Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Cybersecurity incident knocks Massachusetts financial system offline for days",
+      "link": "https://www.boston25news.com/news/local/cybersecurity-incident-knocks-massachusetts-financial-system-offline-days/AP57FWAA6ZEWDGHLZQ6SLOVIQQ/",
+      "published": "2026-12-14T19:08:47Z",
+      "source": "Boston 25 News",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:14Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Developer seeks to eliminate parking from approved-but-unbuilt Mission Hill project - and reduce number of studios in favor of larger units",
+      "link": "https://www.universalhub.com/2026/developer-seeks-eliminate-parking-approved-unbuilt-mission-hill",
+      "published": "2026-12-14T18:32:10Z",
+      "source": "Universal Hub",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:17Z",
+      "category": "Traffic & Transit"
+    },
+    {
+      "headline": "You can call it derivatives trading or commodities swaps or Fred, but sports bets are sports bets and new breed of online sports-betting sites need to comply with state gambling laws, court rules",
+      "link": "https://www.universalhub.com/2026/you-can-call-it-derivatives-trading-or-commodities-swaps-or-fred",
+      "published": "2026-12-14T17:21:52Z",
+      "source": "Universal Hub",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:17Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "1M SF Development Plan Surfaces on South Shore",
+      "link": "https://bankerandtradesman.com/1m-sf-development-plan-surfaces-on-south-shore/",
+      "published": "2026-12-14T17:10:26Z",
+      "source": "Banker & Tradesman",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:19Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "Boston-Area Renters Lose Leverage as Construction Slows",
+      "link": "https://bankerandtradesman.com/boston-area-renters-lose-leverage-as-construction-slows/",
+      "published": "2026-12-14T17:05:11Z",
+      "source": "Banker & Tradesman",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:19Z",
+      "category": "Development & Housing",
+      "local": true
+    },
+    {
+      "headline": "Walpole Co-operative Bank Names New President and CEO",
+      "link": "https://bankerandtradesman.com/walpole-co-operative-bank-names-new-president-and-ceo-2/",
+      "published": "2026-12-14T17:04:34Z",
+      "source": "Banker & Tradesman",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:19Z",
+      "category": "Traffic & Transit",
+      "local": true
+    },
+    {
+      "headline": "Personnel File – No. 467",
+      "link": "https://bankerandtradesman.com/personnel-file-no-467/",
+      "published": "2026-12-14T16:39:38Z",
+      "source": "Banker & Tradesman",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:19Z",
+      "category": "Development & Housing",
+      "local": true
+    },
+    {
+      "headline": "Transit police investigating altercation at MBTA station",
+      "link": "https://www.wbur.org/news/2026/12/14/mbta-fight-ruggles-station",
+      "published": "2026-12-14T16:38:18Z",
+      "source": "WBUR",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:12Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Nor'easters are so passe: Tonight, we get a sou'easter",
+      "link": "https://www.universalhub.com/2026/noreasters-are-so-passe-tonight-we-get-soueaster",
+      "published": "2026-12-14T16:12:35Z",
+      "source": "Universal Hub",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:17Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Shoplifting incidents in city in decline, BPD tells business owners at briefing",
+      "link": "https://www.dotnews.com/2026/12/14/shoplifting-incidents-in-city-in-decline-bpd-tells-business-owners-at-briefing/",
+      "published": "2026-12-14T14:44:55Z",
+      "source": "Dorchester Reporter",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:18Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Man sought for racist attack on Asian-American man at Ruggles",
+      "link": "https://www.universalhub.com/crime/2026/man-sought-racist-attack-asian-american-man-ruggles",
+      "published": "2026-12-14T14:42:02Z",
+      "source": "Universal Hub",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:17Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Mass.-based Merriam-Webster declares 'agency' its word of the year",
+      "link": "https://www.wbur.org/news/2026/12/14/merriam-webster-2026-word-of-the-year-agency-ai",
+      "published": "2026-12-14T14:40:35Z",
+      "source": "WBUR",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:12Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Cambridge Day’s mission",
+      "link": "https://www.cambridgeday.com/2026/12/14/cambridge-days-mission/",
+      "published": "2026-12-14T14:13:47Z",
+      "source": "Cambridge Day",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:18Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Speaker Ron Mariano won’t seek another term as House leader",
+      "link": "https://www.wbur.org/news/2026/12/14/house-speaker-ron-mariano-steps-aside",
+      "published": "2026-12-14T14:08:18Z",
+      "source": "WBUR",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:12Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "What Michael Curry focused on as incoming leader of powerful Boston Foundation",
+      "link": "https://www.wbur.org/news/2026/12/14/curry-health-centers-violence-roxbury-charitable",
+      "published": "2026-12-14T13:52:29Z",
+      "source": "WBUR",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:12Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "DCR’s New Plans for ‘IHOP Rotary’ Would Tear Out Lots of Asphalt From Brighton’s Riverfront",
+      "link": "https://mass.streetsblog.org/2026/12/14/dcrs-new-plans-for-ihop-rotary-would-tear-out-lots-of-asphalt-from-brighton-riverfront",
+      "published": "2026-12-14T13:32:53Z",
+      "source": "Streetsblog Mass",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:19Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Rally denounces ICE surge in Springfield",
+      "link": "https://www.wbur.org/news/2026/12/14/ice-surge-springfield-detentions-rally",
+      "published": "2026-12-14T13:09:50Z",
+      "source": "WBUR",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:12Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Search by sea, air for Maine scallop diver missing since Saturday",
+      "link": "https://www.nbcboston.com/news/local/vinalhaven-maine-scallop-diver-search/4063975/",
+      "published": "2026-12-14T12:53:01Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Man dies after fire in his Springfield, Mass., apartment",
+      "link": "https://www.nbcboston.com/news/local/deadly-springfield-mass-apartment-fire/4063977/",
+      "published": "2026-12-14T12:42:38Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Immigration brief: HUD rule against mixed-status homes paused; TPS for Lebanon to end in February",
+      "link": "https://www.wbur.org/news/2026/12/14/massachusetts-immigration-hud-mixed-status-families-tps-lebanon",
+      "published": "2026-12-14T12:13:33Z",
+      "source": "WBUR",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:12Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "The state's highest court just blocked sports betting on Kalshi in Mass.",
+      "link": "https://www.nbcboston.com/news/local/the-states-highest-court-just-blocked-sports-betting-on-kalshi-in-mass/4063952/",
+      "published": "2026-12-14T12:11:16Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "A Midcentury Modern “Treehouse” in Wellesley Gets a Thoughtful Update",
+      "link": "https://www.bostonmagazine.com/property/2026/12/14/wellesley-midcentury-modern-treehouse-burke-house/",
+      "published": "2026-12-14T12:00:00Z",
+      "source": "Boston Magazine",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:15Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Damaging winds, power outages possible as powerful storm hits New England tonight",
+      "link": "https://www.nbcboston.com/news/local/damaging-winds-power-outages-possible-as-powerful-storm-hits-new-england-tonight/4063933/",
+      "published": "2026-12-14T11:40:14Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Weather"
+    },
+    {
+      "headline": "Former Brockton schools mentor indicted on alleged trafficking and child exploitation",
+      "link": "https://www.nbcboston.com/news/local/former-brockton-schools-mentor-indicted-human-trafficking-child-exploitation/4063910/",
+      "published": "2026-12-14T11:01:00Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "The Jackpod: All that is solid melts into air",
+      "link": "https://www.wbur.org/onpoint/2026/12/14/jackpod-ai-bubble-capitalism-economy-crash",
+      "published": "2026-12-14T11:00:39Z",
+      "source": "WBUR",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:12Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Somerville honors Veterans with Wreaths Across America Ceremony Dec. 19",
+      "link": "https://www.thesomervilletimes.com/archives/152653",
+      "published": "2026-12-14T11:00:03Z",
+      "source": "Somerville Times",
+      "area": "Suburbs",
+      "fetched_at": "2026-12-15T07:41:23Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Arrows point to Michlewitz as likely successor to Mariano as Mass. House speaker",
+      "link": "https://www.nbcboston.com/news/politics/arrows-point-to-michlewitz-as-likely-successor-to-mariano-as-mass-house-speaker/4064214/",
+      "published": "2026-12-14T10:56:38Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Massachusetts Democrats prepare to wield big power in Washington",
+      "link": "https://www.wbur.org/news/2026/12/14/massachusetts-democrats-washington-political-power",
+      "published": "2026-12-14T10:52:30Z",
+      "source": "WBUR",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:12Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "MBTA has spent $2.6M on fare enforcement, collected zero dollars in fines so far",
+      "link": "https://www.nbcboston.com/news/local/mbta-fare-enforcement-program-evasion-fines/4063880/",
+      "published": "2026-12-14T10:10:25Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Judge denies Farwell's motion to delay sentencing in Sandra Birchmore case",
+      "link": "https://www.nbcboston.com/news/local/judge-denies-farwells-motion-to-delay-sentencing-in-sandra-birchmore-case/4063887/",
+      "published": "2026-12-14T10:06:44Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "A new presidential memorial would finally recognize the role of first ladies",
+      "link": "https://www.wbur.org/cognoscenti/2026/12/14/adams-memorial-first-ladies-abigail-adams-louisa-catherine-adams-anita-mcbride",
+      "published": "2026-12-14T10:02:01Z",
+      "source": "WBUR",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:12Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "The best films of 2026, according to critic Sean Burns",
+      "link": "https://www.wbur.org/news/2026/12/14/best-films-2026-critic-sean-burns",
+      "published": "2026-12-14T10:00:54Z",
+      "source": "WBUR",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:12Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "The best TV shows and films of 2026, according to critic Erin Trahan",
+      "link": "https://www.wbur.org/news/2026/12/14/best-films-tv-shows-2026-critic-erin-trahan",
+      "published": "2026-12-14T10:00:39Z",
+      "source": "WBUR",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:12Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Today in History: Dec. 14, the Sandy Hook Elementary School Shooting",
+      "link": "https://www.eagletribune.com/news/today-in-history-dec-14-the-sandy-hook-elementary-school-shooting/article_729f280f-44b4-4d92-9310-01f7de3f7fd6.html",
+      "published": "2026-12-14T10:00:00Z",
+      "source": "Eagle-Tribune",
+      "area": "Suburbs",
+      "fetched_at": "2026-12-15T07:41:21Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "North Shore News in Brief",
+      "link": "https://www.salemnews.com/news/north-shore-news-in-brief/article_2dc0fc9e-7b55-434d-9976-ddb156b02f23.html",
+      "published": "2026-12-14T09:30:00Z",
+      "source": "The Salem News",
+      "area": "Suburbs",
+      "fetched_at": "2026-12-15T07:41:21Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Asian American National Guard member and fiancée assaulted at Ruggles Station",
+      "link": "https://www.nbcboston.com/news/local/asian-american-assault-national-guard-member-and-fiancee-ruggles-station/4063871/",
+      "published": "2026-12-14T09:24:36Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Mariano announces he won't seek re-election as Mass. House Speaker in 2027",
+      "link": "https://www.nbcboston.com/news/local/mariano-announces-he-wont-seen-re-election-as-mass-house-speaker-in-2027/4063866/",
+      "published": "2026-12-14T09:12:31Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "How to watch Patriots vs. Chiefs in Week 15: Time, channel and stream for ‘MNF'",
+      "link": "https://www.nbcboston.com/news/sports/nfl/new-england-patriots/how-to-watch-patriots-chiefs-week-15-time-channel-stream-monday-night/4063857/",
+      "published": "2026-12-14T09:03:14Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Man seriously hurt after crashing into utility poles in Maynard, Massachusetts",
+      "link": "https://www.nbcboston.com/news/local/maynard-crash-man-seriously-hurt-utility-poles/4063855/",
+      "published": "2026-12-14T09:03:08Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Traffic & Transit"
+    },
+    {
+      "headline": "Mayor Wu discusses winter weather preps, announces new ‘snow squad'",
+      "link": "https://www.nbcboston.com/news/local/mayor-wu-to-discuss-winter-weather-preps-at-1030-watch-live/4063850/",
+      "published": "2026-12-14T09:01:25Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Weather"
+    },
+    {
+      "headline": "How Logan Airport starts preparing for winter snow",
+      "link": "https://www.nbcboston.com/news/local/logan-airport-runway-winter-snow-how-remove/4063834/",
+      "published": "2026-12-14T08:39:25Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Weather"
+    },
+    {
+      "headline": "Boston bypassed as Dems pick Philly for 2028 convention",
+      "link": "https://www.nbcboston.com/news/local/boston-bypassed-as-dems-pick-philly-for-2028-convention/4063838/",
+      "published": "2026-12-14T08:37:51Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Other"
+    },
+    {
+      "headline": "After hockey linesman assaulted during Mass. game, ref community reacts",
+      "link": "https://www.nbcboston.com/news/local/massachusetts-linesman-coach-push-charges/4064177/",
+      "published": "2026-12-14T08:10:20Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Massachusetts' fiscal system taken down after ‘cybersecurity incident'",
+      "link": "https://www.nbcboston.com/news/local/massachusetts-fiscal-system-cybersecurity-incident/4064180/",
+      "published": "2026-12-14T07:41:36Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Brown University community remembers 2 students killed in shooting a year ago",
+      "link": "https://www.nbcboston.com/news/local/brown-university-community-remembers-two-students-killed-shooting-one-year-ago/4063819/",
+      "published": "2026-12-14T07:12:43Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "New details on Canton cop charged with breaking into home, assaulting couple",
+      "link": "https://www.nbcboston.com/news/local/canton-police-officer-arrested-break-in-assault-quincy/4063811/",
+      "published": "2026-12-14T06:32:55Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Recap: Without Tatum, Celtics roll to blowout win over Wizards",
+      "link": "https://www.nbcboston.com/nba/boston-celtics/live-updates-winning-streak-wizards-aj-dybantsa/4064135/",
+      "published": "2026-12-14T06:00:00Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Wrong-way driver, 24, seriously hurt in crash on Route 1 in Revere",
+      "link": "https://www.nbcboston.com/news/local/wrong-way-driver-revere-seriously-hurt-crash-route-1/4063761/",
+      "published": "2026-12-14T05:52:17Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Traffic & Transit"
+    },
+    {
+      "headline": "Officer stabbed during wellbeing check in Haverhill, police say",
+      "link": "https://www.nbcboston.com/news/local/haverhill-2/4064079/",
+      "published": "2026-12-14T05:27:55Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "High wind warnings in effect tonight as potential record-warm storm arrives",
+      "link": "https://www.nbcboston.com/news/local/high-wind-warnings-storm-weather-forecast-potential-record-warm-storm/4063759/",
+      "published": "2026-12-14T05:12:51Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Weather"
+    },
+    {
+      "headline": "Monday’s Headlines Muse on Zoning",
+      "link": "https://usa.streetsblog.org/2026/12/14/mondays-headlines-muse-on-zoning",
+      "published": "2026-12-14T05:01:00Z",
+      "source": "Streetsblog Mass",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:19Z",
+      "category": "Development & Housing"
+    },
+    {
+      "headline": "UNH student arrested as child sex abuse image investigation leads to dorm search",
+      "link": "https://www.nbcboston.com/news/local/unh-student-child-pornography-charge-search-arrest/4064081/",
+      "published": "2026-12-14T04:49:05Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Crime & Safety"
+    },
     {
       "headline": "Massive fire destroys auto repair shop in Nashua, officials say",
       "link": "https://www.boston25news.com/news/local/massive-fire-destroys-auto-repair-shop-nashua-officials-say/OSOH7XXG6RGKBLOZHGJF5AHX4Q/",
@@ -47,6 +864,15 @@
       "local": true
     },
     {
+      "headline": "Karen Read, Canton say they've reached a settlement in her lawsuit",
+      "link": "https://www.nbcboston.com/news/local/karen-read-canton-lawsuit-settlement-court/4064057/",
+      "published": "2026-12-14T03:06:23Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Crime & Safety"
+    },
+    {
       "headline": "Ipswich police searching for teen who caused ‘serious injury’ to officer",
       "link": "https://www.boston.com/news/crime/2026/12/13/ipswich-police-teen-serious-injury-legs/",
       "published": "2026-12-14T03:00:33Z",
@@ -73,6 +899,15 @@
       "area": "Boston",
       "fetched_at": "2026-12-14T08:45:23Z",
       "category": "Crime & Safety"
+    },
+    {
+      "headline": "Boston's next Michelin star could be awarded tonight",
+      "link": "https://www.nbcboston.com/boston-business-journal/boston-next-michelin-star-2026/4064060/",
+      "published": "2026-12-14T02:25:27Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Other"
     },
     {
       "headline": "Using AI to research a Shelby Mustang for sale",
@@ -104,6 +939,15 @@
       "local": true
     },
     {
+      "headline": "Patriots release DT Christian Barmore in ‘mutual decision'",
+      "link": "https://www.nbcboston.com/news/sports/nfl/new-england-patriots/christian-barmore-released-report/4064039/",
+      "published": "2026-12-14T01:59:15Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Other"
+    },
+    {
       "headline": "Democrats choose Philadelphia over Boston to host 2028 national convention",
       "link": "https://www.boston.com/uncategorized/politics/2026/12/13/democrats-choose-philadelphia-over-boston-to-host-2028-national-convention/",
       "published": "2026-12-14T01:54:24Z",
@@ -121,6 +965,42 @@
       "fetched_at": "2026-12-14T01:56:15Z",
       "category": "Traffic & Transit",
       "local": true
+    },
+    {
+      "headline": "Large fire burns Nashua, NH, auto repair shop",
+      "link": "https://www.nbcboston.com/news/local/large-fire-burns-nashua-nh-auto-repair-shop/4063998/",
+      "published": "2026-12-14T01:32:12Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Other"
+    },
+    {
+      "headline": "New Boston tower leads luxury condo sales",
+      "link": "https://www.nbcboston.com/boston-business-journal/new-boston-tower-leads-luxury-condo-sales/4064013/",
+      "published": "2026-12-14T01:22:53Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Development & Housing"
+    },
+    {
+      "headline": "Healey will sign social media, cellphone, healthcare worker bills",
+      "link": "https://www.nbcboston.com/news/local/healey-will-sign-social-media-cellphone-healthcare-worker-bills/4063987/",
+      "published": "2026-12-14T01:16:20Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Health"
+    },
+    {
+      "headline": "‘LAST CALL!' Longtime North Shore seaside restaurant to close",
+      "link": "https://www.nbcboston.com/news/local/tides-nahant-mass-restaurant-closing/4063999/",
+      "published": "2026-12-14T01:12:57Z",
+      "source": "NBC Boston",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:16Z",
+      "category": "Food & Events"
     },
     {
       "headline": "Rex Ryan calls out ‘clowns’ in NFL who don’t want to hire Bill Belichick",
@@ -166,6 +1046,16 @@
       "area": "Boston",
       "fetched_at": "2026-12-14T01:56:17Z",
       "category": "Crime & Safety"
+    },
+    {
+      "headline": "Boston loses to Philadelphia in bid to host the 2028 Democratic National Convention",
+      "link": "https://www.wbur.org/news/2026/12/13/boston-loses-philadelphia-democratic-national-convention",
+      "published": "2026-12-13T22:45:55Z",
+      "source": "WBUR",
+      "area": "Boston",
+      "fetched_at": "2026-12-15T07:41:12Z",
+      "category": "Government & Politics",
+      "local": true
     },
     {
       "headline": "Tommy DeVito’s status for Chiefs game reportedly ‘in doubt’ due to injury",
@@ -11909,1308 +12799,6 @@
       "fetched_at": "2026-12-02T08:00:13Z",
       "category": "Other",
       "local": true
-    },
-    {
-      "headline": "Man accused of unprovoked assault on Boston student, 11, appears in court",
-      "link": "https://www.nbcboston.com/news/local/boston-student-assault-charges/4057455/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Mass. food pantry says more families are asking for help as donations dry up",
-      "link": "https://www.nbcboston.com/news/local/giving-food-pantry-donations/4057584/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Police search for missing BU student last seen getting on Green Line train",
-      "link": "https://www.nbcboston.com/news/local/missing-boston-university-student/4057576/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Pressley taken to hospital from Capitol for ‘debilitating head pain,' her office says",
-      "link": "https://www.nbcboston.com/news/local/ayanna-pressley-hospital-pain/4057558/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Health"
-    },
-    {
-      "headline": "What police say about the human remains found after NH road rage crash",
-      "link": "https://www.nbcboston.com/news/local/lebanon-nh-claremont-skeleton-police-investigation/4057518/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "10-year-old girl falls from 5th-floor window in Salem",
-      "link": "https://www.nbcboston.com/news/local/salem-ma-girl-falls-from-window/4057347/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Northeastern plans AI supercomputer facility with Nvidia",
-      "link": "https://www.nbcboston.com/boston-business-journal/northeastern-plans-ai-supercomputer-facility-with-nvidia/4057331/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Other"
-    },
-    {
-      "headline": "DNA breakthrough helps identify suspect in decades-old western Mass. sex assaults",
-      "link": "https://www.nbcboston.com/news/local/western-mass-sex-assault-cold-cases-suspect-named/4057049/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Too warm to skate? Boston-area ice rinks delay season openings",
-      "link": "https://www.nbcboston.com/news/local/too-warm-to-skate-boston-area-ice-rinks-delay-season-openings/4057266/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Lowell Spinners explore mini-IPO, a first in sports, to turn fans into team owners",
-      "link": "https://www.nbcboston.com/boston-business-journal/lowell-spinners-explore-mini-ipo-a-first-in-sports-to-turn-fans-into-team-owners/4057293/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Complaints allege 2 Mass. schools failed to properly respond to antisemitic harassment",
-      "link": "https://www.nbcboston.com/news/local/complaints-allege-2-mass-schools-failed-to-properly-respond-to-antisemitic-harassment/4057133/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Education"
-    },
-    {
-      "headline": "2 New England restaurants make list of ‘Best New Restaurants'",
-      "link": "https://www.nbcboston.com/news/local/esquire-best-new-restaurants-list-includes-luncheonette-massi-co-in-new-england/4057084/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Playoff implications, Josh Allen's declining play, and fun facts for Patriots-Bills",
-      "link": "https://www.nbcboston.com/news/sports/nfl/new-england-patriots/playoff-implications-josh-allen-decline-upset-bills/4057087/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Man charged with setting off rocket near Marblehead High says device was legal",
-      "link": "https://www.nbcboston.com/news/local/marblehead-high-school-explosion-trespass/4057072/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Flu cases are rising in Massachusetts. Here's what you should know.",
-      "link": "https://www.nbcboston.com/news/local/massachusetts-flu-cases-hospitalizations/4056983/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Health"
-    },
-    {
-      "headline": "Cause of death revealed for Kyle Kennedy, granddaughter of Robert F. Kennedy",
-      "link": "https://www.nbcboston.com/news/local/cause-of-death-revealed-for-kyle-kennedy-granddaughter-of-robert-f-kennedy/4057056/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Emergency crews responding to fire, hazmat incident at southern NH company",
-      "link": "https://www.nbcboston.com/news/local/hooksett-nh-fire-hazmat-incident-at-pike-industries/4057030/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Business"
-    },
-    {
-      "headline": "Cape Cod man accused of kidnapping and raping 13-year-old he met online gaming",
-      "link": "https://www.nbcboston.com/news/local/massachusetts-man-rape-kidnapping-long-island/4056997/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Red Sox sign pitcher Aaron Civale, who brings experience as reliever and starter",
-      "link": "https://www.nbcboston.com/mlb/boston-red-sox/pitcher-aaron-civale-role-reliever-starter/4056996/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Man arrested in connection with fatal Dorchester shooting",
-      "link": "https://www.nbcboston.com/news/local/man-arrested-in-connection-with-fatal-dorchester-shooting-2/4056943/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Walmart planning new distribution center in the Merrimack Valley",
-      "link": "https://www.nbcboston.com/boston-business-journal/walmart-planning-new-distribution-center-in-the-merrimack-valley/4056873/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Fried chicken chain Zaxbys eyes Mass., with plans for as many as 100 stores",
-      "link": "https://www.nbcboston.com/boston-business-journal/fried-chicken-chain-zaxbys-eyes-mass-with-plans-for-as-many-as-100-stores/4056875/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Business"
-    },
-    {
-      "headline": "December chill grips New England, but a warmup and rain are on the way",
-      "link": "https://www.nbcboston.com/news/local/december-chill-grips-new-england-but-a-warmup-and-rain-are-on-the-way/4056832/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Weather"
-    },
-    {
-      "headline": "Fire union president says understaffed station led to delayed response time in fatal Southington house fire",
-      "link": "https://www.nbcboston.com/news/local/house-fire-under-investigation-in-southington/4056937/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Bruins raise Patrice Bergeron's No. 37 to the rafters",
-      "link": "https://www.nbcboston.com/news/local/bruins-set-to-raise-patrice-bergerons-no-37-to-the-rafters-tonight/4056829/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Massachusetts lawmakers reach agreement on sweeping statewide school phone ban",
-      "link": "https://www.nbcboston.com/news/local/massachusetts-lawmakers-reach-agreement-on-sweeping-statewide-school-phone-ban/4056827/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "New-build Nantucket home sells for $8.4 million",
-      "link": "https://www.nbcboston.com/boston-business-journal/new-build-nantucket-home-sells-for-8-4-million/4056468/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Food news: Popular Irish pub returns, 2 Fenway locations shut down",
-      "link": "https://www.nbcboston.com/entertainment/food-drink-nightlife/food-news-popular-irish-pub-returns-2-fenway-locations-shut-down/4056326/",
-      "published": "2026-12-01T05:44:03Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Tuesday’s Headlines Come Not to Bury Amtrak",
-      "link": "https://usa.streetsblog.org/2026/12/01/tuesdays-headlines-come-not-to-bury-amtrak",
-      "published": "2026-12-01T05:23:25Z",
-      "source": "Streetsblog Mass",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:12Z",
-      "category": "Traffic & Transit"
-    },
-    {
-      "headline": "Boston teachers, students rally against proposed school closures ahead of Wednesday vote",
-      "link": "https://www.boston25news.com/news/local/boston-teachers-students-rally-against-proposed-school-closures-ahead-wednesday-vote/JQEK7WOYLVBPNLFFB3LSSK7EKA/",
-      "published": "2026-12-01T04:12:17Z",
-      "source": "Boston 25 News",
-      "area": "Boston",
-      "fetched_at": "2026-12-01T09:05:44Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Jayson Tatum helps balanced Celtics bounce back with 125-101 win over Mavericks",
-      "link": "https://www.boston25news.com/news/local/jayson-tatum-helps-balanced-celtics-bounce-back-with-125-101-win-over-mavericks/VFHO5HKK5JF6LLJBK7TW47NG5A/",
-      "published": "2026-12-01T04:08:58Z",
-      "source": "Boston 25 News",
-      "area": "Boston",
-      "fetched_at": "2026-12-01T09:05:44Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Quincy City Council overrides mayor’s veto to increase surveillance camera oversight",
-      "link": "https://www.boston25news.com/news/local/quincy-city-council-overrides-mayors-veto-increase-surveillance-camera-oversight/FTCKVRWXKJD4NH5MMM7TSBDOUA/",
-      "published": "2026-12-01T04:01:31Z",
-      "source": "Boston 25 News",
-      "area": "Boston",
-      "fetched_at": "2026-12-01T09:05:44Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Healthpeak developer threatens to walk away without city concessions",
-      "link": "https://www.cambridgeday.com/2026/11/30/healthpeak-developer-threatens-departure/",
-      "published": "2026-12-01T03:53:06Z",
-      "source": "Cambridge Day",
-      "area": "Boston",
-      "fetched_at": "2026-12-01T09:05:46Z",
-      "category": "Development & Housing"
-    },
-    {
-      "headline": "Chelsea on edge as search for deadly Thanksgiving Eve shooter continues",
-      "link": "https://www.boston25news.com/news/local/chelsea-edge-search-deadly-thanksgiving-eve-shooter-continues/ZOJHS4DGD5EIRO2MA7LQ3FNGCQ/",
-      "published": "2026-12-01T03:35:08Z",
-      "source": "Boston 25 News",
-      "area": "Boston",
-      "fetched_at": "2026-12-01T09:05:44Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Flu activity hits ‘high’ level in Massachusetts as some schools see rising absences",
-      "link": "https://www.boston25news.com/news/local/flu-activity-hits-high-level-massachusetts-some-schools-see-rising-absences/XLPLUQMRDRAT5F677NSYKTSHFU/",
-      "published": "2026-12-01T03:26:28Z",
-      "source": "Boston 25 News",
-      "area": "Boston",
-      "fetched_at": "2026-12-01T09:05:44Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Thirty years and still gobbling",
-      "link": "https://www.cambridgeday.com/2026/11/30/30th-gobble-gobble-gobble/",
-      "published": "2026-12-01T03:19:17Z",
-      "source": "Cambridge Day",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:11Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Allston community leaders plan to restore vandalized mural",
-      "link": "https://www.boston.com/news/local-news/2026/11/30/allston-community-leaders-plan-to-restore-vandalized-mural/",
-      "published": "2026-12-01T03:17:27Z",
-      "source": "Boston.com",
-      "area": "Boston",
-      "fetched_at": "2026-12-01T09:05:45Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Person arrested after explosion at Marblehead school field",
-      "link": "https://www.boston.com/news/local-news/2026/11/30/person-arrested-after-explosion-at-marblehead-school-field/",
-      "published": "2026-12-01T02:50:41Z",
-      "source": "Boston.com",
-      "area": "Boston",
-      "fetched_at": "2026-12-01T09:05:45Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Woburn native Riley Duran is looking to make his mark with the Bruins",
-      "link": "https://www.boston.com/sports/boston-bruins/2026/11/30/riley-duran-boston-bruins-nhl-hockey-injuries-call-up-providence-patrice-bergeron/",
-      "published": "2026-12-01T02:12:10Z",
-      "source": "Boston.com",
-      "area": "Boston",
-      "fetched_at": "2026-12-01T09:05:45Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Remember the Carney: Former Steward CEO now a wanted man - in Malta",
-      "link": "https://www.universalhub.com/2026/remember-carney-former-steward-ceo-now-wanted-man-malta",
-      "published": "2026-12-01T01:31:35Z",
-      "source": "Universal Hub",
-      "area": "Boston",
-      "fetched_at": "2026-12-01T09:05:45Z",
-      "category": "Business"
-    },
-    {
-      "headline": "Driver pleads guilty to killing NHL player Johnny Gaudreau and his brother in a crash",
-      "link": "https://www.boston.com/sports/sports-news/2026/11/30/driver-pleads-guilty-to-killing-nhl-player-johnny-gaudreau-and-his-brother-in-a-crash/",
-      "published": "2026-12-01T01:06:58Z",
-      "source": "Boston.com",
-      "area": "Boston",
-      "fetched_at": "2026-12-01T09:05:45Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Patriots coach Mike Vrabel says latest victory was a reset ahead of grueling stretch",
-      "link": "https://www.boston25news.com/news/local/patriots-coach-mike-vrabel-says-latest-victory-was-reset-ahead-grueling-stretch/CAIDV4ZAYJBYDDB4AKAHXHI4J4/",
-      "published": "2026-12-01T00:43:26Z",
-      "source": "Boston 25 News",
-      "area": "Boston",
-      "fetched_at": "2026-12-01T09:05:44Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Bruins lose top 2 scorers as David Pastrnak and Elias Lindholm land on injured reserve",
-      "link": "https://www.boston25news.com/news/local/bruins-lose-top-2-scorers-david-pastrnak-elias-lindholm-land-injured-reserve/7MOPIDMPNRBDLJERCY5LHRRDPI/",
-      "published": "2026-11-30T23:45:16Z",
-      "source": "Boston 25 News",
-      "area": "Boston",
-      "fetched_at": "2026-12-01T09:05:44Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Grabbing a Bite with Elena Sokolow-Kaufman",
-      "link": "https://www.cambridgeday.com/2026/11/30/grabbingabite-elena-sokolow-kaufman/",
-      "published": "2026-11-30T23:45:11Z",
-      "source": "Cambridge Day",
-      "area": "Boston",
-      "fetched_at": "2026-12-01T09:05:46Z",
-      "category": "Other"
-    },
-    {
-      "headline": "What are alternatives to a heavy, steel floor jack?",
-      "link": "https://www.boston.com/cars/how-to/2026/11/30/car-doctor-what-are-alternatives-to-a-heavy-steel-floor-jack/",
-      "published": "2026-11-30T23:10:16Z",
-      "source": "Boston.com",
-      "area": "Boston",
-      "fetched_at": "2026-12-01T09:05:45Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Cambridge educators will halt non-contractual work",
-      "link": "https://www.cambridgeday.com/2026/11/30/teachers-union-stops-voluntary-work/",
-      "published": "2026-11-30T22:38:11Z",
-      "source": "Cambridge Day",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:37Z",
-      "category": "Education"
-    },
-    {
-      "headline": "Man accused in Lynn barricade, house fire ordered held without bail",
-      "link": "https://www.boston25news.com/news/local/man-accused-lynn-barricade-house-fire-ordered-held-without-bail/GRQV4QSUNNAY3GAUX3WOVCTVMM/",
-      "published": "2026-11-30T22:34:41Z",
-      "source": "Boston 25 News",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:34Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "More gains for tech stocks send Wall Street to its first 2-day winning streak in 3 weeks",
-      "link": "https://www.boston.com/news/business/2026/11/30/more-gains-for-tech-stocks-send-wall-street-to-its-first-2-day-winning-streak-in-3-weeks/",
-      "published": "2026-11-30T21:59:32Z",
-      "source": "Boston.com",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:36Z",
-      "category": "Business"
-    },
-    {
-      "headline": "Mass. unveils a new design for driver’s licenses and state IDs",
-      "link": "https://www.boston.com/news/politics/2026/11/30/mass-unveils-a-new-design-for-drivers-licenses-and-state-ids/",
-      "published": "2026-11-30T21:56:07Z",
-      "source": "Boston.com",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:36Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "One man killed in early morning house fire in Stark, New Hampshire",
-      "link": "https://www.boston25news.com/news/local/one-man-killed-early-morning-house-fire-stark-new-hampshire/IAIAODPQORE33PRJ3V22PYI3E4/",
-      "published": "2026-11-30T21:51:57Z",
-      "source": "Boston 25 News",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:34Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Mayor Wu responds to school closure critics",
-      "link": "https://www.dotnews.com/2026/11/30/boston-mayor-responds-to-school-closure-critics/",
-      "published": "2026-11-30T21:50:48Z",
-      "source": "Dorchester Reporter",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:37Z",
-      "category": "Education"
-    },
-    {
-      "headline": "Arrest made following explosion at Marblehead High School fields",
-      "link": "https://www.salemnews.com/news/arrest-made-following-explosion-at-marblehead-high-school-fields/article_ca9d1cfd-6ab7-437a-9e0b-48d6bb14781a.html",
-      "published": "2026-11-30T21:45:00Z",
-      "source": "The Salem News",
-      "area": "Suburbs",
-      "fetched_at": "2026-11-30T23:25:39Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Boston files lawsuit against fire truck manufacturers, alleges illegal scheme to drive up prices",
-      "link": "https://www.boston25news.com/news/local/boston-files-lawsuit-against-fire-truck-manufacturers-alleges-illegal-scheme-drive-up-prices/RX53BFWBM5AAXG4Y5WR7O36O5M/",
-      "published": "2026-11-30T21:39:44Z",
-      "source": "Boston 25 News",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:34Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "Recall effort against Lawrence Mayor Brian DePeña fails after falling short of needed signatures",
-      "link": "https://www.boston25news.com/news/local/recall-effort-against-lawrence-mayor-brian-depea-fails-after-falling-short-needed-signatures/I2EHPKPM5ZF77CNUEKDHXKJLKQ/",
-      "published": "2026-11-30T21:38:00Z",
-      "source": "Boston 25 News",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:34Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Massachusetts is rolling out a redesigned driver’s license this week. Here’s a peek",
-      "link": "https://www.wbur.org/news/2026/11/30/massachusetts-new-drivers-license",
-      "published": "2026-11-30T21:30:53Z",
-      "source": "WBUR",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Cyber Monday could set a daily online spending record as shoppers try to snag more discounts",
-      "link": "https://www.boston.com/news/business/2026/11/30/cyber-monday-could-set-a-daily-online-spending-record-as-shoppers-try-to-snag-more-discounts/",
-      "published": "2026-11-30T21:15:57Z",
-      "source": "Boston.com",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:36Z",
-      "category": "Business"
-    },
-    {
-      "headline": "Haverhill facing severe water shortage as drought drains reservoirs",
-      "link": "https://www.boston25news.com/news/local/haverhill-facing-severe-water-shortage-drought-drains-reservoirs/RZVWXIGBWNDG7KPPCODV72FWSE/",
-      "published": "2026-11-30T21:13:45Z",
-      "source": "Boston 25 News",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:34Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "Police release wild video of car crashing into Milford barbershop",
-      "link": "https://www.boston25news.com/news/local/police-release-wild-video-car-crashing-into-milford-barbershop/OMSUJBWLWREJDFOYRMSN7PRBVQ/",
-      "published": "2026-11-30T21:06:33Z",
-      "source": "Boston 25 News",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:34Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "How do the Bruins move forward without David Pastrnak, Elias Lindholm?",
-      "link": "https://www.boston.com/sports/boston-bruins/2026/11/30/boston-bruins-injury-update-nhl-hockey-james-hagens-pastrnak-david-elias-lindholm/",
-      "published": "2026-11-30T21:03:13Z",
-      "source": "Boston.com",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:36Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Why your outdoor life doesn’t need goals",
-      "link": "https://www.wbur.org/onpoint/2026/11/30/outdoor-activities-productivity-culture-nature",
-      "published": "2026-11-30T21:00:19Z",
-      "source": "WBUR",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Boston sues private equity firm over ‘skyrocketing’ fire truck costs",
-      "link": "https://www.wbur.org/news/2026/11/30/boston-fire-truck-cost-lawsuit",
-      "published": "2026-11-30T20:50:49Z",
-      "source": "WBUR",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Person arrested after explosion near Marblehead High School prompts shelter-in-place",
-      "link": "https://www.boston25news.com/news/local/person-arrested-after-explosion-near-marblehead-high-school-prompts-shelter-in-place/2YULUVDEQJDQDJFGC7AI5JMYW4/",
-      "published": "2026-11-30T20:48:07Z",
-      "source": "Boston 25 News",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:34Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Suspected human remains found in car, storage unit after New Hampshire crash",
-      "link": "https://www.boston25news.com/news/local/suspected-human-remains-found-car-storage-unit-after-new-hampshire-road-rage-crash/UTM3A6UQDFFQVD6EF55OSYL2E4/",
-      "published": "2026-11-30T20:43:43Z",
-      "source": "Boston 25 News",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:34Z",
-      "category": "Traffic & Transit",
-      "local": true
-    },
-    {
-      "headline": "Cool and breezy tonight",
-      "link": "https://www.boston25news.com/weather/weather-alert-rain-wind-this-morning/TDNB3M3ZZBGRJD3QTIZDCJIB7I/",
-      "published": "2026-11-30T20:39:28Z",
-      "source": "Boston 25 News",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:34Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "311 complaint of the day: New street light is SO. DAMN. BRIGHT.",
-      "link": "https://www.universalhub.com/2026/311-complaint-day-new-street-light-so-damn-bright",
-      "published": "2026-11-30T20:37:53Z",
-      "source": "Universal Hub",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:37Z",
-      "category": "Other"
-    },
-    {
-      "headline": "New sample policy aims to shape rules for AI use in schools",
-      "link": "https://www.wgbh.org/news/local/2026-11-30/new-sample-policy-aims-to-shape-rules-for-ai-use-in-schools",
-      "published": "2026-11-30T20:36:20Z",
-      "source": "GBH News",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:32Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Feds recommend protections for ‘threatened’ Mass. turtles",
-      "link": "https://www.wgbh.org/news/local/2026-11-30/feds-recommend-protections-for-threatened-mass-turtles",
-      "published": "2026-11-30T20:29:24Z",
-      "source": "GBH News",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:32Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "New driver's licenses coming",
-      "link": "https://www.universalhub.com/2026/new-drivers-licenses-coming",
-      "published": "2026-11-30T20:24:07Z",
-      "source": "Universal Hub",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:37Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Beefier engines mean bigger tug jobs in Boston Harbor",
-      "link": "https://www.universalhub.com/2026/beefier-engines-mean-bigger-tug-jobs-boston-harbor",
-      "published": "2026-11-30T20:09:26Z",
-      "source": "Universal Hub",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:37Z",
-      "category": "Business"
-    },
-    {
-      "headline": "31 days of different lights atop the Pru",
-      "link": "https://www.universalhub.com/2026/31-days-different-lights-atop-pru",
-      "published": "2026-11-30T20:00:26Z",
-      "source": "Universal Hub",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:37Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Berlin police investigating after thieves strip mobile gaming trailers of $90,000 in gear",
-      "link": "https://www.boston25news.com/news/local/berlin-police-investigating-after-thieves-strip-mobile-gaming-trailers-90000-gear/VGLAU76ELVGFPEQ7EG5DGUACYA/",
-      "published": "2026-11-30T19:57:02Z",
-      "source": "Boston 25 News",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:34Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "James Taylor returning to Tanglewood for annual Fourth of July concerts",
-      "link": "https://www.boston25news.com/news/local/james-taylor-returning-tanglewood-annual-fourth-july-concerts/VVHAXCZUTZCW5AM6XVI7OZ7DIM/",
-      "published": "2026-11-30T19:53:44Z",
-      "source": "Boston 25 News",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:34Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Alleging ‘anticompetitive schemes,’ Boston sues fire truck manufacturers",
-      "link": "https://www.boston.com/news/local-news/2026/11/30/alleging-anticompetitive-schemes-boston-sues-fire-truck-manufacturers/",
-      "published": "2026-11-30T19:49:04Z",
-      "source": "Boston.com",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:36Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Mass. senator says Beacon Hill ‘paralysis’ is delaying energy affordability bill as deadline looms",
-      "link": "https://www.boston25news.com/news/local/mass-senator-says-beacon-hill-paralysis-is-delaying-energy-affordability-bill-deadline-looms/2PIWITFMPBAK7DF57OLH5XQLUI/",
-      "published": "2026-11-30T19:40:59Z",
-      "source": "Boston 25 News",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:34Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "On giving Tuesday, help The Reporter continue our mission",
-      "link": "https://www.dotnews.com/2026/11/30/on-giving-tuesday-help-the-reporter-continue-our-mission/",
-      "published": "2026-11-30T19:38:14Z",
-      "source": "Dorchester Reporter",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:37Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Snag these Logan Airport deals during Travel Deal Tuesday 2026",
-      "link": "https://www.boston.com/travel/flights/2026/11/30/snag-these-logan-airport-deals-during-travel-deal-tuesday-2026/",
-      "published": "2026-11-30T19:33:08Z",
-      "source": "Boston.com",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:36Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "MBTA prioritizing investments in the Green Line Modernization Program in December",
-      "link": "https://www.thesomervilletimes.com/archives/152303",
-      "published": "2026-11-30T19:27:36Z",
-      "source": "Somerville Times",
-      "area": "Suburbs",
-      "fetched_at": "2026-11-30T23:25:41Z",
-      "category": "Other"
-    },
-    {
-      "headline": "An elk, a ship, a basketball and cranberries: Here's the new look for the Mass. driver's license",
-      "link": "https://www.wgbh.org/news/local/2026-11-30/an-elk-a-ship-a-basketball-and-cranberries-heres-the-new-look-for-the-mass-drivers-license",
-      "published": "2026-11-30T19:12:09Z",
-      "source": "GBH News",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:32Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "The Local Life: Holiday gift guide with Portoula",
-      "link": "https://www.boston25news.com/news/local/local-life-holiday-gift-guide-with-portoula/ZOMRGHHHS5HSHNRPC7RQRXYPMI/",
-      "published": "2026-11-30T18:54:59Z",
-      "source": "Boston 25 News",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:34Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Night Shift Brewing’s Everett taproom will close at the end of the year",
-      "link": "https://www.boston.com/food/food-news/2026/11/30/night-shift-brewings-everett-taproom-will-close/",
-      "published": "2026-11-30T18:32:03Z",
-      "source": "Boston.com",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:36Z",
-      "category": "Business"
-    },
-    {
-      "headline": "UNH student killed in Thanksgiving crash; classmate charged with DUI",
-      "link": "https://www.boston.com/news/crime/2026/11/30/unh-student-killed-thanksgiving-crash-classmate-charged/",
-      "published": "2026-11-30T18:29:06Z",
-      "source": "Boston.com",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:36Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Quincy City Council to consider overriding mayor’s veto of surveillance technology ordinance",
-      "link": "https://www.boston25news.com/news/local/quincy-city-council-consider-overriding-mayors-veto-surveillance-technology-ordinance/HKUGQOPXCBDVHC34VZZLEQTFAM/",
-      "published": "2026-11-30T18:26:16Z",
-      "source": "Boston 25 News",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:34Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "A game for your next road trip",
-      "link": "https://www.universalhub.com/2026/game-your-next-road-trip",
-      "published": "2026-11-30T18:24:12Z",
-      "source": "Universal Hub",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:37Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Boston files antitrust suit blaming private equity for the rising cost of firetrucks",
-      "link": "https://www.wgbh.org/news/local/2026-11-30/boston-files-antitrust-suit-blaming-private-equity-for-the-rising-cost-of-firetrucks",
-      "published": "2026-11-30T18:11:31Z",
-      "source": "GBH News",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:32Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Myles King murder case back in court as attorneys challenge Michael Proctor’s conduct",
-      "link": "https://www.boston25news.com/news/local/myles-king-murder-case-back-court-attorneys-challenge-michael-proctors-conduct/JUBXYPAKUNDUNJLTMGCRZPEGTI/",
-      "published": "2026-11-30T18:07:35Z",
-      "source": "Boston 25 News",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:34Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Home of the Week: In this Needham Colonial, a condo complex is masked by a single-family facade",
-      "link": "https://www.boston.com/real-estate/home-of-the-week/2026/11/30/needham-condo-colonial-for-sale/",
-      "published": "2026-11-30T18:00:00Z",
-      "source": "Boston.com",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:36Z",
-      "category": "Development & Housing"
-    },
-    {
-      "headline": "State House out, imagery in on new Mass. driver’s license design",
-      "link": "https://www.dotnews.com/2026/11/30/state-house-out-imagery-in-on-new-mass-drivers-license-design/",
-      "published": "2026-11-30T17:41:09Z",
-      "source": "Dorchester Reporter",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:37Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Over former owner's objection, court approves sale of decaying fire- and crime-plagued Chelsea industrial site to Audubon Society",
-      "link": "https://www.universalhub.com/2026/over-owners-objection-court-approves-sale-decaying-fire-and-crime",
-      "published": "2026-11-30T17:34:20Z",
-      "source": "Universal Hub",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:37Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Are Cambridge’s neighborhood associations still a civic force?",
-      "link": "https://www.cambridgeday.com/2026/11/30/cambridges-neighborhood-associations-civic-force/",
-      "published": "2026-11-30T17:11:39Z",
-      "source": "Cambridge Day",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:37Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Could AI break encryption?",
-      "link": "https://www.wbur.org/hereandnow/2026/11/30/ai-encryption",
-      "published": "2026-11-30T17:08:57Z",
-      "source": "WBUR",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Artist transforms typewriter keystrokes into portraits of beloved authors",
-      "link": "https://www.wbur.org/hereandnow/2026/11/30/james-cook-typewriter-book",
-      "published": "2026-11-30T17:08:08Z",
-      "source": "WBUR",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "How Sudan's civil war is robbing millions of children of their childhoods",
-      "link": "https://www.wbur.org/hereandnow/2026/11/30/sudan-civil-war-children",
-      "published": "2026-11-30T17:06:58Z",
-      "source": "WBUR",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Lawmakers face government shutdown and leadership questions",
-      "link": "https://www.wbur.org/hereandnow/2026/11/30/government-shutdown-leadership",
-      "published": "2026-11-30T17:04:03Z",
-      "source": "WBUR",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Minority enrollment down at country's top colleges. What does it mean for students?",
-      "link": "https://www.wbur.org/hereandnow/2026/11/30/minority-students-college-enrollment",
-      "published": "2026-11-30T17:03:56Z",
-      "source": "WBUR",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Tax break updates for the charitable giving season",
-      "link": "https://www.wbur.org/hereandnow/2026/11/30/charitable-giving-tax-breaks",
-      "published": "2026-11-30T17:01:45Z",
-      "source": "WBUR",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "What a top congressional Democrat wants to hear from Nvidia CEO Jensen Huang",
-      "link": "https://www.wbur.org/hereandnow/2026/11/30/jensen-huang-congress-interview",
-      "published": "2026-11-30T17:00:50Z",
-      "source": "WBUR",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Highlights Magazine celebrates 80 years of valuing children's thoughts and feelings",
-      "link": "https://www.wbur.org/hereandnow/2026/11/30/highlights-magazine-80-years",
-      "published": "2026-11-30T17:00:40Z",
-      "source": "WBUR",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "How a brain care test can help reduce occurrences of dementia",
-      "link": "https://www.wbur.org/hereandnow/2026/11/30/brain-care-dementia",
-      "published": "2026-11-30T17:00:14Z",
-      "source": "WBUR",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Health",
-      "local": true
-    },
-    {
-      "headline": "New Battery Storage Project Surfaces in Brighton",
-      "link": "https://bankerandtradesman.com/new-battery-storage-project-surfaces-in-brighton/",
-      "published": "2026-11-30T16:58:37Z",
-      "source": "Banker & Tradesman",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:39Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Students, families to rally against proposed closures of 3 Boston public schools",
-      "link": "https://www.boston25news.com/news/local/students-families-rally-against-proposed-closures-3-boston-public-schools/OVVJXYQKGZBWJE3IZQH3PMZTVA/",
-      "published": "2026-11-30T16:20:02Z",
-      "source": "Boston 25 News",
-      "area": "Boston",
-      "fetched_at": "2026-12-01T09:05:44Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Mike Vrabel praised traveling support after Patriots’ road win over Chargers",
-      "link": "https://www.boston.com/sports/new-england-patriots/2026/11/30/mike-vrabel-praised-traveling-support-after-patriots-road-win-over-chargers/",
-      "published": "2026-11-30T16:15:37Z",
-      "source": "Boston.com",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:36Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Chase Launches New Ad Campaign With Tom Brady",
-      "link": "https://bankerandtradesman.com/chase-launches-new-ad-campaign-with-tom-brady/",
-      "published": "2026-11-30T16:08:44Z",
-      "source": "Banker & Tradesman",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:39Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Faneuil Hall Operator Sues Food Vendor in Rent Dispute",
-      "link": "https://bankerandtradesman.com/faneuil-hall-operator-sues-food-vendor-in-rent-dispute/",
-      "published": "2026-11-30T15:39:26Z",
-      "source": "Banker & Tradesman",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:39Z",
-      "category": "Development & Housing",
-      "local": true
-    },
-    {
-      "headline": "Personnel File – No. 465",
-      "link": "https://bankerandtradesman.com/personnel-file-no-465/",
-      "published": "2026-11-30T15:21:54Z",
-      "source": "Banker & Tradesman",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:39Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Red Line riders need a prayer; a dead train at Harvard Square",
-      "link": "https://www.universalhub.com/2026/red-line-riders-need-prayer-dead-train-harvard-square",
-      "published": "2026-11-30T14:46:35Z",
-      "source": "Universal Hub",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:37Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "At Grand Drawing gala, Tony Dang traces a life of service back to his Dorchester club",
-      "link": "https://www.dotnews.com/2026/11/30/at-grand-drawing-gala-tony-dang-traces-a-life-of-service-back-to-his-dorchester-club/",
-      "published": "2026-11-30T14:00:55Z",
-      "source": "Dorchester Reporter",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:37Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "How designing a squirrel shelter teaches empathy at the Boston Children's Museum",
-      "link": "https://www.wgbh.org/news/local/2026-11-30/how-designing-a-squirrel-shelter-teaches-empathy-at-the-boston-childrens-museum",
-      "published": "2026-11-30T13:35:58Z",
-      "source": "GBH News",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:32Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Boston holiday shoppers expected to spend 7% more than last year, Deloitte survey shows",
-      "link": "https://www.wbur.org/news/2026/11/30/boston-holiday-shopping-spending-deloitte",
-      "published": "2026-11-30T12:20:18Z",
-      "source": "WBUR",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
-      "link": "https://www.wbur.org/news/2026/11/30/scotus-assault-weapons-ban-hearing-second-amendment-connecticut-massachusetts",
-      "published": "2026-11-30T12:05:46Z",
-      "source": "WBUR",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Patriots QB Tommy DeVito burnishes his credentials as a super sub with win over Chargers",
-      "link": "https://www.wbur.org/news/2026/11/30/patriots-chargers-tommy-devito-backup",
-      "published": "2026-11-30T11:12:33Z",
-      "source": "WBUR",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "BPS psychologist charged with sexually abusing student",
-      "link": "https://www.wbur.org/news/2026/11/30/bps-psychologist-sexual-abuse-student-charge",
-      "published": "2026-11-30T11:06:18Z",
-      "source": "WBUR",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Celebrate the holidays in Somerville: 2026 events schedule",
-      "link": "https://www.thesomervilletimes.com/archives/152300",
-      "published": "2026-11-30T11:00:18Z",
-      "source": "Somerville Times",
-      "area": "Suburbs",
-      "fetched_at": "2026-11-30T23:25:41Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "How a Mass. musician’s jazz tune became an improbable TikTok hit",
-      "link": "https://www.wbur.org/news/2026/11/30/massachusetts-jazz-sunset-girona-tiktok",
-      "published": "2026-11-30T10:50:40Z",
-      "source": "WBUR",
-      "area": "Boston",
-      "fetched_at": "2026-12-02T08:00:09Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Child survives three-story fall from Boston building window, police say",
-      "link": "https://www.nbcboston.com/news/local/child-survives-three-story-fall-from-boston-building-window-police-say/4056642/",
-      "published": "2026-11-30T10:08:40Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-01T09:05:43Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Abington police moving to ‘go dark' model amid budget crunch",
-      "link": "https://www.nbcboston.com/news/local/abington-ma-police-dark-model-budget/4056779/",
-      "published": "2026-11-30T10:08:40Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-01T09:05:43Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Recall effort for Lawrence mayor, charged in state and federal courts, falls short",
-      "link": "https://www.nbcboston.com/news/local/lawrence-mayor-brian-depena-recall-effort-fails/4056750/",
-      "published": "2026-11-30T10:08:40Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-01T09:05:43Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "School bus breaks down on I-95 in Walpole",
-      "link": "https://www.nbcboston.com/news/local/walpole-ma-school-bus-i-95/4056699/",
-      "published": "2026-11-30T10:08:40Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-12-01T09:05:43Z",
-      "category": "Traffic & Transit"
-    },
-    {
-      "headline": "Santa Parade fills Andover streets with joy",
-      "link": "https://www.eagletribune.com/news/santa-parade-fills-andover-streets-with-joy/article_892137bf-6dc4-43b5-95e6-e0563d4a57fe.html",
-      "published": "2026-11-30T10:00:00Z",
-      "source": "Eagle-Tribune",
-      "area": "Suburbs",
-      "fetched_at": "2026-11-30T23:25:40Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Live updates: Celtics hope to get back on track vs. Mavericks",
-      "link": "https://www.nbcboston.com/nba/boston-celtics/live-updates-dallas-mavericks-highlights-score/4056660/",
-      "published": "2026-11-30T09:13:57Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:33Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Person charged after explosion on Marblehead High School grounds",
-      "link": "https://www.nbcboston.com/news/local/marblehead-high-school-explosion-arrest/4056619/",
-      "published": "2026-11-30T09:13:57Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:33Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Dorchester woman struggled with cost of heating home until she found these programs",
-      "link": "https://www.nbcboston.com/news/local/heating-costs-boston-renovations-mass-save/4056609/",
-      "published": "2026-11-30T09:13:57Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:33Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Suspected human skeletal remains found in NH driver's car after road rage crash",
-      "link": "https://www.nbcboston.com/news/local/suspected-human-skeletal-remains-found-in-nh-drivers-car-after-road-rage-crash/4056556/",
-      "published": "2026-11-30T09:13:57Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:33Z",
-      "category": "Traffic & Transit"
-    },
-    {
-      "headline": "Person accused of throwing hammer at people walking by Watertown apartment",
-      "link": "https://www.nbcboston.com/news/local/watertown-whites-avenue-police/4056539/",
-      "published": "2026-11-30T09:13:57Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:33Z",
-      "category": "Development & Housing"
-    },
-    {
-      "headline": "Brookline police officer injured in Route 9 crash",
-      "link": "https://www.nbcboston.com/news/local/brookline-police-officer-injured-in-route-9-crash/4056526/",
-      "published": "2026-11-30T09:13:57Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:33Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Thieves steal $90K in equipment from Marlborough mobile gaming company",
-      "link": "https://www.nbcboston.com/news/local/ultimate-mobile-gaming-theft-video-game-birthdays/4056387/",
-      "published": "2026-11-30T09:13:57Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:33Z",
-      "category": "Business"
-    },
-    {
-      "headline": "Another Bertucci's in Greater Boston has closed, leaving very few remaining",
-      "link": "https://www.nbcboston.com/entertainment/food-drink-nightlife/another-bertuccis-in-greater-boston-has-closed-leaving-very-few-remaining/4056497/",
-      "published": "2026-11-30T09:13:57Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:33Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Massachusetts driver's licenses are getting a makeover. Here's what's changing",
-      "link": "https://www.nbcboston.com/news/local/massachusetts-drivers-licenses-are-getting-a-makeover-heres-whats-changing/4056487/",
-      "published": "2026-11-30T09:13:57Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:33Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Milder winter may still feature bump in peak energy demand in Mass.",
-      "link": "https://www.nbcboston.com/news/local/energy-costs-demand-massachusetts-winter/4056458/",
-      "published": "2026-11-30T09:13:57Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:33Z",
-      "category": "Other"
-    },
-    {
-      "headline": "MIT researcher says anthropic workers discussed ‘taking over the world'",
-      "link": "https://www.nbcboston.com/boston-business-journal/mit-researcher-says-anthropic-workers-discussed-taking-over-the-world/4056434/",
-      "published": "2026-11-30T09:13:57Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:33Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Boston sues fire truck makers, alleging scheme that doubled prices",
-      "link": "https://www.nbcboston.com/news/local/boston-sues-fire-truck-makers-alleging-scheme-that-doubled-prices/4056406/",
-      "published": "2026-11-30T09:13:57Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:33Z",
-      "category": "Business"
-    },
-    {
-      "headline": "Night Shift Brewing is set to close its Everett facility. Here's why",
-      "link": "https://www.nbcboston.com/entertainment/food-drink-nightlife/night-shift-brewing-is-set-to-close-its-everett-facility-heres-why/4056415/",
-      "published": "2026-11-30T09:13:57Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:33Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Maine man wanted for Facebook death threats leads police on wild 15-mile chase",
-      "link": "https://www.nbcboston.com/news/local/maine-man-wanted-for-facebook-death-threats-leads-police-on-wild-15-mile-chase/4056385/",
-      "published": "2026-11-30T09:13:57Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:33Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Man dead in northern NH fire, officials say",
-      "link": "https://www.nbcboston.com/news/local/one-dead-in-northern-nh-fire-officials-say/4056355/",
-      "published": "2026-11-30T09:13:57Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:33Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Missing Maine woman whose car was located in Mass. has been found",
-      "link": "https://www.nbcboston.com/news/local/police-searching-for-missing-maine-woman-whose-car-was-found-in-mass/4056329/",
-      "published": "2026-11-30T09:13:57Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:33Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Boston teachers union to rally against proposed school closures",
-      "link": "https://www.nbcboston.com/news/local/boston-teachers-union-to-rally-against-proposed-school-closures/4056285/",
-      "published": "2026-11-30T09:13:57Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:33Z",
-      "category": "Education"
-    },
-    {
-      "headline": "Hearing today on motion to dismiss Myles King charges",
-      "link": "https://www.nbcboston.com/news/local/hearing-today-on-motion-to-dismiss-myles-king-charges/4056254/",
-      "published": "2026-11-30T09:13:57Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:33Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Rain and gusty winds today are just the beginning",
-      "link": "https://www.nbcboston.com/news/local/heavy-rain-will-make-for-a-messy-monday-morning-commute/4056245/",
-      "published": "2026-11-30T09:13:57Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:33Z",
-      "category": "Weather"
-    },
-    {
-      "headline": "Patriots pick up galvanizing win over Chargers, but are they a playoff team?",
-      "link": "https://www.nbcboston.com/news/sports/nfl/new-england-patriots/galvanizing-win-chargers-playoff-outlook-mike-vrabel-tommy-devito/4056141/",
-      "published": "2026-11-30T09:13:57Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:33Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "We now know who's taking over one of the best beer bars in New England",
-      "link": "https://www.nbcboston.com/entertainment/food-drink-nightlife/we-now-know-whos-taking-over-one-of-the-best-beer-bars-in-new-england/4055623/",
-      "published": "2026-11-30T09:13:57Z",
-      "source": "NBC Boston",
-      "area": "Boston",
-      "fetched_at": "2026-11-30T23:25:33Z",
-      "category": "Food & Events"
     }
   ],
   "link_only": [
