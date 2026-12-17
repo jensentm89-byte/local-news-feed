@@ -1,11 +1,585 @@
 {
-  "generated_at": "2026-12-17T16:41:41Z",
+  "generated_at": "2026-12-17T23:09:23Z",
   "name": "Indianapolis, IN",
   "areas": [
     "Indianapolis",
     "Surrounding Counties"
   ],
   "articles": [
+    {
+      "headline": "Colts’ D shutting out Philly? ‘It’s hard to come by a goose egg’",
+      "link": "https://fox59.com/sports/colts-d-shutting-out-philly-its-hard-to-come-by-a-goose-egg/",
+      "published": "2026-12-17T22:56:01Z",
+      "source": "FOX59",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Congress passes bill increasing benefits for veterans without cutting retirement payouts",
+      "link": "https://www.wthr.com/article/news/nation-world/congress-passes-bill-increasing-benefits-for-veterans-without-cutting-retirement-payouts-richard-star/507-21373c12-a397-4941-bfe5-33b94d4f8986",
+      "published": "2026-12-17T22:42:11Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:57Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Carmel nurse practitioner to plead guilty to overprescribing medications, writing fraudulent prescriptions",
+      "link": "https://www.wthr.com/article/news/crime/carmel-nurse-practitioner-plead-guilty-overprescribing-medications-writing-fraudulent-prescriptions/531-06a049cb-8ffa-4c64-aec3-440ff419be23",
+      "published": "2026-12-17T22:40:26Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:57Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Dove Recovery House for Women helps save lives",
+      "link": "https://fox59.com/indiana-news/dove-recovery-house-for-women-helps-save-lives/",
+      "published": "2026-12-17T22:36:36Z",
+      "source": "FOX59",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Braun criticizes Duke Energy's proposed rate hike as utility bills rise",
+      "link": "https://www.wthr.com/article/news/politics/indiana-governor-mike-braun-criticizes-duke-energy-proposed-rate-hike-utility-bills-rise/531-2ccbc3af-4e37-4020-94de-766e043cb2e5",
+      "published": "2026-12-17T22:33:34Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:57Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "‘Tone deaf’: Braun calls Duke Energy’s proposed 11% rate hike excessive",
+      "link": "https://www.wishtv.com/news/politics/tone-deaf-braun-calls-duke-energys-proposed-11-rate-hike-excessive/",
+      "published": "2026-12-17T22:16:34Z",
+      "source": "WISH-TV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:58Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Police looking for burglary suspect after video shows her trying to open door at a Greenfield residence",
+      "link": "https://fox59.com/news/police-looking-for-burglary-suspect-after-video-shows-her-trying-to-open-door-at-a-greenfield-residence/",
+      "published": "2026-12-17T22:05:39Z",
+      "source": "FOX59",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "New Colts practice field, reduced training camp attendance discussed during Indy Parks board meeting",
+      "link": "https://fox59.com/news/new-colts-practice-field-reduced-training-camp-attendance-discussed-during-indy-parks-board-meeting/",
+      "published": "2026-12-17T22:02:23Z",
+      "source": "FOX59",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Marathon Pipe Line to pay more than $7 million over Indiana, Illinois spills",
+      "link": "https://www.wishtv.com/news/business/marathon-pipe-line-to-pay-more-than-7-million-over-indiana-illinois-spills/",
+      "published": "2026-12-17T22:01:56Z",
+      "source": "WISH-TV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:58Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Marathon Pipe Line to pay more than $7 million over Indiana, Illinois spills",
+      "link": "https://www.wrtv.com/news/business/marathon-pipe-line-to-pay-more-than-7-million-over-indiana-illinois-spills/",
+      "published": "2026-12-17T22:01:56Z",
+      "source": "WRTV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "IU professor lands fourth in 'Survivor 51' finale",
+      "link": "https://fox59.com/news/indynews/iu-professor-lands-fourth-in-survivor-51-finale/",
+      "published": "2026-12-17T21:56:56Z",
+      "source": "FOX59",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Other"
+    },
+    {
+      "headline": "US life expectancy hit another record high in 2025",
+      "link": "https://www.wthr.com/article/news/nation-world/us-life-expectancy-hit-another-record-high-in-2025/507-582731d9-037a-4712-8c96-b96a6236dd43",
+      "published": "2026-12-17T21:56:53Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:57Z",
+      "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "Another cloudy day tomorrow before a brighter weekend | December 17, 2026",
+      "link": "https://www.wrtv.com/news/another-cloudy-day-tomorrow-before-a-brighter-weekend-december-17-2026/",
+      "published": "2026-12-17T21:48:36Z",
+      "source": "WRTV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
+      "link": "https://www.wishtv.com/news/international/commerce-secretary-lutnick-shifts-blame-over-nvidia-ai-chip-sales-in-combative-senate-hearing/",
+      "published": "2026-12-17T21:46:57Z",
+      "source": "WISH-TV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:58Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Indiana Crime Guns Task Force highlights 2026 impact in fighting violent crime",
+      "link": "https://www.wishtv.com/news/crime-watch-8/indiana-crime-guns-task-force-highlights-2026-impact-in-fighting-violent-crime/",
+      "published": "2026-12-17T21:43:52Z",
+      "source": "WISH-TV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:58Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Central Indiana gun task force adds 3 agencies, reports 410 firearms seized",
+      "link": "https://www.wrtv.com/news/crime/central-indiana-gun-task-force-adds-3-agencies-reports-410-firearms-seized/",
+      "published": "2026-12-17T21:43:52Z",
+      "source": "WRTV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Michael Durrell, actor known for 'Beverly Hills, 90210,' dies at 87",
+      "link": "https://www.wthr.com/article/news/nation-world/michael-durrell-actor-beverly-hills-90210-matlock-dies/507-10805641-1fca-4223-9265-56e6bc04fdb7",
+      "published": "2026-12-17T21:28:29Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:57Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "St. Joseph’s College at Marian to merge with online, work programs",
+      "link": "https://mirrorindy.org/marian-university-st-josephs-college-online-transition-earn-and-learn/",
+      "published": "2026-12-17T21:20:16Z",
+      "source": "Mirror Indy",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:57Z",
+      "category": "Education"
+    },
+    {
+      "headline": "Celebrating the holidays Indiana State Museum with Celebration Crossing",
+      "link": "https://www.wishtv.com/news/local-news/celebrating-the-holidays-indiana-state-museum-with-celebration-crossing/",
+      "published": "2026-12-17T21:13:31Z",
+      "source": "WISH-TV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:58Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "The Visitor Section creates a welcoming game-day experience for away fans in Indianapolis",
+      "link": "https://www.wishtv.com/lifestyle/the-visitor-section-creates-a-welcoming-game-day-experience-for-away-fans-in-indianapolis/",
+      "published": "2026-12-17T21:05:06Z",
+      "source": "WISH-TV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:58Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Hoosier fans prepare for the big game, head to Provo, Utah",
+      "link": "https://fox59.com/news/hoosier-fans-prepare-for-the-big-game-head-to-provo-utah/",
+      "published": "2026-12-17T21:02:45Z",
+      "source": "FOX59",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Other"
+    },
+    {
+      "headline": "What is the new Epstein files law? Here's what it does and what it could mean for the release of new records",
+      "link": "https://www.wthr.com/article/news/nation-world/what-is-epstein-files-transparency-act-when-will-files-be-released/507-f965d7e1-e6db-4d4c-bc85-81f968363b1e",
+      "published": "2026-12-17T20:59:45Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:57Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Braun seeks approval to restore summer food benefits",
+      "link": "https://mirrorindy.org/braun-seeks-approval-to-restore-summer-food-benefits/",
+      "published": "2026-12-17T20:57:58Z",
+      "source": "Mirror Indy",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:57Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Measles cases continue to spread throughout Indiana",
+      "link": "https://www.heraldbulletin.com/news/state_news/measles-cases-continue-to-spread-throughout-indiana/article_f3cd99fe-9e6e-4a45-bbdc-18182510f24a.html",
+      "published": "2026-12-17T20:56:00Z",
+      "source": "Anderson Herald Bulletin",
+      "area": "Surrounding Counties",
+      "fetched_at": "2026-12-17T23:05:31Z",
+      "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "Woman run over despite firefighter's attempt to push her to safety",
+      "link": "https://fox59.com/indiana-news/woman-run-over-despite-firefighters-attempt-to-push-her-to-safety/",
+      "published": "2026-12-17T20:49:59Z",
+      "source": "FOX59",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "The Peach Cobbler Factory brings Southern sweetness to Northwest Indiana",
+      "link": "https://www.wishtv.com/lifestyle/the-peach-cobbler-factory-brings-southern-sweetness-to-northwest-indiana/",
+      "published": "2026-12-17T20:45:50Z",
+      "source": "WISH-TV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:58Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Who was the lone senator who voted against the veto override for the Epstein transparency bill?",
+      "link": "https://www.wthr.com/article/news/nation-world/senator-voted-against-veto-override-epstein-files-transparency-act-ii/507-9fe1f2ce-1c52-43a0-8efa-9817105248fb",
+      "published": "2026-12-17T20:38:39Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:57Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Indiana hemp-cannabis businesses fight to survive following federal ban",
+      "link": "https://mirrorindy.org/hemp-ban-indiana-business/",
+      "published": "2026-12-17T20:38:07Z",
+      "source": "Mirror Indy",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:57Z",
+      "category": "Business"
+    },
+    {
+      "headline": "Clouds & flurries linger into Saturday; big storm system for Christmas week",
+      "link": "https://www.wishtv.com/weather/weather-blog/clouds-flurries-linger-into-saturday-big-storm-system-for-christmas-week/",
+      "published": "2026-12-17T20:35:26Z",
+      "source": "WISH-TV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:58Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "17-year-old arrested for murder after attempted robbery turns deadly",
+      "link": "https://fox59.com/news/indycrime/17-year-old-arrested-for-murder-after-attempted-robbery-turns-deadly/",
+      "published": "2026-12-17T20:15:57Z",
+      "source": "FOX59",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Naselroad won't seek reelection as Alexandria mayor",
+      "link": "https://www.heraldbulletin.com/news/local_news/naselroad-wont-seek-reelection-as-alexandria-mayor/article_a160bc46-813c-4ed9-b93c-9f10d3f07776.html",
+      "published": "2026-12-17T20:01:00Z",
+      "source": "Anderson Herald Bulletin",
+      "area": "Surrounding Counties",
+      "fetched_at": "2026-12-17T23:05:31Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Who are the 5 Republicans who voted against the veto override? Epstein Files Transparency Act II passes House",
+      "link": "https://www.wthr.com/article/news/nation-world/5-republicans-voted-against-veto-override-epstein-files-transparency-act-ii/507-82161f2b-0893-45e0-8a98-a6e3946c5cf4",
+      "published": "2026-12-17T19:56:05Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:57Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Former Arsenal Tech student gets 45 years in classmate’s stabbing death",
+      "link": "https://www.wishtv.com/news/crime-watch-8/formel-arsenal-tech-student-sentenced-to-45-years-for-stabbing-death-of-classmate/",
+      "published": "2026-12-17T19:54:56Z",
+      "source": "WISH-TV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:58Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Formel Arsenal Tech student sentenced to 45 years for stabbing death of classmate",
+      "link": "https://www.wrtv.com/news/crime/formel-arsenal-tech-student-sentenced-to-45-years-for-stabbing-death-of-classmate/",
+      "published": "2026-12-17T19:54:56Z",
+      "source": "WRTV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Teen sentenced to 45 years in prison for fatally stabbing Arsenal Tech student 83 times",
+      "link": "https://fox59.com/news/indycrime/teen-sentenced-to-45-years-in-prison-for-fatally-stabbing-arsenal-tech-student-83-times/",
+      "published": "2026-12-17T19:31:19Z",
+      "source": "FOX59",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Former Tech High School student sentenced in stabbing murder of classmate",
+      "link": "https://www.wthr.com/article/news/crime/former-tech-high-school-student-sentenced-stabbing-murder-of-classmate-indianapolis/531-ccd58af1-6453-4229-8738-9687b94bb5db",
+      "published": "2026-12-17T19:30:38Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:57Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Dubois sheriffs recover 13 guns, drugs, cash in investigation",
+      "link": "https://www.wishtv.com/news/crime-watch-8/dubois-sheriffs-recover-13-guns-drugs-cash-in-investigation/",
+      "published": "2026-12-17T19:28:51Z",
+      "source": "WISH-TV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:58Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Guns, cash, drugs recovered in Dubois County investigation",
+      "link": "https://www.wrtv.com/news/dubois-sheriffs-recover-13-guns-drugs-cash-in-investigation/",
+      "published": "2026-12-17T19:28:51Z",
+      "source": "WRTV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Empty Stocking Fund donations through Wednesday",
+      "link": "https://www.heraldbulletin.com/news/local_news/empty-stocking-fund-donations-through-wednesday/article_0ff87d42-12e6-4cb6-92b5-02ef0674aed9.html",
+      "published": "2026-12-17T19:15:00Z",
+      "source": "Anderson Herald Bulletin",
+      "area": "Surrounding Counties",
+      "fetched_at": "2026-12-17T23:05:31Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "In stunning rebuke to Trump, Epstein bill becomes law after Senate overrides veto",
+      "link": "https://fox59.com/hill-politics/senate-overrides-trump-veto-of-epstein-bill-making-it-law/",
+      "published": "2026-12-17T19:07:42Z",
+      "source": "FOX59",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Epstein transparency bill becomes law as Senate follows House in easily overriding Trump’s veto",
+      "link": "https://www.wishtv.com/news/politics/epstein-transparency-bill-becomes-law-as-senate-follows-house-in-easily-overriding-trumps-veto/",
+      "published": "2026-12-17T19:05:49Z",
+      "source": "WISH-TV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:58Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Ivy Tech enrollment grows 23% over five years",
+      "link": "https://mirrorindy.org/ivy-tech-enrollment-growth/",
+      "published": "2026-12-17T19:00:00Z",
+      "source": "Mirror Indy",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:57Z",
+      "category": "Education"
+    },
+    {
+      "headline": "‘Pet Pals TV’: Breaking the stigma around bats",
+      "link": "https://www.wishtv.com/pet-pals-tv/pet-pals-tv-breaking-the-stigma-around-bats/",
+      "published": "2026-12-17T18:45:08Z",
+      "source": "WISH-TV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:58Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Gary man sentenced in outlaw motorcycle club case",
+      "link": "https://www.wishtv.com/news/indiana-news/gary-motorcycle-gang-member-sentenced/",
+      "published": "2026-12-17T18:39:38Z",
+      "source": "WISH-TV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:58Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Gary man sentenced in outlaw motorcycle club case",
+      "link": "https://www.wrtv.com/news/indiana/gary-motorcycle-gang-member-sentenced/",
+      "published": "2026-12-17T18:39:38Z",
+      "source": "WRTV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Woman seriously injured after being hit by truck at icy crash scene in Wayne County",
+      "link": "https://www.wthr.com/article/news/local/woman-seriously-injured-after-being-hit-by-truck-at-icy-crash-scene-in-wayne-county-indiana/531-b0eaddea-ab6f-4996-9617-f023622457c6",
+      "published": "2026-12-17T18:38:21Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:57Z",
+      "category": "Traffic & Transit",
+      "local": true
+    },
+    {
+      "headline": "Daily Dose: How to protect your memory, mood and teeth this holiday season",
+      "link": "https://www.wthr.com/article/news/nation-world/how-to-protect-your-memory-mood-and-teeth-this-holiday-season/507-4534c855-41ba-4d50-aeef-0601c542f099",
+      "published": "2026-12-17T18:21:40Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:57Z",
+      "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "Indianapolis man sentenced for murdering 62-year-old man near bus stop",
+      "link": "https://www.wthr.com/article/news/crime/indianapolis-man-sentenced-for-murdering-62-year-old-man-near-bus-stop/531-1db63761-780b-4d48-a35a-0bc3fe99a2dc",
+      "published": "2026-12-17T18:06:35Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:57Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Court docs: Indianapolis man charged after high-speed police chase that nearly hit school bus",
+      "link": "https://www.wthr.com/article/news/crime/indianapolis-man-charged-after-high-speed-police-chase-nearly-hit-school-bus-indy-crime-local-news/531-9e1fe73c-30e7-4abd-a4eb-aa61b6cca44e",
+      "published": "2026-12-17T18:05:07Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:57Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Suspected case of measles at Jay County Jr-Sr High School leads to exclusion of 18 students",
+      "link": "https://fox59.com/news/suspected-case-of-measles-at-jay-county-jr-sr-high-school-leads-to-exclusion-of-18-students/",
+      "published": "2026-12-17T18:04:04Z",
+      "source": "FOX59",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Education"
+    },
+    {
+      "headline": "Over $200K stolen from man by his aunt, used for gambling, cruise",
+      "link": "https://www.wrtv.com/news/crime/over-200k-stolen-from-man-by-his-aunt-used-for-gambling-cruise/",
+      "published": "2026-12-17T18:00:42Z",
+      "source": "WRTV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "More than 1 million circular saw blades recalled due to laceration, puncture hazards",
+      "link": "https://www.wthr.com/article/news/nation-world/dewalt-saw-blade-recall-laceration-puncture-hazards/507-9529361b-2de0-493b-ac48-612c329dad6c",
+      "published": "2026-12-17T17:33:58Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:57Z",
+      "category": "Business",
+      "local": true
+    },
+    {
+      "headline": "MDwise sues Indiana FSSA after state terminated Medicaid contract",
+      "link": "https://fox59.com/indiana-news/mdwise-sues-indiana-fssa-after-state-terminated-medicaid-contract/",
+      "published": "2026-12-17T17:31:53Z",
+      "source": "FOX59",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Health"
+    },
+    {
+      "headline": "Winter break is scholarship season for Indiana students: Community foundations in all counties offer scholarships, new statewide award is open",
+      "link": "https://www.shelbynews.com/news/winter-break-is-scholarship-season-for-indiana-students-community-foundations-in-all-counties-offer-scholarships/article_123c279a-1de7-591f-b4c4-c4f6e502c66e.html",
+      "published": "2026-12-17T17:31:00Z",
+      "source": "Shelbyville News",
+      "area": "Surrounding Counties",
+      "fetched_at": "2026-12-17T23:05:01Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "Here's how Congress can override a presidential veto",
+      "link": "https://www.wthr.com/article/news/nation-world/how-congress-can-override-presidential-veto/507-b63962f1-5221-49c4-bfd0-b1869bac4ffe",
+      "published": "2026-12-17T17:27:15Z",
+      "source": "WTHR",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:57Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Duke Energy self-healing technology prevented more than 120,000 outages",
+      "link": "https://www.shelbynews.com/news/duke-energy-self-healing-technology-prevented-more-than-120-000-outages/article_c5b08625-93ef-5815-9c2f-d1ecad66cbec.html",
+      "published": "2026-12-17T17:14:00Z",
+      "source": "Shelbyville News",
+      "area": "Surrounding Counties",
+      "fetched_at": "2026-12-17T23:05:01Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Buy now, pay later provider agrees to pay $16M over allegations it misled consumers",
+      "link": "https://www.wrtv.com/i-team/buy-now-pay-later-provider-agrees-to-pay-16m-over-allegations-it-misled-consumers/",
+      "published": "2026-12-17T17:13:13Z",
+      "source": "WRTV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Frankfort schools lose ‘significant’ amount of money in elaborate scam",
+      "link": "https://www.wishtv.com/news/education/frankfort-schools-financial-scam/",
+      "published": "2026-12-17T16:47:40Z",
+      "source": "WISH-TV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:58Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "Frankfort schools fall victim to elaborate scam, losing ‘significant’ amount of money",
+      "link": "https://www.wrtv.com/news/education/frankfort-schools-financial-scam/",
+      "published": "2026-12-17T16:47:40Z",
+      "source": "WRTV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Education",
+      "local": true
+    },
     {
       "headline": "'Crime Junkie' podcast host faces new fraud allegations in lawsuit filed by ‘Anatomy of Murder’ hosts",
       "link": "https://fox59.com/news/crime-junkie-podcast-host-faces-new-fraud-allegations-in-lawsuit-filed-by-anatomy-of-murder-hosts/",
@@ -36,6 +610,16 @@
       "local": true
     },
     {
+      "headline": "Series of Wayne County crashes leaves woman with serious injuries",
+      "link": "https://www.wrtv.com/news/local-news/woman-left-with-serious-injuries-after-series-of-wayne-county-crashes/",
+      "published": "2026-12-17T16:16:44Z",
+      "source": "WRTV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Traffic & Transit",
+      "local": true
+    },
+    {
       "headline": "Commerce secretary says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
       "link": "https://www.wthr.com/article/news/nation-world/alice-huang-chinese-businesswoman-nvidia-scandal-will-soon-be-indicted-justice-department/507-2ffbbf08-6eef-416a-9ce5-563142ea112d",
       "published": "2026-12-17T16:16:17Z",
@@ -43,6 +627,16 @@
       "area": "Indianapolis",
       "fetched_at": "2026-12-17T16:37:29Z",
       "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "State approves Anderson's electric utility settlement",
+      "link": "https://www.heraldbulletin.com/news/local_news/state-approves-andersons-electric-utility-settlement/article_d531fa7c-e2ec-475e-8767-b147ae46f7a0.html",
+      "published": "2026-12-17T16:05:00Z",
+      "source": "Anderson Herald Bulletin",
+      "area": "Surrounding Counties",
+      "fetched_at": "2026-12-17T23:05:31Z",
+      "category": "Other",
       "local": true
     },
     {
@@ -75,6 +669,16 @@
       "local": true
     },
     {
+      "headline": "POLICE BLOTTER",
+      "link": "https://www.shelbynews.com/news/police-blotter/article_bee8fde3-81e0-5eed-a4fe-276c966a2d4d.html",
+      "published": "2026-12-17T15:48:00Z",
+      "source": "Shelbyville News",
+      "area": "Surrounding Counties",
+      "fetched_at": "2026-12-17T23:05:01Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
       "headline": "PMOS and liver disease: A husband's fight for awareness",
       "link": "https://fox59.com/news/pmos-and-liver-disease-a-husbands-fight-for-awareness/",
       "published": "2026-12-17T15:05:57Z",
@@ -82,6 +686,36 @@
       "area": "Indianapolis",
       "fetched_at": "2026-12-17T16:37:31Z",
       "category": "Health"
+    },
+    {
+      "headline": "Louisville man leads police on chase, gets cocaine and OWI charges",
+      "link": "https://www.wrtv.com/news/crime/louisville-man-arrested-in-washington-county-for-cocaine-o-w-i-charges/",
+      "published": "2026-12-17T14:48:53Z",
+      "source": "WRTV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "From the Capitol: Banks, Young share updates on federal work",
+      "link": "https://www.shelbynews.com/news/from-the-capitol-banks-young-share-updates-on-federal-work/article_086a97b4-7a1c-5a71-a4df-69d7880957a5.html",
+      "published": "2026-12-17T14:41:00Z",
+      "source": "Shelbyville News",
+      "area": "Surrounding Counties",
+      "fetched_at": "2026-12-17T23:05:01Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Thinking of answering that scam call? Experts say don’t",
+      "link": "https://www.wrtv.com/i-team/thinking-of-answering-that-scam-call-experts-say-dont/",
+      "published": "2026-12-17T14:31:32Z",
+      "source": "WRTV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
+      "category": "Crime & Safety",
+      "local": true
     },
     {
       "headline": "Mooresville police searching for missing teen",
@@ -110,6 +744,16 @@
       "area": "Indianapolis",
       "fetched_at": "2026-12-17T16:37:31Z",
       "category": "Crime & Safety"
+    },
+    {
+      "headline": "Celebrate Recovery, Redemption Ridge give merry surprise to Head Start students",
+      "link": "https://www.shelbynews.com/news/celebrate-recovery-redemption-ridge-give-merry-surprise-to-head-start-students/article_216127b7-6807-5af3-bb8c-ca4a31e96c37.html",
+      "published": "2026-12-17T13:48:00Z",
+      "source": "Shelbyville News",
+      "area": "Surrounding Counties",
+      "fetched_at": "2026-12-17T23:05:01Z",
+      "category": "Education",
+      "local": true
     },
     {
       "headline": "Recount Commission certifies Republican Senate leader Garten’s reelection win",
@@ -178,6 +822,16 @@
       "area": "Indianapolis",
       "fetched_at": "2026-12-17T16:37:31Z",
       "category": "Weather"
+    },
+    {
+      "headline": "SHELBY COUNTY COMMUNITY CALENDAR",
+      "link": "https://www.shelbynews.com/news/shelby-county-community-calendar/article_b23b27db-36bd-5324-8eeb-e9eec87de073.html",
+      "published": "2026-12-17T10:00:00Z",
+      "source": "Shelbyville News",
+      "area": "Surrounding Counties",
+      "fetched_at": "2026-12-17T23:05:01Z",
+      "category": "Other",
+      "local": true
     },
     {
       "headline": "Hancock Health announces intent to join IU Health",
@@ -295,6 +949,16 @@
       "source": "WRTV",
       "area": "Indianapolis",
       "fetched_at": "2026-12-17T16:37:30Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto",
+      "link": "https://www.wrtv.com/news/politics/trump-vetoes-new-epstein-files-bill-ahead-of-midnight-deadline/",
+      "published": "2026-12-17T04:45:28Z",
+      "source": "WRTV",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:04:59Z",
       "category": "Government & Politics",
       "local": true
     },
@@ -3128,6 +3792,15 @@
       "category": "Health"
     },
     {
+      "headline": "And then what? How Dinine Sig Is Helping Indianapolis Women Navigate Life’s Transitions",
+      "link": "https://indymaven.com/articles/how-dinine-sig-is-helping-indianapolis-women/",
+      "published": "2026-12-14T14:00:28Z",
+      "source": "Indy Maven",
+      "area": "Indianapolis",
+      "fetched_at": "2026-12-17T23:05:00Z",
+      "category": "Health"
+    },
+    {
       "headline": "Netflix reportedly secures US broadcast rights for 2030, 2034 men's World Cups",
       "link": "https://www.wthr.com/article/sports/soccer/world-cup/netflix-broadcast-rights-2030-2034-mens-world-cups-soccer/507-cd2fd4a5-23fd-4cb5-b6cc-99775a52909b",
       "published": "2026-12-14T13:17:33Z",
@@ -4246,6 +4919,16 @@
       "source": "Shelbyville News",
       "area": "Surrounding Counties",
       "fetched_at": "2026-12-13T02:02:25Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Shelby County Church Directory",
+      "link": "https://www.shelbynews.com/news/shelby-county-church-directory/article_b9d4b236-c7d6-5966-bfc3-c243f66ea25a.html",
+      "published": "2026-12-12T16:23:00Z",
+      "source": "Shelbyville News",
+      "area": "Surrounding Counties",
+      "fetched_at": "2026-12-17T23:05:01Z",
       "category": "Other",
       "local": true
     },
@@ -11835,232 +12518,6 @@
       "fetched_at": "2026-12-04T19:06:14Z",
       "category": "Government & Politics",
       "local": true
-    },
-    {
-      "headline": "Police looking for a missing 31-year-old man from Peru",
-      "link": "https://fox59.com/news/police-looking-for-a-missing-31-year-old-man-from-peru/",
-      "published": "2026-12-03T23:07:07Z",
-      "source": "FOX59",
-      "area": "Indianapolis",
-      "fetched_at": "2026-12-04T19:06:16Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Best Of Indy 2026: Sports & Leisure",
-      "link": "https://www.indianapolismonthly.com/best-of-indy/best-of-indy-2026-sports-leisure/",
-      "published": "2026-12-03T23:06:16Z",
-      "source": "Indianapolis Monthly",
-      "area": "Indianapolis",
-      "fetched_at": "2026-12-04T19:06:16Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Docs: Delaware County man fired shots at person sleeping in truck before causing car crash",
-      "link": "https://fox59.com/news/docs-delaware-county-man-fired-shots-at-person-sleeping-in-truck-before-causing-car-crash/",
-      "published": "2026-12-03T21:49:11Z",
-      "source": "FOX59",
-      "area": "Indianapolis",
-      "fetched_at": "2026-12-04T19:06:16Z",
-      "category": "Traffic & Transit"
-    },
-    {
-      "headline": "Lebanon man sues police over injuries",
-      "link": "https://www.heraldbulletin.com/news/lebanon-man-sues-police-over-injuries/article_d1ccaa72-5030-56c9-b07b-a5cea1c6a21a.html",
-      "published": "2026-12-03T21:45:00Z",
-      "source": "Anderson Herald Bulletin",
-      "area": "Surrounding Counties",
-      "fetched_at": "2026-12-05T02:06:04Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Motor Speedway exec explains work behind Indy 500",
-      "link": "https://www.heraldbulletin.com/news/motor-speedway-exec-explains-work-behind-indy-500/article_e20ec85a-a9f6-41a3-a36b-20f3daa59064.html",
-      "published": "2026-12-03T21:30:00Z",
-      "source": "Anderson Herald Bulletin",
-      "area": "Surrounding Counties",
-      "fetched_at": "2026-12-05T02:06:04Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "'We're ready!' Bars near Lucas Oil Stadium prepare for Big Ten championship game",
-      "link": "https://fox59.com/news/were-ready-bars-near-lucas-oil-stadium-prepare-for-big-ten-championship-game/",
-      "published": "2026-12-03T21:17:38Z",
-      "source": "FOX59",
-      "area": "Indianapolis",
-      "fetched_at": "2026-12-04T19:06:16Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Strand Theatre reveals 1st half of 2027 schedule",
-      "link": "https://www.shelbynews.com/news/strand-theatre-reveals-1st-half-of-2027-schedule/article_300981b1-5d67-58b0-86e9-de19fe5dd142.html",
-      "published": "2026-12-03T21:16:00Z",
-      "source": "Shelbyville News",
-      "area": "Surrounding Counties",
-      "fetched_at": "2026-12-06T01:15:27Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Wet Friday morning ahead; another wet system on track for Sunday",
-      "link": "https://www.wishtv.com/weather/wet-friday-morning-ahead-another-wet-system-on-track-for-sunday/",
-      "published": "2026-12-03T20:47:21Z",
-      "source": "WISH-TV",
-      "area": "Indianapolis",
-      "fetched_at": "2026-12-04T19:06:14Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "Citizens Action Coalition warns of environmental impact from data center build-out in Indiana",
-      "link": "https://www.shelbynews.com/news/citizens-action-coalition-warns-of-environmental-impact-from-data-center-build-out-in-indiana/article_3a9565e4-072d-57e6-b881-2b75d799b4e5.html",
-      "published": "2026-12-03T20:23:00Z",
-      "source": "Shelbyville News",
-      "area": "Surrounding Counties",
-      "fetched_at": "2026-12-06T01:15:27Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Citizens Action Coalition warns of environmental impact from data center build-out in Indiana",
-      "link": "https://www.shelbynews.com/news/citizens-action-coalition-warns-of-environmental-impact-from-data-center-build-out-in-indiana/article_63656b9f-47c5-5483-8341-e022282efc07.html",
-      "published": "2026-12-03T20:23:00Z",
-      "source": "Shelbyville News",
-      "area": "Surrounding Counties",
-      "fetched_at": "2026-12-06T01:15:27Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Citizens Action Coalition warns of environmental impact from data center build-out in Indiana",
-      "link": "https://www.shelbynews.com/news/citizens-action-coalition-warns-of-environmental-impact-from-data-center-build-out-in-indiana/article_6963c69b-f684-5e2e-9d2c-cfebc0a87447.html",
-      "published": "2026-12-03T20:23:00Z",
-      "source": "Shelbyville News",
-      "area": "Surrounding Counties",
-      "fetched_at": "2026-12-07T23:51:56Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Docs: Former EMT being sued by great grandmother of a 14-year-old who was sexually assaulted in back of ambulance",
-      "link": "https://fox59.com/news/indycrime/docs-former-emt-being-sued-by-great-grandmother-of-a-14-year-old-who-was-sexually-assaulted-in-back-of-ambulance/",
-      "published": "2026-12-03T20:09:50Z",
-      "source": "FOX59",
-      "area": "Indianapolis",
-      "fetched_at": "2026-12-03T20:20:00Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Bears stadium bill passes Illinois Senate, now heads to House",
-      "link": "https://fox59.com/news/national-world/bears-stadium-bill-passes-illinois-senate-now-heads-to-house/",
-      "published": "2026-12-03T20:08:35Z",
-      "source": "FOX59",
-      "area": "Indianapolis",
-      "fetched_at": "2026-12-03T20:20:00Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "IMPD seeks public's assistance in finding missing man",
-      "link": "https://fox59.com/news/impd-seeks-publics-assistance-in-finding-missing-man-2/",
-      "published": "2026-12-03T19:28:42Z",
-      "source": "FOX59",
-      "area": "Indianapolis",
-      "fetched_at": "2026-12-03T20:20:00Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "TC alum appointed to Wabash Circuit Court",
-      "link": "https://www.shelbynews.com/news/tc-alum-appointed-to-wabash-circuit-court/article_2e8154b5-758d-5412-9a0e-8919a943406e.html",
-      "published": "2026-12-03T19:28:00Z",
-      "source": "Shelbyville News",
-      "area": "Surrounding Counties",
-      "fetched_at": "2026-12-06T01:15:27Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Anderson approves cell tower along 53rd Street",
-      "link": "https://www.heraldbulletin.com/news/anderson-approves-cell-tower-along-53rd-street/article_58560bca-fb7c-4268-97fe-a238e0d9d1aa.html",
-      "published": "2026-12-03T18:55:00Z",
-      "source": "Anderson Herald Bulletin",
-      "area": "Surrounding Counties",
-      "fetched_at": "2026-12-05T02:06:04Z",
-      "category": "Development & Housing",
-      "local": true
-    },
-    {
-      "headline": "Brownsburg Fire Territory gets new chief",
-      "link": "https://fox59.com/news/brownsburg-fire-territory-gets-new-chief/",
-      "published": "2026-12-03T18:21:12Z",
-      "source": "FOX59",
-      "area": "Indianapolis",
-      "fetched_at": "2026-12-03T20:20:00Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Victory College Prep steps in to run Irvington Community Schools as $1.5 million deficit looms",
-      "link": "https://mirrorindy.org/victory-college-prep-steps-in-to-run-irvington-community-schools-as-1-5-million-deficit-looms/",
-      "published": "2026-12-03T18:19:08Z",
-      "source": "Mirror Indy",
-      "area": "Indianapolis",
-      "fetched_at": "2026-12-03T20:19:58Z",
-      "category": "Education"
-    },
-    {
-      "headline": "Upcoming holiday activities include concerts, tree lighting ceremony",
-      "link": "https://www.shelbynews.com/news/upcoming-holiday-activities-include-concerts-tree-lighting-ceremony/article_c26aaef7-b97f-5e8b-b0e2-13f49729955c.html",
-      "published": "2026-12-03T18:05:00Z",
-      "source": "Shelbyville News",
-      "area": "Surrounding Counties",
-      "fetched_at": "2026-12-06T01:15:27Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "'Father Killers': DOJ charges 13 alleged members of Los Mata Fathers gang for murder, drug trafficking in Indianapolis",
-      "link": "https://fox59.com/indiana-news/father-killers-doj-charges-13-alleged-members-of-los-mata-fathers-gang-for-murder-drug-trafficking-in-indianapolis/",
-      "published": "2026-12-03T17:50:35Z",
-      "source": "FOX59",
-      "area": "Indianapolis",
-      "fetched_at": "2026-12-03T20:20:00Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Mae Jemison talks space, hope and the next generation of explorers",
-      "link": "https://mirrorindy.org/mae-jemison-talks-space-hope-and-the-next-generation-of-explorers/",
-      "published": "2026-12-03T17:48:08Z",
-      "source": "Mirror Indy",
-      "area": "Indianapolis",
-      "fetched_at": "2026-12-03T20:19:58Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Indiana has more than 300 measles cases. What you need to know.",
-      "link": "https://mirrorindy.org/indiana-measles-outbreak-epidemologist-iu-indianpolis-richard-fairbanks-school-of-public-health/",
-      "published": "2026-12-03T17:25:24Z",
-      "source": "Mirror Indy",
-      "area": "Indianapolis",
-      "fetched_at": "2026-12-03T20:19:58Z",
-      "category": "Health"
-    },
-    {
-      "headline": "Indianapolis man sentenced to 100+ years in prison following child molestation conviction",
-      "link": "https://fox59.com/news/indycrime/indianapolis-man-sentenced-to-100-years-in-prison-following-child-molestation-conviction/",
-      "published": "2026-12-03T16:49:47Z",
-      "source": "FOX59",
-      "area": "Indianapolis",
-      "fetched_at": "2026-12-03T20:20:00Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Crash impacted part of I-70 in Henry County",
-      "link": "https://fox59.com/indiana-news/crash-closes-part-of-i-70-in-henry-county-2/",
-      "published": "2026-12-03T16:42:32Z",
-      "source": "FOX59",
-      "area": "Indianapolis",
-      "fetched_at": "2026-12-03T20:20:00Z",
-      "category": "Traffic & Transit"
     }
   ],
   "link_only": [
