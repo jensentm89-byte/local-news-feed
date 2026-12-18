@@ -1,11 +1,515 @@
 {
-  "generated_at": "2026-12-18T16:22:20Z",
+  "generated_at": "2026-12-18T23:09:55Z",
   "name": "Chicago, IL",
   "areas": [
     "Chicago",
     "Suburbs"
   ],
   "articles": [
+    {
+      "headline": "Fox River Classic Tournament Returns For Year 2",
+      "link": "https://www.journal-topics.com/articles/fox-river-classic-tournament-returns-for-year-2/",
+      "published": "2026-12-18T22:59:39Z",
+      "source": "Journal & Topics (Des Plaines)",
+      "area": "Suburbs",
+      "fetched_at": "2026-12-18T23:04:14Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "City Club of Chicago: Leading Illinois Forward: Transit, Education and Bears, Oh My!",
+      "link": "https://wgnradio.com/news/cityclubofchicago/city-club-of-chicago-leading-illinois-forward-transit-education-and-bears-oh-my/",
+      "published": "2026-12-18T22:55:57Z",
+      "source": "WGN Radio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Traffic & Transit",
+      "local": true
+    },
+    {
+      "headline": "2 Mount Prospect Trustee Candidates Keep Ballot Spots After Petition Challenges",
+      "link": "https://www.journal-topics.com/articles/2-mount-prospect-trustee-candidates-keep-ballot-spots-after-petition-challenges/",
+      "published": "2026-12-18T22:55:55Z",
+      "source": "Journal & Topics (Des Plaines)",
+      "area": "Suburbs",
+      "fetched_at": "2026-12-18T23:04:14Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "No field issues ahead of CFP game between No. 8 Indiana and No. 10 BYU",
+      "link": "https://www.audacy.com/knss/sports/cfp-indiana-byu-field-6dfe2f1714d17be602947a14e6a9cc45",
+      "published": "2026-12-18T22:47:07Z",
+      "source": "WBBM Newsradio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Smith, Beer and Farrell align for Oak Park village trustee election",
+      "link": "https://www.oakpark.com/2026/12/18/voice-oak-park-election-meet-and-greet/",
+      "published": "2026-12-18T22:45:27Z",
+      "source": "Wednesday Journal (Oak Park)",
+      "area": "Suburbs",
+      "fetched_at": "2026-12-18T23:04:07Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "New striping on Oak Park Avenue is already fading away. Why?",
+      "link": "https://www.oakpark.com/2026/12/18/oak-park-avenue-striping-streetscape/",
+      "published": "2026-12-18T22:42:14Z",
+      "source": "Wednesday Journal (Oak Park)",
+      "area": "Suburbs",
+      "fetched_at": "2026-12-18T23:04:07Z",
+      "category": "Development & Housing"
+    },
+    {
+      "headline": "Nearly all Chicago School Board members say noncitizens should be able to vote in school board elections",
+      "link": "https://chicago.suntimes.com/chicago-school-board/2026/12/18/nearly-all-chicago-school-board-members-say-noncitizens-should-be-able-to-vote-in-school-board-elections",
+      "published": "2026-12-18T22:41:39Z",
+      "source": "Chicago Sun-Times",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:02Z",
+      "category": "Education"
+    },
+    {
+      "headline": "Wilmette police arrest two more suspects allegedly tied to November smash-and-grab burglaries",
+      "link": "https://www.therecordnorthshore.org/2026/12/18/wilmette-police-arrest-two-more-suspects-allegedly-tied-to-november-smash-and-grab-burglaries/",
+      "published": "2026-12-18T22:40:52Z",
+      "source": "The Record North Shore",
+      "area": "Suburbs",
+      "fetched_at": "2026-12-18T23:04:12Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Body of missing woman set to go on cruise with family recovered after car found in pond, police say",
+      "link": "https://www.fox32chicago.com/news/vehicle-missing-76-year-old-woman-found-pond-days-after-im-drowning-text",
+      "published": "2026-12-18T22:15:01Z",
+      "source": "Fox 32 Chicago",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:07Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "WGN Radio Football Podcast: Bears vs. Bills preview",
+      "link": "https://wgnradio.com/sports/wgn-radio-football-podcast/wgn-radio-football-podcast-bears-vs-bills-preview/",
+      "published": "2026-12-18T22:07:12Z",
+      "source": "WGN Radio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Ilyce Glink: Homeowning has gotten more expensive",
+      "link": "https://wgnradio.com/lisa-dent/ilyce-glink-homeowning-has-gotten-more-expensive/",
+      "published": "2026-12-18T22:06:59Z",
+      "source": "WGN Radio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "The 49ers get positive injury news on Evans and Samuel after a win over the Chargers",
+      "link": "https://www.audacy.com/knss/sports/49ers-mike-evans-deebo-samuel-cb029b6d2c8d587f5f2834939969ee0d",
+      "published": "2026-12-18T22:01:47Z",
+      "source": "WBBM Newsradio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "The Rundown: A holiday-themed Loop bike ride",
+      "link": "https://www.wbez.org/wbez-newsletter/2026/12/18/the-rundown-a-holiday-themed-loop-bike-ride",
+      "published": "2026-12-18T21:45:00Z",
+      "source": "WBEZ",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:03Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Supporting Chicago's Youth Starts With Supporting Their Mental Health",
+      "link": "https://chicago.suntimes.com/sponsored-content/2026/12/18/sponsored-supporting-chicagos-youth-starts-supporting-mental-health",
+      "published": "2026-12-18T21:44:17Z",
+      "source": "Chicago Sun-Times",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:02Z",
+      "category": "Health"
+    },
+    {
+      "headline": "Blackhawks take Game 1 over Senators in Germany to snap losing skid",
+      "link": "https://wgnradio.com/blackhawks/blackhawks-postgame/blackhawks-take-game-1-over-senators-in-germany-to-snap-losing-skid/",
+      "published": "2026-12-18T21:43:34Z",
+      "source": "WGN Radio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Your Hometown: Grand Geneva Resort and Spa",
+      "link": "https://wgnradio.com/your-hometown/your-hometown-grand-geneva-resort-and-spa/",
+      "published": "2026-12-18T21:42:59Z",
+      "source": "WGN Radio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "O'Hare expecting busiest Christmas period ever, despite FAA flight caps",
+      "link": "https://chicago.suntimes.com/transportation/2026/12/18/ohare-midway-holiday-air-travel",
+      "published": "2026-12-18T21:41:00Z",
+      "source": "Chicago Sun-Times",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:02Z",
+      "category": "Traffic & Transit"
+    },
+    {
+      "headline": "Highlights: Global Series Germany - Blackhawks 5 - Senators 1 - 12/18/26",
+      "link": "https://wgnradio.com/blackhawks/blackhawks-highlights/highlights-global-series-germany-blackhawks-5-senators-1-12-18-26/",
+      "published": "2026-12-18T21:40:34Z",
+      "source": "WGN Radio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Kids root ‘Cats to victory on Field Trip Day",
+      "link": "https://evanstonnow.com/nu-women-basketball-field-trip-day/",
+      "published": "2026-12-18T21:25:40Z",
+      "source": "Evanston Now",
+      "area": "Suburbs",
+      "fetched_at": "2026-12-18T23:04:13Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Des Plaines Will Take Another Look At City Council Term Limits",
+      "link": "https://www.journal-topics.com/articles/des-plaines-will-take-another-look-at-city-council-term-limits/",
+      "published": "2026-12-18T21:15:36Z",
+      "source": "Journal & Topics (Des Plaines)",
+      "area": "Suburbs",
+      "fetched_at": "2026-12-18T23:04:14Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Both sides are happy post-trade, but don't forget Bills WR DJ Moore's 'immense' value to Bears",
+      "link": "https://chicago.suntimes.com/bears/2026/12/18/both-sides-are-happy-post-trade-but-never-forget-bills-wr-dj-moores-immense-value-to-bears",
+      "published": "2026-12-18T21:08:14Z",
+      "source": "Chicago Sun-Times",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:02Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Big Sky, Bold City",
+      "link": "https://www.journal-topics.com/articles/big-sky-bold-city-2/",
+      "published": "2026-12-18T20:50:53Z",
+      "source": "Journal & Topics (Des Plaines)",
+      "area": "Suburbs",
+      "fetched_at": "2026-12-18T23:04:14Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Last-minute gift ideas from Rogers & Hollands",
+      "link": "https://wgnradio.com/lisa-dent/last-minute-gift-ideas-from-rogers-hollands/",
+      "published": "2026-12-18T20:38:38Z",
+      "source": "WGN Radio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Former U.S. Rep. Luis Gutierrez says he's battling progressive supranuclear palsy",
+      "link": "https://chicago.suntimes.com/politics/2026/12/18/former-us-rep-luis-gutierrez-diagnosis-progressive-supranuclear-palsy",
+      "published": "2026-12-18T20:38:37Z",
+      "source": "Chicago Sun-Times",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:02Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Illinois has money for rural broadband access, but deployment is uncertain under current law",
+      "link": "https://www.audacy.com/wbbm780/news/local/illinois-has-money-for-rural-broadband-access-but-deployment-is-uncertain-under-current-law",
+      "published": "2026-12-18T20:37:10Z",
+      "source": "WBBM Newsradio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Andy’s Frozen Custard coming to Roosevelt",
+      "link": "https://www.forestparkreview.com/2026/12/18/andys-frozen-custard-coming-2028/",
+      "published": "2026-12-18T20:26:37Z",
+      "source": "Forest Park Review",
+      "area": "Suburbs",
+      "fetched_at": "2026-12-18T23:04:13Z",
+      "category": "Development & Housing"
+    },
+    {
+      "headline": "Speedway, Kwik Trip hit with gas price-fixing lawsuit: 4 things you need to know",
+      "link": "https://www.fox32chicago.com/news/speedway-sued-over-ai-gas-pricing-4-things-drivers-need-know",
+      "published": "2026-12-18T20:11:37Z",
+      "source": "Fox 32 Chicago",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:07Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "US population growth slows to slowest in history under immigration crackdown",
+      "link": "https://www.audacy.com/national/news/us-population-growth-slows-to-slowest-in-history-under-immigration-crackdown",
+      "published": "2026-12-18T20:01:42Z",
+      "source": "WBBM Newsradio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Familiar face appointed new D91 superintendent",
+      "link": "https://www.forestparkreview.com/2026/12/18/dr-tiffany-brunson-appointed-new-d91-superintendent/",
+      "published": "2026-12-18T19:47:31Z",
+      "source": "Forest Park Review",
+      "area": "Suburbs",
+      "fetched_at": "2026-12-18T23:04:13Z",
+      "category": "Education"
+    },
+    {
+      "headline": "Shoppers savor Aurora Christkindlmarket’s final days",
+      "link": "https://www.audacy.com/wbbm780/news/local/shoppers-savor-aurora-christkindlmarkets-final-days",
+      "published": "2026-12-18T19:41:43Z",
+      "source": "WBBM Newsradio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Gallo Removed From April Ballot By Electoral Board, Will Run As Write-In For Mayor",
+      "link": "https://www.journal-topics.com/articles/gallo-removed-from-april-ballot-by-electoral-board-will-run-as-write-in-for-mayor/",
+      "published": "2026-12-18T19:37:58Z",
+      "source": "Journal & Topics (Des Plaines)",
+      "area": "Suburbs",
+      "fetched_at": "2026-12-18T23:04:14Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Shoppers savor Aurora Christkindlmarket’s final days",
+      "link": "https://www.audacy.com/podcasts/8852bd4c6b82bb397eb5e852eaa7e819/episodes/shoppers_savor_aurora_christki-9232521",
+      "published": "2026-12-18T19:37:21Z",
+      "source": "WBBM Newsradio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "$260 million: Chicago is paying out the largest settlement ever for police misconduct after one detective led 17 wrongful convictions",
+      "link": "https://www.audacy.com/national/video/260-million-chicago-is-paying-out-the-largest-settlement-ever-for-police-misconduct-after-one-detective-led-17-wrongful-convictions-xc6ii3u",
+      "published": "2026-12-18T19:34:21Z",
+      "source": "WBBM Newsradio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Police warn of pickpocket team on CTA Blue Line in Loop, River North",
+      "link": "https://www.audacy.com/wbbm780/news/local/police-warn-of-pickpocket-team-on-cta-blue-line-in-loop-river-north",
+      "published": "2026-12-18T19:22:06Z",
+      "source": "WBBM Newsradio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Cook County Prosecutors Consider Charging ICE Agent Who Killed Silverio Villegas-Gonzalez",
+      "link": "https://blockclubchicago.org/2026/12/18/cook-county-prosecutors-consider-charging-ice-agent-who-killed-silverio-villegas-gonzalez/",
+      "published": "2026-12-18T18:46:00Z",
+      "source": "Block Club Chicago",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:01Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Daily Chicagoan: What Are Voters Saying About the 2027 Mayoral Election?",
+      "link": "https://news.wttw.com/content/daily-chicagoan-what-are-voters-saying-about-2027-mayoral-election",
+      "published": "2026-12-18T18:41:01Z",
+      "source": "WTTW News",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:03Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Charging ICE detainees for their own healthcare",
+      "link": "https://chicago.suntimes.com/morning-edition/2026/12/18/charging-ice-detainees-for-their-own-healthcare",
+      "published": "2026-12-18T18:39:57Z",
+      "source": "Chicago Sun-Times",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:02Z",
+      "category": "Health"
+    },
+    {
+      "headline": "Fatal crash shuts down westbound I-80 near I-57",
+      "link": "https://www.fox32chicago.com/news/fatal-crash-shuts-down-westbound-i-80-near-i-57",
+      "published": "2026-12-18T18:31:20Z",
+      "source": "Fox 32 Chicago",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:07Z",
+      "category": "Traffic & Transit",
+      "local": true
+    },
+    {
+      "headline": "Former Congressman Luis Gutiérrez announces Progressive Supranuclear Palsy diagnosis",
+      "link": "https://wgntv.com/news/chicago-news/former-congressman-luis-gutierrez-announces-progressive-supranuclear-palsy-diagnosis/",
+      "published": "2026-12-18T18:30:44Z",
+      "source": "WGN-TV",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:08Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "'She is a child, not a criminal': Waukegan girl faces potential deportation despite having no family in Mexico",
+      "link": "https://wgntv.com/news/chicago-news/she-is-a-child-not-a-criminal-waukegan-girl-faces-potential-deportation-despite-having-no-family-in-mexico/",
+      "published": "2026-12-18T18:28:51Z",
+      "source": "WGN-TV",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:08Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "College football postseason kicks off during a week filled with off-field drama and chaos",
+      "link": "https://www.audacy.com/knss/sports/college-playoffs-dickert-castellanos-0fca8610a8a7ca1a929a1b2f3120ce41",
+      "published": "2026-12-18T18:23:14Z",
+      "source": "WBBM Newsradio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Judge grants a temporary restraining order, restoring Mark Mitchell’s eligibility at Missouri",
+      "link": "https://www.audacy.com/knss/sports/texas-tech-missouri-castellanos-missouri-5bb21316d9d6eca6abd8b59968a1da4a",
+      "published": "2026-12-18T17:40:32Z",
+      "source": "WBBM Newsradio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Here's how much more you'll pay to heat your home this winter",
+      "link": "https://www.fox32chicago.com/news/heating-home-costs-winter",
+      "published": "2026-12-18T17:39:59Z",
+      "source": "Fox 32 Chicago",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:07Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Fabulous foodie gifts for everyone on your list that you can find in town",
+      "link": "https://evanstonroundtable.com/2026/12/18/best-evanston-holiday-food-gifts/",
+      "published": "2026-12-18T17:29:52Z",
+      "source": "Evanston RoundTable",
+      "area": "Suburbs",
+      "fetched_at": "2026-12-18T23:04:06Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Cook County prosecutors reviewing evidence in death of Silverio Villegas-Gonzalez by ICE",
+      "link": "https://wgntv.com/news/northwest-suburbs/cook-county-prosecutors-announce-investigation-into-death-of-silverio-villegas-gonzalez-by-ice/",
+      "published": "2026-12-18T17:10:25Z",
+      "source": "WGN-TV",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:08Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Previewing the Wheeling, Jacobs, Hinsdale Central and Proviso West holiday tournaments",
+      "link": "https://chicago.suntimes.com/high-school-basketball/2026/12/18/previewing-the-wheeling-jacobs-hinsdale-central-and-proviso-west-holiday-tournaments",
+      "published": "2026-12-18T17:05:54Z",
+      "source": "Chicago Sun-Times",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:02Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Batavia elevates Mike Theriault to replace Dennis Piron as football coach",
+      "link": "https://chicago.suntimes.com/high-school-football/2026/12/18/batavia-elevates-mike-theriault-to-replace-dennis-piron-as-football-coach",
+      "published": "2026-12-18T16:52:08Z",
+      "source": "Chicago Sun-Times",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:02Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Today’s Headlines for Friday, December 18",
+      "link": "https://chi.streetsblog.org/2026/12/18/todays-headlines-for-friday-december-18-2",
+      "published": "2026-12-18T16:51:46Z",
+      "source": "Streetsblog Chicago",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:10Z",
+      "category": "Other"
+    },
+    {
+      "headline": "One gas station, $3 million in lottery losses",
+      "link": "https://evanstonnow.com/illinois-lottery-regressive-tax/",
+      "published": "2026-12-18T16:51:17Z",
+      "source": "Evanston Now",
+      "area": "Suburbs",
+      "fetched_at": "2026-12-18T23:04:13Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Chicago holiday travel rush: More than 5.3M passengers expected at O’Hare, Midway",
+      "link": "https://www.fox32chicago.com/news/chicago-holiday-travel-rush-ohare",
+      "published": "2026-12-18T16:50:00Z",
+      "source": "Fox 32 Chicago",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:07Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Kat Sachs’s best in 2026 moviegoing",
+      "link": "https://chicagoreader.com/film-tv/the-moviegoer/2026-repertory-film-roundup/",
+      "published": "2026-12-18T16:40:28Z",
+      "source": "Chicago Reader",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:04Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Prosecutors now weighing charges against ICE officer who fatally shot Silverio Villegas González",
+      "link": "https://chicago.suntimes.com/crime/2026/12/18/silverio-villegas-gonzalez-eileen-oneill-burke-ice-shooting",
+      "published": "2026-12-18T16:29:42Z",
+      "source": "Chicago Sun-Times",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:02Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "North Shore meetup Nerds Like Me centers AI safety",
+      "link": "https://www.therecordnorthshore.org/2026/12/18/north-shore-meetup-nerds-like-me-centers-ai-safety/",
+      "published": "2026-12-18T16:23:18Z",
+      "source": "The Record North Shore",
+      "area": "Suburbs",
+      "fetched_at": "2026-12-18T23:04:12Z",
+      "category": "Other"
+    },
     {
       "headline": "Living on the (frozen) edge",
       "link": "https://evanstonroundtable.com/2026/12/18/living-on-the-frozen-edge/",
@@ -22,6 +526,26 @@
       "source": "WGN-TV",
       "area": "Chicago",
       "fetched_at": "2026-12-18T16:16:39Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Senator Dick Durbin's exit interview with Bob Sirott",
+      "link": "https://wgnradio.com/bob-sirott/illinois-senator-dick-durbins-exit-interview-with-bob-sirott/",
+      "published": "2026-12-18T16:01:04Z",
+      "source": "WGN Radio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Extremely Local News: Bowling alley in Old Town brings community together",
+      "link": "https://wgnradio.com/bob-sirott/extremely-local-news-bowling-alley-in-old-town-brings-community-together/",
+      "published": "2026-12-18T16:00:52Z",
+      "source": "WGN Radio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
       "category": "Other",
       "local": true
     },
@@ -44,6 +568,16 @@
       "category": "Crime & Safety"
     },
     {
+      "headline": "Richard Allen's conviction in Delphi murders overturned by Indiana Court of Appeals",
+      "link": "https://wgnradio.com/news/richard-allens-conviction-in-delphi-murders-overturned-by-indiana-court-of-appeals/",
+      "published": "2026-12-18T15:56:11Z",
+      "source": "WGN Radio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
       "headline": "Elgin man accused in deadly barbershop shooting denied pre-trial release",
       "link": "https://wgntv.com/news/northwest-suburbs/elgin-man-accused-in-deadly-barbershop-shooting-denied-pre-trial-release/",
       "published": "2026-12-18T15:56:10Z",
@@ -54,6 +588,15 @@
       "local": true
     },
     {
+      "headline": "Starbucks is coming to Gary after years of efforts to attract coffee chain",
+      "link": "https://chicagocrusader.com/starbucks-is-coming-to-gary-after-years-of-efforts-to-attract-coffee-chain/",
+      "published": "2026-12-18T15:52:35Z",
+      "source": "Chicago Crusader",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:06Z",
+      "category": "Development & Housing"
+    },
+    {
       "headline": "Chicago man sues McDonald’s operator after beating while defending elderly customer",
       "link": "https://www.fox32chicago.com/news/chicago-mcdonalds-lawsuit-beating",
       "published": "2026-12-18T15:43:22Z",
@@ -62,6 +605,25 @@
       "fetched_at": "2026-12-18T16:16:38Z",
       "category": "Other",
       "local": true
+    },
+    {
+      "headline": "Over 1 million DeWalt saw blades recalled after several reports of malfunctions",
+      "link": "https://www.fox32chicago.com/news/over-1-million-dewalt-saw-blades-recalled-after-several-reports-malfunctions",
+      "published": "2026-12-18T15:40:27Z",
+      "source": "Fox 32 Chicago",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:07Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "New Trier wrestling’s hot start includes wins over Maine S., Glenbrook N. and now Niles W.",
+      "link": "https://www.therecordnorthshore.org/2026/12/18/new-trier-wrestlings-hot-start-includes-wins-over-maine-s-glenbrook-n-and-now-niles-w/",
+      "published": "2026-12-18T15:24:18Z",
+      "source": "The Record North Shore",
+      "area": "Suburbs",
+      "fetched_at": "2026-12-18T23:04:12Z",
+      "category": "Sports"
     },
     {
       "headline": "Indiana appeals court overturns Richard Allen’s 130-year sentence in Delphi teen murders",
@@ -226,6 +788,16 @@
       "area": "Suburbs",
       "fetched_at": "2026-12-18T16:16:36Z",
       "category": "Other"
+    },
+    {
+      "headline": "He spent 23 years in jail. He's one of dozens who say a Chicago police detective framed them",
+      "link": "https://wgnradio.com/news/ap-he-spent-23-years-in-jail-hes-one-of-dozens-who-say-a-chicago-police-detective-framed-them/",
+      "published": "2026-12-18T14:08:55Z",
+      "source": "WGN Radio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Crime & Safety",
+      "local": true
     },
     {
       "headline": "Restaurants, chains open on Christmas Day 2026",
@@ -427,6 +999,16 @@
       "local": true
     },
     {
+      "headline": "NBC 5 to carry ‘NFL on Netflix' Christmas Day game featuring Bears vs. Packers",
+      "link": "https://www.nbcchicago.com/chicago-sports-bears-sox-cubs-bulls-blackhawks/nbc-5-to-carry-nfl-on-netflix-christmas-day-game-featuring-bears-vs-packers/4030987/",
+      "published": "2026-12-18T12:31:27Z",
+      "source": "NBC Chicago",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:07Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
       "headline": "Indiana measles outbreak: Infant, adult die as cases climb to 482",
       "link": "https://www.fox32chicago.com/news/indiana-measles-outbreak-infant-adult-die-cases-climb-482",
       "published": "2026-12-18T12:06:49Z",
@@ -434,6 +1016,16 @@
       "area": "Chicago",
       "fetched_at": "2026-12-18T16:16:38Z",
       "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "Sports analyst argues Saturday's game against Bills is a ‘must-lose' for the Bears",
+      "link": "https://www.nbcchicago.com/chicago-sports-bears-sox-cubs-bulls-blackhawks/sports-analyst-argues-saturdays-game-against-bills-is-a-must-lose-for-the-bears/4030914/",
+      "published": "2026-12-18T12:02:19Z",
+      "source": "NBC Chicago",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:07Z",
+      "category": "Other",
       "local": true
     },
     {
@@ -480,6 +1072,16 @@
       "area": "Chicago",
       "fetched_at": "2026-12-18T16:16:32Z",
       "category": "Other"
+    },
+    {
+      "headline": "Booth 46: Episode 37 – Dr. Seuss' How The Grinch Stole Christmas! The Musical",
+      "link": "https://wgnradio.com/booth-46/booth-46-episode-37-dr-seuss-how-the-grinch-stole-christmas-the-musical/",
+      "published": "2026-12-18T12:00:00Z",
+      "source": "WGN Radio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Food & Events",
+      "local": true
     },
     {
       "headline": "Man fatally shot on West Side overnight",
@@ -538,6 +1140,16 @@
       "category": "Traffic & Transit"
     },
     {
+      "headline": "Deadly crash shuts down I-80 in Cook County as SUV seen smashed under truck",
+      "link": "https://www.nbcchicago.com/news/local/deadly-crash-shuts-down-i-80-in-cook-county-as-suv-seen-smashed-under-semi/4030955/",
+      "published": "2026-12-18T11:28:54Z",
+      "source": "NBC Chicago",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:07Z",
+      "category": "Traffic & Transit",
+      "local": true
+    },
+    {
       "headline": "Parks Board favors keeping men’s softball at Crown",
       "link": "https://evanstonnow.com/evanston-men-softball-relocation/",
       "published": "2026-12-18T11:26:07Z",
@@ -554,6 +1166,26 @@
       "area": "Chicago",
       "fetched_at": "2026-12-18T16:16:28Z",
       "category": "Other"
+    },
+    {
+      "headline": "Indiana appeals court overturns man's 130-year sentence in Delphi teen murders",
+      "link": "https://www.nbcchicago.com/news/local/indiana-appeals-court-overturns-mans-130-year-sentence-in-delphi-teen-murders/4030899/",
+      "published": "2026-12-18T09:34:58Z",
+      "source": "NBC Chicago",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:07Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Bears fans weigh in on ‘Green Bay sucks' chant after NFL analyst's viral rant",
+      "link": "https://www.nbcchicago.com/chicago-sports-bears-sox-cubs-bulls-blackhawks/bears-fans-weigh-in-on-green-bay-sucks-chant-after-nfl-analysts-viral-rant/4030852/",
+      "published": "2026-12-18T06:41:37Z",
+      "source": "NBC Chicago",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:07Z",
+      "category": "Sports",
+      "local": true
     },
     {
       "headline": "Horoscope for Friday, December 18, 2026",
@@ -621,6 +1253,76 @@
       "local": true
     },
     {
+      "headline": "CDC brings nasal swab sampling program to O'Hare for international travelers",
+      "link": "https://www.nbcchicago.com/news/local/cdc-brings-nasal-swab-sampling-program-to-ohare-for-international-travelers/4031037/",
+      "published": "2026-12-18T04:01:53Z",
+      "source": "NBC Chicago",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:07Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Remembering Christmas music of past generations",
+      "link": "https://wgnradio.com/john-landecker/remembering-christmas-music-of-past-generations/",
+      "published": "2026-12-18T04:01:22Z",
+      "source": "WGN Radio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Bill Snyder: Unusual record-breaking start to winter",
+      "link": "https://wgnradio.com/john-landecker/bill-snyder-unusual-record-breaking-start-to-winter/",
+      "published": "2026-12-18T04:00:41Z",
+      "source": "WGN Radio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "What makes a sports item more valuable?",
+      "link": "https://wgnradio.com/your-money-matters/what-makes-a-sports-item-more-valuable-2/",
+      "published": "2026-12-18T03:59:27Z",
+      "source": "WGN Radio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Business",
+      "local": true
+    },
+    {
+      "headline": "Your Hometown: Spend your next vacation at Maxwell Mansion",
+      "link": "https://wgnradio.com/your-hometown/your-hometown-spend-your-next-vacation-at-maxwell-mansion/",
+      "published": "2026-12-18T03:59:12Z",
+      "source": "WGN Radio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Your Hometown: Visit the historic Lake Lawn Resort",
+      "link": "https://wgnradio.com/your-hometown/your-hometown-visit-the-historic-lake-lawn-resort/",
+      "published": "2026-12-18T03:58:53Z",
+      "source": "WGN Radio",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:11Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Delphi murders case takes major turn after ruling on Richard Allen's confessions",
+      "link": "https://www.nbcchicago.com/news/local/delphi-murders-case-takes-major-turn-after-ruling-on-richard-allens-confessions/4031062/",
+      "published": "2026-12-18T03:48:14Z",
+      "source": "NBC Chicago",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:07Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
       "headline": "'At least 4, possibly 6 locations' could be in play for new Bears stadium in Chicago, Mayor Johnson says",
       "link": "https://wgntv.com/news/at-least-4-possibly-6-locations-could-be-in-play-for-new-bears-stadium-in-chicago-mayor-johnson-says/",
       "published": "2026-12-18T03:46:34Z",
@@ -649,6 +1351,25 @@
       "category": "Crime & Safety"
     },
     {
+      "headline": "Illinois' population declined in 2026, data showed, matching ‘historic shift' for U.S.",
+      "link": "https://www.nbcchicago.com/news/local/illinois-population-declined-in-2026-census-data-showed-matching-historic-shift-seen-across-u-s/4031034/",
+      "published": "2026-12-18T02:46:35Z",
+      "source": "NBC Chicago",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:07Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Mayor Brandon Johnson talks Harold Washington and the tension looming over City Hall today",
+      "link": "https://thetriibe.com/2026/12/mayor-brandon-johnson-talks-harold-washington-and-the-tension-looming-over-city-hall-today/",
+      "published": "2026-12-18T02:28:12Z",
+      "source": "The Triibe",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:05Z",
+      "category": "Government & Politics"
+    },
+    {
       "headline": "Our endless interest in homes in Oak Park and River Forest",
       "link": "https://www.oakpark.com/2026/12/17/oak-park-and-river-forest-homes-year-in-review/",
       "published": "2026-12-18T02:24:41Z",
@@ -656,6 +1377,16 @@
       "area": "Suburbs",
       "fetched_at": "2026-12-18T16:16:36Z",
       "category": "Other"
+    },
+    {
+      "headline": "Chicago Walgreens shut down after 600 mice droppings were found inside",
+      "link": "https://www.nbcchicago.com/news/local/chicago-walgreens-shut-down-after-600-mice-droppings-found-inside/4030998/",
+      "published": "2026-12-18T02:12:09Z",
+      "source": "NBC Chicago",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:07Z",
+      "category": "Other",
+      "local": true
     },
     {
       "headline": "Library search for permanent director moving forward",
@@ -838,6 +1569,15 @@
       "fetched_at": "2026-12-18T16:16:45Z",
       "category": "Sports",
       "local": true
+    },
+    {
+      "headline": "New Trier’s Ryan Field investigation concludes with no student discipline, says superintendent statement",
+      "link": "https://www.therecordnorthshore.org/2026/12/17/new-triers-ryan-field-investigation-concludes-with-no-student-discipline-according-to-superintendent/",
+      "published": "2026-12-17T23:55:50Z",
+      "source": "The Record North Shore",
+      "area": "Suburbs",
+      "fetched_at": "2026-12-18T23:04:12Z",
+      "category": "Education"
     },
     {
       "headline": "A new Bears stadium could generate billions, but who really benefits?",
@@ -2220,6 +2960,26 @@
       "category": "Sports"
     },
     {
+      "headline": "When do the Bears play next? What to know about this week's game vs. Bills",
+      "link": "https://www.nbcchicago.com/chicago-sports-bears-sox-cubs-bulls-blackhawks/when-do-the-bears-play-what-to-know-about-the-saturday-game-against-the-bills/4030652/",
+      "published": "2026-12-17T08:54:04Z",
+      "source": "NBC Chicago",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:07Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Mayor Johnson says up to 6 Chicago sites could be in play for new Bears stadium",
+      "link": "https://www.nbcchicago.com/news/local/mayor-johnson-says-up-to-6-chicago-sites-could-be-in-play-for-new-bears-stadium/4030780/",
+      "published": "2026-12-17T07:42:36Z",
+      "source": "NBC Chicago",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:07Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
       "headline": "NFL analyst's viral rant against ‘Green Bay sucks' chants sparks heated debate",
       "link": "https://www.nbcchicago.com/chicago-sports-bears-sox-cubs-bulls-blackhawks/nfl-analysts-viral-rant-against-green-bay-sucks-chants-sparks-heated-debate/4030428/",
       "published": "2026-12-17T07:37:09Z",
@@ -2227,6 +2987,26 @@
       "area": "Chicago",
       "fetched_at": "2026-12-17T16:36:28Z",
       "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Chicago pushes back as 911 dispatchers criticize new system rollout",
+      "link": "https://www.nbcchicago.com/news/local/chicago-takes-action-at-beleaguered-9-1-1-center-orders-employees-to-behave/4030754/",
+      "published": "2026-12-17T06:29:11Z",
+      "source": "NBC Chicago",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:07Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Longtime DuPage County State's Attorney switches from Republican to Democrat",
+      "link": "https://www.nbcchicago.com/news/local/longtime-dupage-county-states-attorney-switches-from-republican-to-democrat/4030733/",
+      "published": "2026-12-17T06:06:52Z",
+      "source": "NBC Chicago",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:07Z",
+      "category": "Government & Politics",
       "local": true
     },
     {
@@ -2249,6 +3029,16 @@
       "local": true
     },
     {
+      "headline": "Small earthquake reported in far southern Illinois Thursday",
+      "link": "https://www.nbcchicago.com/news/local/small-earthquake-reported-in-far-southern-illinois-thursday/4030715/",
+      "published": "2026-12-17T05:46:55Z",
+      "source": "NBC Chicago",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:07Z",
+      "category": "Other",
+      "local": true
+    },
+    {
       "headline": "Northwestern U. plans to use AI to improve health of newborn babies",
       "link": "https://www.audacy.com/wbbm780/news/local/northwestern-u-plans-to-use-ai-to-improve-health-of-newborn-babies",
       "published": "2026-12-17T05:45:20Z",
@@ -2256,6 +3046,16 @@
       "area": "Chicago",
       "fetched_at": "2026-12-17T16:36:31Z",
       "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "North Suburban mother demands new investigation into daughter's shooting death",
+      "link": "https://www.nbcchicago.com/news/local/north-suburban-mother-demands-new-investigation-into-her-daughters-shooting-death/4030706/",
+      "published": "2026-12-17T05:26:18Z",
+      "source": "NBC Chicago",
+      "area": "Chicago",
+      "fetched_at": "2026-12-18T23:04:07Z",
+      "category": "Crime & Safety",
       "local": true
     },
     {
@@ -19730,977 +20530,6 @@
       "area": "Chicago",
       "fetched_at": "2026-12-05T02:04:49Z",
       "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Chicago Public Schools eliminates 283 jobs after state funding falls short",
-      "link": "https://www.fox32chicago.com/news/chicago-public-schools-eliminates-jobs",
-      "published": "2026-12-04T23:06:13Z",
-      "source": "Fox 32 Chicago",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:45Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "Bears' rushing attack crucial to beating Jaguars, especially if weather deteriorates",
-      "link": "https://chicago.suntimes.com/bears/2026/12/04/bears-rushing-attack-crucial-to-beating-jaguars-especially-if-weather-deteriorates",
-      "published": "2026-12-04T23:02:34Z",
-      "source": "Chicago Sun-Times",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:38Z",
-      "category": "Weather"
-    },
-    {
-      "headline": "Chicago artist DLow creates new Bears anthem with hopes of uniting the city",
-      "link": "https://www.fox32chicago.com/news/chicago-artist-dlow-creates-new-bears-anthem-hopes-uniting-city",
-      "published": "2026-12-04T22:54:32Z",
-      "source": "Fox 32 Chicago",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:45Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "How the Chicago Bears finally got a stadium bill passed in Springfield — and might just stay in Illinois",
-      "link": "https://chicago.suntimes.com/bears-stadium/2026/12/04/chicago-bears-stadium-bill-passage-springfield-illinois-analysis",
-      "published": "2026-12-04T22:50:13Z",
-      "source": "Chicago Sun-Times",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:38Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Chicago Bike PAC’s Chris Ridgeway on efforts to stop car-centric politicians from blocking Complete Streets projects",
-      "link": "https://chi.streetsblog.org/2026/12/04/chicago-bike-pacs-chris-ridgeway-on-efforts-to-stop-car-centric-politicians-from-blocking-complete-streets-projects",
-      "published": "2026-12-04T22:42:01Z",
-      "source": "Streetsblog Chicago",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:48Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Palmhouse to transform 10,000-square-foot Evanston venue into a holiday market featuring over 25 independent vendors",
-      "link": "https://evanstonroundtable.com/2026/12/04/palmhouse-to-transform-10000-square-foot-evanston-venue-into-a-holiday-market-featuring-over-25-independent-vendors/",
-      "published": "2026-12-04T22:41:33Z",
-      "source": "Evanston RoundTable",
-      "area": "Suburbs",
-      "fetched_at": "2026-12-05T02:04:43Z",
-      "category": "Business"
-    },
-    {
-      "headline": "Chicago man found with brass knuckles after CTA fare evasion",
-      "link": "https://www.fox32chicago.com/news/chicago-man-found-brass-knuckles-after-cta-fare-evasion",
-      "published": "2026-12-04T22:38:01Z",
-      "source": "Fox 32 Chicago",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:45Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Broncos lock up Ja'Quan McMillian at $52M, but he says the money wasn't the point",
-      "link": "https://www.audacy.com/knss/sports/denver-broncos-mcmillian-moss-surtain-d6880d8d887976edd0e58b6c42862827",
-      "published": "2026-12-04T22:36:41Z",
-      "source": "WBBM Newsradio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:48Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "‘This is going to open up the world for the blind community’: Meta glasses change way Evanston resident experiences her world",
-      "link": "https://evanstonroundtable.com/2026/12/04/this-is-going-to-open-up-the-world-for-the-blind-community-meta-glasses-change-way-evanston-resident-experiences-her-world/",
-      "published": "2026-12-04T22:21:53Z",
-      "source": "Evanston RoundTable",
-      "area": "Suburbs",
-      "fetched_at": "2026-12-05T02:04:43Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Ilyce Glink: What OpenAI's annual revenue says about the future of AI in general",
-      "link": "https://wgnradio.com/lisa-dent/ilyce-glink-what-openais-annual-revenue-says-about-the-future-of-ai-in-general/",
-      "published": "2026-12-04T22:08:04Z",
-      "source": "WGN Radio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:49Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "Friday's high school basketball scores",
-      "link": "https://chicago.suntimes.com/high-school-basketball/scores/2026/12/04/high-school-basketball-scores-illinois-chicago",
-      "published": "2026-12-04T22:04:33Z",
-      "source": "Chicago Sun-Times",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:38Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Dr. Dana Varble: Ticks are still a problem given the warmer weather",
-      "link": "https://wgnradio.com/lisa-dent/dr-dana-varble-ticks-are-still-a-problem-given-the-warmer-weather/",
-      "published": "2026-12-04T22:03:20Z",
-      "source": "WGN Radio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:49Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "Cmdr. William Callaghan Named New Elk Grove Village Deputy Police Chief",
-      "link": "https://www.journal-topics.com/articles/cmdr-william-callaghan-named-new-elk-grove-village-deputy-police-chief/",
-      "published": "2026-12-04T21:55:10Z",
-      "source": "Journal & Topics (Des Plaines)",
-      "area": "Suburbs",
-      "fetched_at": "2026-12-05T02:04:54Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "WEEKEND WALLET: Honor Warren Buffett by following his investment tips",
-      "link": "https://www.audacy.com/wbbm780/news/local/weekend-wallet-honor-warren-buffett-by-following-his-investment-tips",
-      "published": "2026-12-04T21:53:28Z",
-      "source": "WBBM Newsradio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:48Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Is Instagram down? Users report issues with social media platform",
-      "link": "https://www.fox32chicago.com/news/instagram-down-users-report-issues-social-media-platform",
-      "published": "2026-12-04T21:48:30Z",
-      "source": "Fox 32 Chicago",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:45Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Jobs - Bears & Mentorship",
-      "link": "https://www.audacy.com/podcasts/a496b45858c988a1777c13394deeb498/episodes/jobs_bears_mentorship-9142336",
-      "published": "2026-12-04T21:47:36Z",
-      "source": "WBBM Newsradio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:48Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "The Rundown: A debate over dogs in restaurants",
-      "link": "https://www.wbez.org/wbez-newsletter/2026/12/04/the-rundown-a-debate-over-dogs-in-restaurants",
-      "published": "2026-12-04T21:45:00Z",
-      "source": "WBEZ",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:39Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Car Wash Request For Rand Road Pushed Back Again, Now Set For January",
-      "link": "https://www.journal-topics.com/articles/car-wash-request-for-rand-road-pushed-back-again-now-set-for-january/",
-      "published": "2026-12-04T21:36:33Z",
-      "source": "Journal & Topics (Des Plaines)",
-      "area": "Suburbs",
-      "fetched_at": "2026-12-05T02:04:54Z",
-      "category": "Traffic & Transit"
-    },
-    {
-      "headline": "Buffalo Grove Budget Plan Raises Water, Sewer Rates; Levy Up 0.7%",
-      "link": "https://www.journal-topics.com/articles/buffalo-grove-budget-plan-raises-water-sewer-rates-levy-up-0-7/",
-      "published": "2026-12-04T21:34:14Z",
-      "source": "Journal & Topics (Des Plaines)",
-      "area": "Suburbs",
-      "fetched_at": "2026-12-05T02:04:54Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Review: Josephine",
-      "link": "https://chicagoreader.com/film-tv/movie-review/review-josephine/",
-      "published": "2026-12-04T21:31:15Z",
-      "source": "Chicago Reader",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:41Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Two ways of looking at Ebenezer Scrooge",
-      "link": "https://chicagoreader.com/performing-arts/theater/theater-review/christmas-carol-goodman-theatre-paramount-theatre-2026/",
-      "published": "2026-12-04T21:30:47Z",
-      "source": "Chicago Reader",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:41Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Soul Prime Chicago Will Reopen As Cafe LaRoyce To Honor Late Owner ‘Chef Royce’",
-      "link": "https://blockclubchicago.org/2026/12/04/soul-prime-chicago-will-reopen-as-cafe-laroyce-to-honor-late-owner-chef-royce/",
-      "published": "2026-12-04T21:24:53Z",
-      "source": "Block Club Chicago",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:37Z",
-      "category": "Business"
-    },
-    {
-      "headline": "Review: Minotaur",
-      "link": "https://chicagoreader.com/film-tv/movie-review/review-minotaur/",
-      "published": "2026-12-04T21:24:52Z",
-      "source": "Chicago Reader",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:41Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Cicero man with no license ticketed for speeding",
-      "link": "https://www.rblandmark.com/2026/12/04/ticketed-cicero-man-speeding-no-license/",
-      "published": "2026-12-04T21:23:56Z",
-      "source": "Riverside Brookfield Landmark",
-      "area": "Suburbs",
-      "fetched_at": "2026-12-05T02:04:53Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Grant Achatz to close Next restaurant in December 2027",
-      "link": "https://www.wbez.org/food-drink/2026/12/04/grant-achatz-chicago-restaurant-next-alinea-group-close-december-2027",
-      "published": "2026-12-04T21:19:49Z",
-      "source": "WBEZ",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:39Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Review: My Undesirable Friends: Part II – Exile",
-      "link": "https://chicagoreader.com/film-tv/movie-review/review-my-undesirable-friends-part-2-exile/",
-      "published": "2026-12-04T21:18:22Z",
-      "source": "Chicago Reader",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:41Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Local Leaders, Northwest Suburbs React to Bears Stadium Legislation",
-      "link": "https://www.journal-topics.com/articles/hed-local-leaders-northwest-suburbs-react-to-bears-stadium-legislation/",
-      "published": "2026-12-04T21:08:54Z",
-      "source": "Journal & Topics (Des Plaines)",
-      "area": "Suburbs",
-      "fetched_at": "2026-12-05T02:04:54Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "JFK assassination was payback, mob boss’s nephew behind Travolta film claims",
-      "link": "https://www.fox32chicago.com/news/jfk-assassination-was-payback-mob-bosss-nephew-behind-travolta-film-claims",
-      "published": "2026-12-04T21:06:08Z",
-      "source": "Fox 32 Chicago",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:45Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "It's still not clear whether Mayor Johnson will survive a major campaign petition challenge",
-      "link": "https://www.wbez.org/government-politics/elections/2026/12/04/mayor-brandon-johnson-petition-signature-challenges-chicago-mayoral-campaign",
-      "published": "2026-12-04T21:05:42Z",
-      "source": "WBEZ",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:39Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "It's still not clear whether Mayor Johnson will survive a major campaign petition challenge",
-      "link": "https://chicago.suntimes.com/elections/2026/12/04/mayor-brandon-johnson-petition-signature-challenges-chicago-mayoral-campaign",
-      "published": "2026-12-04T21:04:00Z",
-      "source": "Chicago Sun-Times",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:38Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Botanic Garden reopens following bomb threat evacuation; no one hurt, police say",
-      "link": "https://chicago.suntimes.com/crime/2026/12/04/bomb-threat-prompts-botanic-garden-evacuation-no-one-hurt-police-say",
-      "published": "2026-12-04T21:02:00Z",
-      "source": "Chicago Sun-Times",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:38Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Grant Achatz to close Next restaurant in December 2027",
-      "link": "https://chicago.suntimes.com/food-drink/2026/12/04/grant-achatz-chicago-restaurant-next-alinea-group-close-december-2027",
-      "published": "2026-12-04T21:00:30Z",
-      "source": "Chicago Sun-Times",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:38Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Meet The New Fockers — Same As The Old Fockers",
-      "link": "https://www.journal-topics.com/articles/meet-the-new-fockers-same-as-the-old-fockers/",
-      "published": "2026-12-04T20:45:16Z",
-      "source": "Journal & Topics (Des Plaines)",
-      "area": "Suburbs",
-      "fetched_at": "2026-12-05T02:04:54Z",
-      "category": "Other"
-    },
-    {
-      "headline": "92nd Street Bridge closing for repairs until 2029",
-      "link": "https://chicago.suntimes.com/transportation/2026/12/04/92nd-ewing-bridge-construction",
-      "published": "2026-12-04T20:43:06Z",
-      "source": "Chicago Sun-Times",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:38Z",
-      "category": "Traffic & Transit"
-    },
-    {
-      "headline": "U.S. Rep. Ramirez, other Hispanic politicians endorse Mayor Johnson's reelection bid",
-      "link": "https://chicago.suntimes.com/elections/2026/12/04/delia-ramirez-endorsement-brandon-johnson-2027-mayoral-campaign",
-      "published": "2026-12-04T20:42:00Z",
-      "source": "Chicago Sun-Times",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:38Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Pitt’s Suave Charisma Anchors Darkly Thrilling ‘Cliff Booth’",
-      "link": "https://www.journal-topics.com/articles/pitts-suave-charisma-anchors-darkly-thrilling-cliff-booth/",
-      "published": "2026-12-04T20:39:59Z",
-      "source": "Journal & Topics (Des Plaines)",
-      "area": "Suburbs",
-      "fetched_at": "2026-12-05T02:04:54Z",
-      "category": "Other"
-    },
-    {
-      "headline": "No. 20 Ohio State opts out of bowl, cites 'disproportionately low' availability at certain spots",
-      "link": "https://www.audacy.com/knss/sports/ohio-state-no-bowl-2dc6432f5554c2c33d8fd7355b5bbd15",
-      "published": "2026-12-04T20:38:11Z",
-      "source": "WBBM Newsradio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:48Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Chicago Restaurant That Kicked Out Nick Fuentes Getting Support From Across The Globe",
-      "link": "https://blockclubchicago.org/2026/12/04/chicago-restaurant-that-kicked-out-nick-fuentes-getting-support-from-across-the-globe/",
-      "published": "2026-12-04T20:36:15Z",
-      "source": "Block Club Chicago",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:37Z",
-      "category": "Business"
-    },
-    {
-      "headline": "Disney’s ‘Hexed’ Has Plenty Of Magic, Just Not Much Originality",
-      "link": "https://www.journal-topics.com/articles/disneys-hexed-has-plenty-of-magic-just-not-much-originality/",
-      "published": "2026-12-04T20:32:07Z",
-      "source": "Journal & Topics (Des Plaines)",
-      "area": "Suburbs",
-      "fetched_at": "2026-12-05T02:04:54Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Regulators weigh ComEd's plan to build new substation on North Side",
-      "link": "https://wgntv.com/news/chicago-news/regulators-weigh-comeds-plan-to-build-new-substation-on-north-side/",
-      "published": "2026-12-04T20:32:04Z",
-      "source": "WGN-TV",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:46Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Noon Business Lunch 12/4/26: Job market cooling, consumer sentiment improving, automobile best buys",
-      "link": "https://wgnradio.com/business-lunch/noon-business-lunch-12-4-26-job-market-cooling-consumer-sentiment-improving-automobile-best-buys/",
-      "published": "2026-12-04T20:30:40Z",
-      "source": "WGN Radio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:49Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "Sluggers Bar owner talks MLB lockout",
-      "link": "https://wgnradio.com/lisa-dent/sluggers-bar-owner-talks-mlb-lockout/",
-      "published": "2026-12-04T20:29:31Z",
-      "source": "WGN Radio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:49Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Berwyn man charged in deadly I-290 rollover crash that killed 11-year-old boy",
-      "link": "https://www.fox32chicago.com/news/berwyn-man-charged-deadly-i-290-rollover-crash-killed-11-year-old-boy",
-      "published": "2026-12-04T20:27:46Z",
-      "source": "Fox 32 Chicago",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:45Z",
-      "category": "Traffic & Transit",
-      "local": true
-    },
-    {
-      "headline": "The John Williams NewsClick: Where do you want new Bears stadium to be located?",
-      "link": "https://wgnradio.com/john-williams/newsclick/the-john-williams-newsclick-where-do-you-want-new-bears-stadium-to-be-located/",
-      "published": "2026-12-04T20:26:28Z",
-      "source": "WGN Radio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:49Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Nice Weather Prompts Leaf Pick-Up Extension In Des Plaines",
-      "link": "https://www.journal-topics.com/articles/nice-weather-prompts-leaf-pick-up-extension-in-des-plaines/",
-      "published": "2026-12-04T20:25:49Z",
-      "source": "Journal & Topics (Des Plaines)",
-      "area": "Suburbs",
-      "fetched_at": "2026-12-05T02:04:54Z",
-      "category": "Weather"
-    },
-    {
-      "headline": "Mayor \"grateful\" for passage of Bears stadium authority bill",
-      "link": "https://www.audacy.com/wbbm780/news/local/bears-stadium-mayor",
-      "published": "2026-12-04T20:25:39Z",
-      "source": "WBBM Newsradio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:48Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Consumers who ordered Google Pixel phones report getting empty boxes",
-      "link": "https://chicago.suntimes.com/the-watchdogs/2026/12/04/consumers-ordered-google-pixel-phones-empty-boxes",
-      "published": "2026-12-04T20:25:03Z",
-      "source": "Chicago Sun-Times",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:38Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Are the Bears still seriously considering Indiana for new stadium?",
-      "link": "https://wgnradio.com/john-williams/are-the-bears-still-seriously-considering-indiana-for-new-stadium/",
-      "published": "2026-12-04T20:21:08Z",
-      "source": "WGN Radio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:49Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Mayor Johnson \"grateful\" for passage of Bears stadium authority bill",
-      "link": "https://www.audacy.com/podcasts/8852bd4c6b82bb397eb5e852eaa7e819/episodes/mayor_johnson_grateful_for_pas-9141823",
-      "published": "2026-12-04T20:21:03Z",
-      "source": "WBBM Newsradio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:48Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Rosemont’s Newest Crime Fighter, Rex, Assists In Narcotics Bust",
-      "link": "https://www.journal-topics.com/articles/rosemonts-newest-crime-fighter-rex-assists-in-narcotics-bust/",
-      "published": "2026-12-04T20:21:03Z",
-      "source": "Journal & Topics (Des Plaines)",
-      "area": "Suburbs",
-      "fetched_at": "2026-12-05T02:04:54Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "First-time entrepreneurs can win $5,000 grants to test business idea",
-      "link": "https://chicago.suntimes.com/money/2026/12/04/first-time-entrepreneurs-win-5-000-grants-test-business-idea",
-      "published": "2026-12-04T20:20:39Z",
-      "source": "Chicago Sun-Times",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:38Z",
-      "category": "Business"
-    },
-    {
-      "headline": "Connell McShane: Jensen Huang testimony was a disaster",
-      "link": "https://wgnradio.com/john-williams/connell-mcshane-jensen-huang-testimony-was-a-disaster/",
-      "published": "2026-12-04T20:19:31Z",
-      "source": "WGN Radio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:49Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "U.S. Rep. Ramirez, other Hispanic politicians endorse Mayor Johnson's reelection bid",
-      "link": "https://www.wbez.org/government-politics/2026/12/04/delia-ramirez-endorsement-brandon-johnson-2027-mayoral-campaign",
-      "published": "2026-12-04T20:17:06Z",
-      "source": "WBEZ",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:39Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Craig Bolanos: We are seeing a cooling labor market",
-      "link": "https://wgnradio.com/john-williams/craig-bolanos-we-are-seeing-a-cooling-labor-market/",
-      "published": "2026-12-04T20:14:49Z",
-      "source": "WGN Radio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:49Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "Grant Achatz Plans 3 New Chicago Restaurants As Alinea Restaurant Group Evolves",
-      "link": "https://blockclubchicago.org/2026/12/04/grant-achatz-plans-3-new-chicago-restaurants-as-alinea-restaurant-group-evolves/",
-      "published": "2026-12-04T20:03:53Z",
-      "source": "Block Club Chicago",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:37Z",
-      "category": "Business"
-    },
-    {
-      "headline": "Flu is surging across the US, fueled by shopping and holiday gatherings",
-      "link": "https://www.audacy.com/1010wins/news/health/flu-season-cdc-ac45cd8839904e43aa00f332c198d1c8",
-      "published": "2026-12-04T19:59:57Z",
-      "source": "WBBM Newsradio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:48Z",
-      "category": "Health",
-      "local": true
-    },
-    {
-      "headline": "House Republicans look to extend stock trading restrictions to president, Supreme Court",
-      "link": "https://www.audacy.com/kdkaradio/news/business/congress-stock-trading-bill-ban-republicans-democrats-c26fc452f6e41dbc3e3ba2b400fff876",
-      "published": "2026-12-04T19:56:59Z",
-      "source": "WBBM Newsradio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:48Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Caleb Williams and Trevor Lawrence are each 1-of-1 — but can they finish first?",
-      "link": "https://chicago.suntimes.com/bears/2026/12/04/bears-jaguars-caleb-williams-trevor-lawrence-are-each-1-of-1-finish-first-quarterbacks-sunday-chicago-jacksonville-soldier-field",
-      "published": "2026-12-04T19:56:00Z",
-      "source": "Chicago Sun-Times",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:38Z",
-      "category": "Other"
-    },
-    {
-      "headline": "‘No active threat’ as Chicago Botanic Garden evacuated for bomb threat",
-      "link": "https://www.therecordnorthshore.org/2026/12/04/no-active-threat-as-chicago-botanic-garden-evacuated-for-bomb-threat/",
-      "published": "2026-12-04T19:42:14Z",
-      "source": "The Record North Shore",
-      "area": "Suburbs",
-      "fetched_at": "2026-12-05T02:04:51Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Obama, Pritzker to speak at 3-day Democracy Forum at Obama Presidential Center",
-      "link": "https://chicago.suntimes.com/politics/2026/12/04/obama-pritzker-democracy-forum-obama-presidential-center",
-      "published": "2026-12-04T19:32:31Z",
-      "source": "Chicago Sun-Times",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:38Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Stadium Club: Pat Ryan Jr. discusses season #1 at the new Ryan Field",
-      "link": "https://wgnradio.com/the-stadium-club/stadium-club-pat-ryan-jr-discusses-season-1-at-the-new-ryan-field/",
-      "published": "2026-12-04T19:29:01Z",
-      "source": "WGN Radio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:49Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Chicago Botanic Garden reopens after bomb threat evacuation",
-      "link": "https://wgntv.com/news/north-suburbs/chicago-botanic-garden-evacuated-due-to-active-police-investigation-officials/",
-      "published": "2026-12-04T19:28:38Z",
-      "source": "WGN-TV",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:46Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "How will Cubs’ Marquee Sports Network, MLB Network weather lockout storm?",
-      "link": "https://chicago.suntimes.com/sports-media/2026/12/04/cubs-marquee-mlb-network-lockout-white-sox-blackhawks-bulls-troy-aikman-greg-olsen-noah-eagle-bears-jaguars",
-      "published": "2026-12-04T19:25:26Z",
-      "source": "Chicago Sun-Times",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:38Z",
-      "category": "Weather"
-    },
-    {
-      "headline": "Chicago Botanic Garden evacuated during bomb threat investigation",
-      "link": "https://www.fox32chicago.com/news/chicago-botanic-garden-evacuated",
-      "published": "2026-12-04T19:24:52Z",
-      "source": "Fox 32 Chicago",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:45Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Woman charged in fatal Greater Grand Crossing hit-and-run",
-      "link": "https://chicago.suntimes.com/crime/2026/12/04/woman-charged-with-greater-grand-crossing-hit-and-run-that-left-pedestrian-dead",
-      "published": "2026-12-04T19:23:46Z",
-      "source": "Chicago Sun-Times",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:38Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Bears practice report: RT Darnell Wright questionable for Jaguars game",
-      "link": "https://chicago.suntimes.com/bears/2026/12/04/bears-practice-report-rt-darnell-wright-doubtful-jaguars-game",
-      "published": "2026-12-04T19:21:44Z",
-      "source": "Chicago Sun-Times",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:38Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Bears S Dillon Thieneman hasn't played like a rookie at all this season as he lines up all over field",
-      "link": "https://chicago.suntimes.com/bears/2026/12/04/bears-s-dillon-thieneman-hasnt-played-like-a-rookie-at-all-this-season-as-he-lines-up-all-over-field",
-      "published": "2026-12-04T19:21:37Z",
-      "source": "Chicago Sun-Times",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:38Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Daily Chicagoan: Illinois Passed a Stadium Bill. Here’s What That Means",
-      "link": "https://news.wttw.com/content/daily-chicagoan-illinois-passed-stadium-bill-here-s-what-means",
-      "published": "2026-12-04T19:19:18Z",
-      "source": "WTTW News",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:40Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "THE CONSEQUENCES OF NEGLECT",
-      "link": "https://chicagocrusader.com/the-consequences-of-neglect/",
-      "published": "2026-12-04T19:06:32Z",
-      "source": "Chicago Crusader",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:43Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Video muestra a oficial de Chicago disparando dos armas durante un tiroteo en La Villita y contradiciéndose",
-      "link": "https://chicago.suntimes.com/la-voz/2026/12/04/video-muestra-a-oficial-de-chicago-disparando-dos-armas-durante-un-tiroteo-en-la-villita-y-contradiciendose",
-      "published": "2026-12-04T19:04:19Z",
-      "source": "Chicago Sun-Times",
-      "area": "Chicago",
-      "fetched_at": "2026-12-05T02:04:38Z",
-      "category": "Other"
-    },
-    {
-      "headline": "The politics of a near tragedy",
-      "link": "https://chicagoreader.com/news/the-politics-of-a-near-tragedy/",
-      "published": "2026-12-04T19:00:00Z",
-      "source": "Chicago Reader",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:04:54Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "1 dead, 3 hurt when speeding car plows into Back of the Yards building",
-      "link": "https://chicago.suntimes.com/crime/2026/12/04/1-dead-3-hurt-when-speeding-car-plows-into-back-of-the-yards-building",
-      "published": "2026-12-04T18:55:51Z",
-      "source": "Chicago Sun-Times",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:04:52Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Holiday Help Fair brings Polar Express fun to Gary",
-      "link": "https://chicagocrusader.com/holiday-help-fair-brings-polar-express-fun-to-gary/",
-      "published": "2026-12-04T18:55:24Z",
-      "source": "Chicago Crusader",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:04:58Z",
-      "category": "Education"
-    },
-    {
-      "headline": "Spectacle vs. Substance",
-      "link": "https://chicagocrusader.com/spectacle-vs-substance/",
-      "published": "2026-12-04T18:47:39Z",
-      "source": "Chicago Crusader",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:04:58Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Study Says Bears Stadium In Arlington Heights Would Boost Economy By $11 Billion",
-      "link": "https://www.journal-topics.com/articles/study-says-bears-stadium-in-arlington-heights-would-boost-economy-by-11-billion/",
-      "published": "2026-12-04T18:42:30Z",
-      "source": "Journal & Topics (Des Plaines)",
-      "area": "Suburbs",
-      "fetched_at": "2026-12-04T19:05:08Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Evanston man found guilty in animal cruelty case",
-      "link": "https://evanstonnow.com/clifford-henry-convicted-animal-cruelty/",
-      "published": "2026-12-04T18:29:42Z",
-      "source": "Evanston Now",
-      "area": "Suburbs",
-      "fetched_at": "2026-12-04T19:05:07Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Chicago man charged after woman bystander shot in South Side alley",
-      "link": "https://www.fox32chicago.com/news/chicago-man-charged-attempted-murder-september-shooting-bystander",
-      "published": "2026-12-04T18:26:26Z",
-      "source": "Fox 32 Chicago",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:05:00Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "New Ride Safe App helps CTA, Pace riders report safety concerns",
-      "link": "https://www.forestparkreview.com/2026/12/04/ride-safe-app/",
-      "published": "2026-12-04T18:25:26Z",
-      "source": "Forest Park Review",
-      "area": "Suburbs",
-      "fetched_at": "2026-12-04T19:05:07Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Off duty canine security officer shoots man on CTA Red Line train at Sox-35th St., police and source say",
-      "link": "https://chicago.suntimes.com/crime/2026/12/04/canine-security-officer-shoots-man-aboard-cta-red-line-train-at-sox-35th-st-stop-police-and-source-say",
-      "published": "2026-12-04T18:19:00Z",
-      "source": "Chicago Sun-Times",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:04:52Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Mixed reaction to Bears stadium bill short on specifics",
-      "link": "https://www.audacy.com/wbbm780/news/local/mixed-reaction-to-bears-stadium-bill-short-on-specifics",
-      "published": "2026-12-04T18:05:31Z",
-      "source": "WBBM Newsradio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:05:04Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "’Tis the season to give Black",
-      "link": "https://chicagocrusader.com/tis-the-season-to-give-black/",
-      "published": "2026-12-04T18:02:55Z",
-      "source": "Chicago Crusader",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:04:58Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Theater of the Mind Smart Quiz ticket giveaway - 12/7-12/11",
-      "link": "https://www.audacy.com/wbbm780/contests/theater-of-the-mind-smart-quiz-ticket-giveaway-12-7-12-11",
-      "published": "2026-12-04T18:01:02Z",
-      "source": "WBBM Newsradio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:05:04Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "D’Amato’s Bakery fails city health inspection after sanitarian reports seeing dogs ‘licking’ breads",
-      "link": "https://chicago.suntimes.com/food-drink/2026/12/04/damatos-bakery-city-health-inspection-dogs-restaurants-reddit-debate",
-      "published": "2026-12-04T17:58:57Z",
-      "source": "Chicago Sun-Times",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:04:52Z",
-      "category": "Health"
-    },
-    {
-      "headline": "Bulls guard Josh Giddey fighting poor play and a bad case of self-doubt",
-      "link": "https://chicago.suntimes.com/bulls/2026/12/04/bulls-guard-josh-giddey-fighting-poor-play-self-doubt",
-      "published": "2026-12-04T17:53:01Z",
-      "source": "Chicago Sun-Times",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:04:52Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Federal judge rules Kennedy Center can close main building for two years for renovations",
-      "link": "https://www.fox32chicago.com/news/judge-allows-kennedy-center-close-two-years-renovations",
-      "published": "2026-12-04T17:49:17Z",
-      "source": "Fox 32 Chicago",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:05:00Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Blues take on the Blackhawks in division play",
-      "link": "https://wgntv.com/sports/blackhawks/blues-take-on-the-blackhawks-in-division-play/",
-      "published": "2026-12-04T17:47:57Z",
-      "source": "WGN-TV",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:05:01Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Endeavor hires many consultants to combat union",
-      "link": "https://evanstonnow.com/endeavor-hires-many-consultants-to-combat-union/",
-      "published": "2026-12-04T17:45:57Z",
-      "source": "Evanston Now",
-      "area": "Suburbs",
-      "fetched_at": "2026-12-04T19:05:07Z",
-      "category": "Health"
-    },
-    {
-      "headline": "Man ejected, killed when speeding car crashes into Southwest Side building",
-      "link": "https://www.fox32chicago.com/news/garfield-boulevard-crash-fatal",
-      "published": "2026-12-04T17:44:49Z",
-      "source": "Fox 32 Chicago",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:05:00Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Lawmakers pass Bears stadium bill",
-      "link": "https://www.audacy.com/podcasts/8852bd4c6b82bb397eb5e852eaa7e819/episodes/lawmakers_pass_bears_stadium_b-9140951",
-      "published": "2026-12-04T17:36:23Z",
-      "source": "WBBM Newsradio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:05:04Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "City Of Rolling Meadows Releases Statement On Approved Stadium Bill",
-      "link": "https://www.journal-topics.com/articles/city-of-rolling-meadows-releases-statement-on-approved-stadium-bill/",
-      "published": "2026-12-04T17:32:14Z",
-      "source": "Journal & Topics (Des Plaines)",
-      "area": "Suburbs",
-      "fetched_at": "2026-12-04T19:05:08Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Smith to host 38th annual Spirit of Christmas",
-      "link": "https://chicagocrusader.com/smith-to-host-38th-annual-spirit-of-christmas/",
-      "published": "2026-12-04T17:31:53Z",
-      "source": "Chicago Crusader",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:04:58Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "CTA Security Officer Accused Of Shooting Rider During Fight On Red Line",
-      "link": "https://blockclubchicago.org/2026/12/04/cta-security-officer-accused-of-shooting-rider-during-fight-on-red-line/",
-      "published": "2026-12-04T17:15:06Z",
-      "source": "Block Club Chicago",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:04:50Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Chicago police issue warning after 4 women touched by man on scooter on NW Side",
-      "link": "https://www.fox32chicago.com/news/chicago-police-shabbona-park-battery-alert",
-      "published": "2026-12-04T17:12:45Z",
-      "source": "Fox 32 Chicago",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:05:00Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "A Charlie Brown Christmas concert at the Evanston History Center raises holiday spirits",
-      "link": "https://evanstonroundtable.com/2026/12/04/a-charlie-brown-christmas-concert-at-the-evanston-history-center-raises-holiday-spirits/",
-      "published": "2026-12-04T17:09:22Z",
-      "source": "Evanston RoundTable",
-      "area": "Suburbs",
-      "fetched_at": "2026-12-04T19:04:57Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Hezbollah supporters block Beirut roads as tension rises over weapons case",
-      "link": "https://www.audacy.com/kdkaradio/news/business/lebanon-hezbollah-beirut-roads-blocked-weapons-case-2aa66fcd36df9df3ec3367e67a96e045",
-      "published": "2026-12-04T16:55:58Z",
-      "source": "WBBM Newsradio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:05:04Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "Rome Odunze is really taking off as his connection with Caleb Williams continues to blossom",
-      "link": "https://www.audacy.com/thescorechicago/sports/chicago-bears/rome-odunze-is-really-taking-off-as-his-connection-with-caleb-williams-continues-to-blossom",
-      "published": "2026-12-04T16:47:47Z",
-      "source": "WBBM Newsradio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:05:04Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "High School Highlights: New Trier gymnastics opens with win; NSCD senior scores 39 in win",
-      "link": "https://www.therecordnorthshore.org/2026/12/04/high-school-highlights-new-trier-gymnastics-opens-with-win-nscd-senior-scores-39-in-win/",
-      "published": "2026-12-04T16:45:50Z",
-      "source": "The Record North Shore",
-      "area": "Suburbs",
-      "fetched_at": "2026-12-04T19:05:06Z",
-      "category": "Education"
-    },
-    {
-      "headline": "John Williams brings you a round of Speed Jokes, The Best Of, 12.4.26",
-      "link": "https://wgnradio.com/john-williams/john-williams-brings-you-a-round-of-speed-jokes-the-best-of-12-4-26/",
-      "published": "2026-12-04T16:45:00Z",
-      "source": "WGN Radio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:05:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "La Armada stretch out in their fight for justice on Ofensas",
-      "link": "https://chicagoreader.com/music/concert-preview/la-armada-sleeping-village/",
-      "published": "2026-12-04T16:42:16Z",
-      "source": "Chicago Reader",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:04:54Z",
-      "category": "Other"
-    },
-    {
-      "headline": "U2 Weekend News Quiz ticket giveaway - 12/5-12/6",
-      "link": "https://www.audacy.com/wbbm780/contests/u2-weekend-news-quiz-ticket-giveaway-12-5-12-6",
-      "published": "2026-12-04T16:40:02Z",
-      "source": "WBBM Newsradio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:05:04Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "McDonald's All American Games will return to Chicago in 2027",
-      "link": "https://chicago.suntimes.com/high-school-basketball/2026/12/04/mcdonalds-all-american-game-chicago-2027",
-      "published": "2026-12-04T16:29:19Z",
-      "source": "Chicago Sun-Times",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:04:52Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Four women groped by man riding electric scooter near Shabbona Park in Dunning",
-      "link": "https://chicago.suntimes.com/crime/2026/12/04/four-women-groped-by-man-riding-electric-scooter-in-shabbona-park-in-dunning",
-      "published": "2026-12-04T16:23:28Z",
-      "source": "Chicago Sun-Times",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:04:52Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Security guard held after shooting on CTA train",
-      "link": "https://www.audacy.com/wbbm780/news/security-guard-held-after-shooting-on-cta-train",
-      "published": "2026-12-04T16:23:23Z",
-      "source": "WBBM Newsradio",
-      "area": "Chicago",
-      "fetched_at": "2026-12-04T19:05:04Z",
-      "category": "Crime & Safety",
       "local": true
     }
   ],
