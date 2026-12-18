@@ -1,11 +1,718 @@
 {
-  "generated_at": "2026-12-17T23:09:22Z",
+  "generated_at": "2026-12-18T16:22:25Z",
   "name": "Houston, TX",
   "areas": [
     "Houston",
     "Region-wide"
   ],
   "articles": [
+    {
+      "headline": "Texas task force calls for single body to oversee state’s ‘disconnected’ childcare system",
+      "link": "https://www.houstonpublicmedia.org/articles/education/2026/12/18/569490/texas-task-force-calls-for-single-body-to-oversee-states-disconnected-childcare-system/?utm_source=rss-education-article&utm_medium=link&utm_campaign=hpm-rss-link",
+      "published": "2026-12-18T16:04:28Z",
+      "source": "Houston Public Media",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:49Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "Mitsubishi Power breaks ground, IAH Terminal B lobby opens: 5 trending stories across the Lake Houston area",
+      "link": "https://communityimpact.com/lake-houston-humble-kingwood/government/mitsubishi-power-breaks-ground-iah-terminal-b-lobby-opens-5-trending-stories-across-the-lake-houston-area/",
+      "published": "2026-12-18T16:01:00Z",
+      "source": "Community Impact (Houston)",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-18T16:17:49Z",
+      "category": "Development & Housing"
+    },
+    {
+      "headline": "Tech giant Apple now assembling Mac minis at Houston factory",
+      "link": "https://houston.innovationmap.com/apple-mac-mini-factory-houston-2678776627.html",
+      "published": "2026-12-18T15:34:48Z",
+      "source": "InnovationMap Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:53Z",
+      "category": "Business"
+    },
+    {
+      "headline": "Garden Oaks Tex-Mex eatery rebrands to match 45-year-old original location",
+      "link": "https://houston.culturemap.com/news/restaurants-bars/la-mexicana-garden-oaks-rebranding/",
+      "published": "2026-12-18T15:30:02Z",
+      "source": "CultureMap Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:53Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Harris County attorney takes oath of office",
+      "link": "https://communityimpact.com/bay-area/government/harris-county-attorney-takes-oath-of-office/",
+      "published": "2026-12-18T15:15:00Z",
+      "source": "Community Impact (Houston)",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-18T16:17:49Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "She was known as 'Maryland's Unknown Child' for decades. Texas DNA lab Othram helped reveal her identity",
+      "link": "https://www.khou.com/article/news/local/texas-missing/billie-joe-mullins-texas-missing-cold-case-othram/285-872192f3-fdb9-4402-b926-999d8aab02c1",
+      "published": "2026-12-18T15:05:51Z",
+      "source": "KHOU 11",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:51Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Appears Change is Afoot at HISD With New Acting Superintendent",
+      "link": "https://www.houstonpress.com/news/appears-change-is-afoot-at-hisd-with-new-acting-superintendent/",
+      "published": "2026-12-18T15:02:23Z",
+      "source": "Houston Press",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:50Z",
+      "category": "Education"
+    },
+    {
+      "headline": "Luigi Mangione to receive federal sentence in UnitedHealthcare CEO death",
+      "link": "https://cw39.com/crime/luigi-mangione-to-receive-federal-sentence-in-unitedhealthcare-ceo-death/",
+      "published": "2026-12-18T14:40:27Z",
+      "source": "CW39",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:54Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Judicial council reprimands Texas federal judge and says her conduct may warrant impeachment",
+      "link": "https://www.houstonpublicmedia.org/articles/court/2026/12/18/569475/judicial-council-reprimands-texas-federal-judge-and-says-her-conduct-may-warrant-impeachment/?utm_source=rss-court-article&utm_medium=link&utm_campaign=hpm-rss-link",
+      "published": "2026-12-18T14:22:02Z",
+      "source": "Houston Public Media",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:49Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "East Freeway fully reopens after heavy truck crash, hazmat spill",
+      "link": "https://www.khou.com/article/traffic/east-freeway-crash-gregg-traffic-update/285-a1eb6e4b-c669-469e-ae07-4e6c38ecc566",
+      "published": "2026-12-18T14:19:52Z",
+      "source": "KHOU 11",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:51Z",
+      "category": "Traffic & Transit",
+      "local": true
+    },
+    {
+      "headline": "Houston weather: Cool and clear, but storms return Sunday",
+      "link": "https://www.fox26houston.com/weather/houston-weather-cool-clear-storms-return-sunday",
+      "published": "2026-12-18T14:17:56Z",
+      "source": "Fox 26 Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:52Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "USPS holiday shipping deadline arrives as postal inspectors warn of scams, package theft",
+      "link": "https://www.click2houston.com/news/local/2026/12/18/usps-holiday-shipping-deadline-arrives-as-postal-inspectors-warn-of-scams-package-theft/",
+      "published": "2026-12-18T14:16:39Z",
+      "source": "KPRC Click2Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:52Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Houston ISD acting superintendent says she’s ‘not committed’ to takeover era reforms",
+      "link": "https://www.houstonpublicmedia.org/articles/education/2026/12/18/569467/houston-isd-acting-superintendent-says-shes-not-committed-to-takeover-era-reforms/?utm_source=rss-education-article&utm_medium=link&utm_campaign=hpm-rss-link",
+      "published": "2026-12-18T14:10:22Z",
+      "source": "Houston Public Media",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:49Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "Harris County deputy, another driver taken to hospital after crash on SH 99",
+      "link": "https://www.fox26houston.com/news/harris-county-deputy-another-driver-taken-hospital-after-crash-sh-99",
+      "published": "2026-12-18T14:09:27Z",
+      "source": "Fox 26 Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:52Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Mavis Tire plans new location in Summerwood area",
+      "link": "https://communityimpact.com/lake-houston-humble-kingwood/business/mavis-tire-plans-new-location-in-summerwood-area/",
+      "published": "2026-12-18T14:00:00Z",
+      "source": "Community Impact (Houston)",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-18T16:17:49Z",
+      "category": "Business"
+    },
+    {
+      "headline": "Porter Retail shopping center completed in Porter",
+      "link": "https://communityimpact.com/new-caney-porter/development/porter-retail-shopping-center-completed-in-porter/",
+      "published": "2026-12-18T14:00:00Z",
+      "source": "Community Impact (Houston)",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-18T16:17:49Z",
+      "category": "Development & Housing"
+    },
+    {
+      "headline": "Katy Freeway reopens after fiery 18-wheeler crash",
+      "link": "https://www.fox26houston.com/news/all-westbound-lanes-i-10-highway-6-shut-down-due-fiery-18-wheeler-crash",
+      "published": "2026-12-18T13:36:27Z",
+      "source": "Fox 26 Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:52Z",
+      "category": "Traffic & Transit",
+      "local": true
+    },
+    {
+      "headline": "Houston Police arrest man after machete incident on METRO bus",
+      "link": "https://www.click2houston.com/news/local/2026/12/18/houston-police-arrest-man-after-machete-incident-on-metro-bus/",
+      "published": "2026-12-18T13:14:43Z",
+      "source": "KPRC Click2Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:52Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "LyondellBasell says quench oil was fuel for Channelview plant fire",
+      "link": "https://cw39.com/fire/lyondellbasell-channelview-fire-investigation/",
+      "published": "2026-12-18T13:12:40Z",
+      "source": "CW39",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:54Z",
+      "category": "Business",
+      "local": true
+    },
+    {
+      "headline": "More than 343,000 Mustangs recalled over airbag defect",
+      "link": "https://www.fox26houston.com/news/more-than-343000-mustangs-recalled-over-airbag-defect",
+      "published": "2026-12-18T12:56:16Z",
+      "source": "Fox 26 Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:52Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Chilly start Saturday followed by warm Sunday",
+      "link": "https://cw39.com/weather/se-texas-cold-front-rain/",
+      "published": "2026-12-18T12:27:45Z",
+      "source": "CW39",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:54Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "Texas Tech QB Thomas Castellanos granted TRO to play vs. Miami Saturday",
+      "link": "https://cw39.com/sports/big-12-football/texas-tech-qb-thomas-castellanos-granted-tro-to-play-vs-miami-saturday/",
+      "published": "2026-12-18T12:19:16Z",
+      "source": "CW39",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:54Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "A decent pair of Houston winter days will be followed up by a busier runup to Christmas Eve",
+      "link": "https://spacecityweather.com/a-decent-pair-of-houston-winter-days-will-be-followed-up-by-a-busier-runup-to-christmas-eve/",
+      "published": "2026-12-18T12:09:17Z",
+      "source": "Space City Weather",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:54Z",
+      "category": "Weather"
+    },
+    {
+      "headline": "Population decline (Dec. 18, 2026)",
+      "link": "https://www.houstonpublicmedia.org/articles/shows/houston-matters/2026/12/18/569085/lina-hidalgos-legacy-dec-18-2026/?utm_source=rss-houston-matters-article&utm_medium=link&utm_campaign=hpm-rss-link",
+      "published": "2026-12-18T12:00:59Z",
+      "source": "Houston Public Media",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:49Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Cultural ‘food as medicine’ approaches can help reduce blood pressure",
+      "link": "https://defendernetwork.com/culture/health/healthy-recipes-blood-pressure/",
+      "published": "2026-12-18T11:47:27Z",
+      "source": "Houston Defender",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:51Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "10 Black Christmas songs that officially mean the holidays have started",
+      "link": "https://defendernetwork.com/entertainment/black-christmas-songs-countdown/",
+      "published": "2026-12-18T11:41:38Z",
+      "source": "Houston Defender",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:51Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Jordan’s Mo Poko’s departure opens door for Rush Williams",
+      "link": "https://defendernetwork.com/sports/high-school/jordan-high-rush-williams/",
+      "published": "2026-12-18T11:32:06Z",
+      "source": "Houston Defender",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:51Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Prairie View coach Tremaine Jackson draws interest from University of Louisiana-Monroe",
+      "link": "https://defendernetwork.com/sports/college-sports/tremaine-jackson-ulm-coaching/",
+      "published": "2026-12-18T11:29:16Z",
+      "source": "Houston Defender",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:51Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "What do Black people want for Christmas in 2026?",
+      "link": "https://defendernetwork.com/culture/black-wave-christmas-wishes/",
+      "published": "2026-12-18T11:23:49Z",
+      "source": "Houston Defender",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:51Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Houston Is Where I Met the Iran I’ve Never Seen",
+      "link": "https://www.houstoniamag.com/uncategorized/iranian-traditions-houston-shab-e-yalda-norooz/",
+      "published": "2026-12-18T11:00:09Z",
+      "source": "Houstonia",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:51Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "The Waiting is Over. Avengers: Doomsday is Here",
+      "link": "https://www.houstonpress.com/arts/the-waiting-is-over-avengers-doomsday-is-here/",
+      "published": "2026-12-18T11:00:00Z",
+      "source": "Houston Press",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:50Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Openings and Closings: Coarse Changes Course",
+      "link": "https://www.houstonpress.com/restaurants/openings-and-closings-coarse-changes-course/",
+      "published": "2026-12-18T10:30:00Z",
+      "source": "Houston Press",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:50Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Metro Board Adopts Revised Service Changes",
+      "link": "https://www.houstonpress.com/news/metro-board-adopts-revised-service-changes/",
+      "published": "2026-12-18T10:30:00Z",
+      "source": "Houston Press",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:50Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Reviews For The Easily Distracted: Dune: Part Three",
+      "link": "https://www.houstonpress.com/arts/reviews-for-the-easily-distracted-dune-part-three/",
+      "published": "2026-12-18T10:30:00Z",
+      "source": "Houston Press",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:50Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Cor Mundi Celebrates the Musical Heart of the Americas",
+      "link": "https://www.houstonpress.com/arts/cor-mundi-celebrates-the-musical-heart-of-the-americas/",
+      "published": "2026-12-18T10:15:00Z",
+      "source": "Houston Press",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:50Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "NFL Week 15 Preview: Jacksonville Jaguars at Houston Texans",
+      "link": "https://www.houstonpress.com/news/nfl-week-15-preview-jacksonville-jaguars-at-houston-texans/",
+      "published": "2026-12-18T10:00:00Z",
+      "source": "Houston Press",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:50Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "On Our Streaming Radar: Frisco King,David Letterman & Ted",
+      "link": "https://www.houstonpress.com/arts/on-our-streaming-radar-frisco-kingdavid-letterman-ted/",
+      "published": "2026-12-18T10:00:00Z",
+      "source": "Houston Press",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:50Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Of Pearl and Punks",
+      "link": "https://www.houstonpress.com/music/of-pearl-and-punks/",
+      "published": "2026-12-18T10:00:00Z",
+      "source": "Houston Press",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:50Z",
+      "category": "Other"
+    },
+    {
+      "headline": "This Weekend: A Little Lobster Pasta, a Lot of Holiday Cheer",
+      "link": "https://www.houstonpress.com/restaurants/this-weekend-a-little-lobster-pasta-a-lot-of-holiday-cheer/",
+      "published": "2026-12-18T10:00:00Z",
+      "source": "Houston Press",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:50Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "The Engines of Our Ingenuity 1659: Wright and Lilienthal",
+      "link": "https://www.houstonpublicmedia.org/articles/shows/engines-of-our-ingenuity/engines-podcast/2026/12/18/568628/the-engines-of-our-ingenuity-1659-wright-and-lilienthal/?utm_source=rss-engines-podcast-article&utm_medium=link&utm_campaign=hpm-rss-link",
+      "published": "2026-12-18T06:01:38Z",
+      "source": "Houston Public Media",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:49Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Texas lawmaker pushing for new e-bike, e-scooter safety legislation after serious crashes",
+      "link": "https://www.fox26houston.com/news/texas-lawmaker-pushes-e-bike-e-scooter-safety-requirements-concerns-grow-over-young-riders",
+      "published": "2026-12-18T05:14:13Z",
+      "source": "Fox 26 Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:52Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Juveniles accused of shoplifting cause ruckus at Dick’s Sporting Goods in Atascocita",
+      "link": "https://www.click2houston.com/news/local/2026/12/18/juvenile-accused-of-shoplifting-causes-ruckus-at-dicks-sporting-goods-in-atascocita/",
+      "published": "2026-12-18T04:53:01Z",
+      "source": "KPRC Click2Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:52Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Houston doctor flies to Beaumont after scheduled C-section takes dangerous turn",
+      "link": "https://www.khou.com/article/news/local/beaumont-csection-texas-childrens-hospital-houston-doctor/285-f229319f-1e0b-49a2-9bf0-3ff063283421",
+      "published": "2026-12-18T04:21:45Z",
+      "source": "KHOU 11",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:51Z",
+      "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "Houston police investigating man's death in Little White Oak Bayou",
+      "link": "https://www.khou.com/article/news/local/body-found-little-white-oak-bayou-airline-drive/285-3532426b-d9d7-4166-aa8c-61a5e2bb603d",
+      "published": "2026-12-18T04:17:37Z",
+      "source": "KHOU 11",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:51Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "MOGO Salon Academy students left with questions after school closes abruptly",
+      "link": "https://www.khou.com/article/news/education/mogo-salon-academy-school-closes/285-f01c0754-dddb-4cbf-954f-43fcf40d2d15",
+      "published": "2026-12-18T04:16:29Z",
+      "source": "KHOU 11",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:51Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "Texas sisters sentenced to prison for kidnapping child, restraining her with zip ties",
+      "link": "https://www.fox26houston.com/news/texas-sisters-sentenced-prison-kidnapping-child-restraining-her-zip-ties",
+      "published": "2026-12-18T03:45:53Z",
+      "source": "Fox 26 Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:52Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Channelview fire, Houston bribery arrests, Kirby Mansion: What to know",
+      "link": "https://www.click2houston.com/enough/2026/12/18/channelview-fire-houston-bribery-arrests-kirby-mansion-what-to-know/",
+      "published": "2026-12-18T03:30:00Z",
+      "source": "KPRC Click2Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:52Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Caleb Escobar’s third surgery for rare esophageal condition goes better than expected, family says",
+      "link": "https://www.fox26houston.com/news/caleb-escobars-third-surgery-rare-esophageal-condition-goes-better-than-expected-family-says",
+      "published": "2026-12-18T02:57:25Z",
+      "source": "Fox 26 Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:52Z",
+      "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "11-year-old boy in critical condition with severe brain injuries after e-scooter crash in Montgomery County on Wednesday",
+      "link": "https://www.click2houston.com/news/local/2026/12/18/11-year-old-boy-in-critical-condition-with-severe-brain-injuries-after-e-scooter-crash-in-montgomery-county-on-wednesday/",
+      "published": "2026-12-18T02:48:22Z",
+      "source": "KPRC Click2Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:52Z",
+      "category": "Traffic & Transit",
+      "local": true
+    },
+    {
+      "headline": "Family shares emotional plea after 11-year-old suffers severe brain injuries in e-scooter crash",
+      "link": "https://www.khou.com/article/news/local/child-e-bike-crash-spring-texas/285-5651192b-7b09-48e8-9201-10b1c77505b6",
+      "published": "2026-12-18T02:21:03Z",
+      "source": "KHOU 11",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:51Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Blood, sweat, and beers: Mosquitoes may prefer biting beer drinkers, study suggests",
+      "link": "https://www.fox26houston.com/news/blood-sweat-beers-mosquitos-may-prefer-biting-beer-drinkers-study-suggests",
+      "published": "2026-12-18T02:00:47Z",
+      "source": "Fox 26 Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:52Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Houston Fire Department Engineer/Operator arrested for aggravated assault, relieved of duty",
+      "link": "https://www.fox26houston.com/news/houston-fire-department-engineer-operator-arrested-aggravated-assault-relieved-duty",
+      "published": "2026-12-18T01:59:52Z",
+      "source": "Fox 26 Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:52Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Queer Things to Do in Houston: Dec. 17 – 23",
+      "link": "https://www.outsmartmagazine.com/2026/12/queer-things-to-do-houston-december-17-23-2026/",
+      "published": "2026-12-18T01:55:23Z",
+      "source": "OutSmart Magazine",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:54Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Body found in Houston's Little Whiteoak Bayou; police looking for witness",
+      "link": "https://www.fox26houston.com/news/body-found-houston-bayou-near-airline-crosstimbers",
+      "published": "2026-12-18T01:54:55Z",
+      "source": "Fox 26 Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:52Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Outgoing Texas comptroller plans $5M in staff raises, bonuses before exit",
+      "link": "https://www.fox26houston.com/news/outgoing-texas-comptroller-plans-5m-staff-raises-bonuses-before-exit",
+      "published": "2026-12-18T01:46:47Z",
+      "source": "Fox 26 Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:52Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "How to watch North Crowley vs. C.E. King in 6A Division II football state championship",
+      "link": "https://cw39.com/sports/h-town-high-school-sports/how-to-watch-north-crowley-vs-c-e-king-in-6a-division-ii-football-state-championship/",
+      "published": "2026-12-18T01:27:02Z",
+      "source": "CW39",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:54Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Man’s body found in Little Whiteoak Bayou in Houston’s Independence Heights area, HPD says",
+      "link": "https://www.click2houston.com/news/local/2026/12/18/mans-body-found-in-little-whiteoak-bayou-in-houstons-independence-heights-area-hpd-says/",
+      "published": "2026-12-18T01:17:46Z",
+      "source": "KPRC Click2Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:52Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Houston ISD Acting Superintendent signals shift away from Miles-era reforms in first press conference",
+      "link": "https://www.fox26houston.com/news/new-houston-isd-superintedent",
+      "published": "2026-12-18T01:00:49Z",
+      "source": "Fox 26 Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:52Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "Baytown officer gets 10 years’ probation after conviction in crash that killed 2 children",
+      "link": "https://www.khou.com/article/news/local/baytown-officer-michael-hightower-sentenced-probation/285-f7bf518e-bebb-49b1-b95f-18fbd7f9339d",
+      "published": "2026-12-18T00:56:20Z",
+      "source": "KHOU 11",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:51Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Swiss researchers to give cocaine vapes to patients in new addiction experiment",
+      "link": "https://www.fox26houston.com/news/swiss-researchers-give-cocaine-vapes-patients-new-addiction-experiment",
+      "published": "2026-12-18T00:46:52Z",
+      "source": "Fox 26 Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:52Z",
+      "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "LyondellBasell Channelview fire released more than 13 tons of estimated air pollution, report shows",
+      "link": "https://www.click2houston.com/news/local/2026/12/18/lyondellbasell-channelview-fire-released-more-than-13-tons-of-estimated-air-pollution-report-shows/",
+      "published": "2026-12-18T00:35:01Z",
+      "source": "KPRC Click2Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:52Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "How to watch Mansfield Timberview vs. Fort Bend Crawford in 5A Division II football state championship",
+      "link": "https://cw39.com/sports/h-town-high-school-sports/how-to-watch-mansfield-timberview-vs-fort-bend-crawford-in-5a-division-ii-football-state-championship/",
+      "published": "2026-12-18T00:29:31Z",
+      "source": "CW39",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:54Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "DOJ lawsuit against Houston raises questions about immigration enforcement, taxpayer costs and future of state law",
+      "link": "https://www.click2houston.com/news/local/2026/12/18/doj-lawsuit-against-houston-raises-questions-about-immigration-enforcement-taxpayer-costs-and-future-of-state-law/",
+      "published": "2026-12-18T00:09:33Z",
+      "source": "KPRC Click2Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:52Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "UT Physicians to convert former office space into new medical clinic at Bellaire Station",
+      "link": "https://communityimpact.com/bellaire-meyerland-west-university/healthcare/ut-physicians-to-convert-former-office-space-into-new-medical-clinic-at-bellaire-station/",
+      "published": "2026-12-18T00:07:52Z",
+      "source": "Community Impact (Houston)",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-18T16:17:49Z",
+      "category": "Health"
+    },
+    {
+      "headline": "Aspiring officer battling cancer receives special honor from Kemah police",
+      "link": "https://www.khou.com/article/life/heartwarming/honorary-kemah-police-officer-cancer/285-4f599209-5068-46da-b5a0-695d754872c2",
+      "published": "2026-12-18T00:06:52Z",
+      "source": "KHOU 11",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:51Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Houston approves $350M expansion of city facility maintenance contract",
+      "link": "https://communityimpact.com/heights-river-oaks-montrose/government/houston-approves-350m-expansion-of-city-facility-maintenance-contract/",
+      "published": "2026-12-18T00:03:56Z",
+      "source": "Community Impact (Houston)",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-18T16:17:49Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "West U officials accept summary report of public safety facilities needs assessment",
+      "link": "https://communityimpact.com/bellaire-meyerland-west-university/government/west-u-officials-accept-summary-report-of-public-safety-facilities-needs-assessment/",
+      "published": "2026-12-17T23:59:26Z",
+      "source": "Community Impact (Houston)",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-18T16:17:49Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Texas says it won’t enforce new federal THC ban. What does that mean for Houston businesses?",
+      "link": "https://www.click2houston.com/news/local/2026/12/17/texas-says-it-wont-enforce-new-federal-thc-ban-what-does-that-mean-for-houston-businesses/",
+      "published": "2026-12-17T23:47:41Z",
+      "source": "KPRC Click2Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:52Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Texas regulators approve rule aimed at keeping data center costs off your electric bill",
+      "link": "https://www.khou.com/article/money/consumer/texas-regulators-data-center-costs-electric-bill/285-c5f3c1bf-4bd9-4d9e-ac33-cd2cd7a0afce",
+      "published": "2026-12-17T23:47:13Z",
+      "source": "KHOU 11",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:51Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Pappasitos, Preslee's among 10 projects filed in Katy",
+      "link": "https://communityimpact.com/katy-fulshear/business/pappasitos-preslee-s-among-10-projects-filed-in-katy/",
+      "published": "2026-12-17T23:42:37Z",
+      "source": "Community Impact (Houston)",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-18T16:17:49Z",
+      "category": "Business"
+    },
+    {
+      "headline": "Jury gives Baytown officer 10 years of probation in crash that killed deputy’s children",
+      "link": "https://www.click2houston.com/news/local/2026/12/17/jury-gives-baytown-officer-10-years-of-probation-in-crash-that-killed-deputys-children/",
+      "published": "2026-12-17T23:32:50Z",
+      "source": "KPRC Click2Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:52Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Man wanted in murder investigation after missing Houston woman Deja Thomas found dead",
+      "link": "https://www.khou.com/article/news/local/texas-missing/deja-thomas-houston-woman-death-el-paso-man-wanted/285-160b7bf3-9ee8-4647-942d-97c06e015ee7",
+      "published": "2026-12-17T23:22:55Z",
+      "source": "KHOU 11",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:51Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Conroe ISD board selects president and officers for 2027",
+      "link": "https://communityimpact.com/the-woodlands/education/conroe-isd-board-selects-president-and-officers-for-2027/",
+      "published": "2026-12-17T23:00:00Z",
+      "source": "Community Impact (Houston)",
+      "area": "Region-wide",
+      "fetched_at": "2026-12-18T16:17:49Z",
+      "category": "Education"
+    },
     {
       "headline": "For Day of the Dead, San Miguel de Allende Comes Alive",
       "link": "https://www.papercitymag.com/culture/dia-de-los-muertos-casa-dragones-san-miguel-de-allende/",
@@ -43,6 +750,15 @@
       "fetched_at": "2026-12-17T23:04:55Z",
       "category": "Food & Events",
       "local": true
+    },
+    {
+      "headline": "17 family-friendly Houston activities to make the most of winter break",
+      "link": "https://houston.culturemap.com/news/entertainment/winter-break-family-friendly-activites/",
+      "published": "2026-12-17T22:29:01Z",
+      "source": "CultureMap Houston",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:53Z",
+      "category": "Other"
     },
     {
       "headline": "Houston’s Laura U Design Collective Celebrates 20 Years With Launch of New DesignDash Service",
@@ -455,6 +1171,16 @@
       "local": true
     },
     {
+      "headline": "Immersive serial killer exhibit coming to Houston in 2027",
+      "link": "https://cw39.com/crime/new-houston-serial-killer-exhibit/",
+      "published": "2026-12-17T20:26:00Z",
+      "source": "CW39",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:54Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
       "headline": "Texas ranchers losing money as screwworm spreads, Gov.-elect Gina Hinojosa wants more federal transparency",
       "link": "https://www.click2houston.com/news/local/2026/12/17/texas-ranchers-losing-money-as-screwworm-spreads-gov-elect-gina-hinojosa-wants-more-federal-transparency/",
       "published": "2026-12-17T20:12:45Z",
@@ -576,6 +1302,16 @@
       "area": "Houston",
       "fetched_at": "2026-12-17T23:04:54Z",
       "category": "Food & Events"
+    },
+    {
+      "headline": "Apple begins shipping Mac mini computers from Houston factory",
+      "link": "https://cw39.com/news/local/apple-houston-mac-mini-assembly/",
+      "published": "2026-12-17T19:00:00Z",
+      "source": "CW39",
+      "area": "Houston",
+      "fetched_at": "2026-12-18T16:17:54Z",
+      "category": "Business",
+      "local": true
     },
     {
       "headline": "Capital murder suspect wanted in double fatal Third Ward shooting",
@@ -14362,610 +15098,6 @@
       "fetched_at": "2026-12-04T19:06:10Z",
       "category": "Other",
       "local": true
-    },
-    {
-      "headline": "EoS Fitness opening League City location in 2027",
-      "link": "https://communityimpact.com/bay-area/business/eos-fitness-opening-league-city-location-in-2027/",
-      "published": "2026-12-04T16:16:15Z",
-      "source": "Community Impact (Houston)",
-      "area": "Region-wide",
-      "fetched_at": "2026-12-04T19:06:07Z",
-      "category": "Business"
-    },
-    {
-      "headline": "Fast Payout Casinos UK: How to Get Your Winnings Quickly",
-      "link": "https://www.houstonpress.com/sponsored/fast-payout-casinos-uk-how-to-get-your-winnings-quickly/",
-      "published": "2026-12-04T16:12:51Z",
-      "source": "Houston Press",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:08Z",
-      "category": "Other"
-    },
-    {
-      "headline": "4 deputies shot, child injured during hostage situation in Montgomery County; suspect killed",
-      "link": "https://www.click2houston.com/news/local/2026/12/04/multiple-officers-injured-during-barricade-situation-in-montgomery-county-suspect-down/",
-      "published": "2026-12-04T16:06:56Z",
-      "source": "KPRC Click2Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Casinos not on Gamstop UK – Top Non Gamstop Casinos 2026",
-      "link": "https://www.houstonpress.com/sponsored/casinos-not-on-gamstop-uk/",
-      "published": "2026-12-04T15:58:23Z",
-      "source": "Houston Press",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:08Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Harris County deputy killed in motorcycle crash in North Texas, Pct. 2 constable says",
-      "link": "https://www.khou.com/article/news/local/texas/harris-county-deputy-killed-motorcycle-crash-north-texas/285-9e457416-29d3-41b6-93b0-e379246df278",
-      "published": "2026-12-04T15:51:49Z",
-      "source": "KHOU 11",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Mosaic United Methodist Church to relocate to West Intermediate School as permanent campus plans move forward",
-      "link": "https://communityimpact.com/cypress/business/mosaic-united-methodist-church-to-relocate-to-west-intermediate-school-as-permanent-campus-plans-move-forward/",
-      "published": "2026-12-04T15:51:00Z",
-      "source": "Community Impact (Houston)",
-      "area": "Region-wide",
-      "fetched_at": "2026-12-04T19:06:07Z",
-      "category": "Business"
-    },
-    {
-      "headline": "Best VIP Casinos for High Rollers in 2027: High Limits & Exclusive Rewards",
-      "link": "https://www.houstonpress.com/sponsored/best-vip-casinos-for-high-rollers-in-2027-high-limits-exclusive-rewards/",
-      "published": "2026-12-04T15:40:11Z",
-      "source": "Houston Press",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:08Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Best Sweepstakes Casino No Deposit Bonus For 2027: 7 Sites Compared",
-      "link": "https://www.houstonpress.com/sponsored/best-sweepstakes-casino-no-deposit-bonus-for-2027-7-sites-compared/",
-      "published": "2026-12-04T15:31:07Z",
-      "source": "Houston Press",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:08Z",
-      "category": "Other"
-    },
-    {
-      "headline": "KPRC 2 Welcomes DaLaun Dillard to Morning News Anchor Team",
-      "link": "https://www.click2houston.com/news/local/2026/12/04/kprc-2-welcomes-dalaun-dillard-to-morning-news-anchor-team/",
-      "published": "2026-12-04T15:16:38Z",
-      "source": "KPRC Click2Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Homegrown Texas craft soda brand pops back onto grocery shelves",
-      "link": "https://houston.culturemap.com/news/restaurants-bars/southside-craft-soda-return/",
-      "published": "2026-12-04T15:00:02Z",
-      "source": "CultureMap Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:10Z",
-      "category": "Other"
-    },
-    {
-      "headline": "TMC breaks ground on Helix Park's next phase with hotel and residences",
-      "link": "https://houston.innovationmap.com/hotel-helix-duke-helix-park-2678613248.html",
-      "published": "2026-12-04T14:50:21Z",
-      "source": "InnovationMap Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:11Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Houston weather: More rain this weekend ahead of chilly next week",
-      "link": "https://www.fox26houston.com/news/houston-weather-more-rain-weekend-ahead-chilly-next-week",
-      "published": "2026-12-04T14:42:02Z",
-      "source": "Fox 26 Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:10Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "Fort Bend County commissioners vote to move resources back to county attorney",
-      "link": "https://cw39.com/news/local/fort-bend-returns-civil-services/",
-      "published": "2026-12-04T14:29:20Z",
-      "source": "CW39",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:13Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Fort Bend County Restores Funding And Staff to Attorney’s Office",
-      "link": "https://www.houstonpress.com/news/fort-bend-county-restores-funding-and-staff-to-attorneys-office/",
-      "published": "2026-12-04T14:16:24Z",
-      "source": "Houston Press",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:08Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Here are the high-profile lawsuits Ken Paxton has dropped as he prepares to leave office",
-      "link": "https://www.houstonpublicmedia.org/articles/news/politics/2026/12/04/568387/here-are-the-high-profile-lawsuits-ken-paxton-has-dropped-as-he-prepares-to-leave-office/?utm_source=rss-politics-article&utm_medium=link&utm_campaign=hpm-rss-link",
-      "published": "2026-12-04T14:15:49Z",
-      "source": "Houston Public Media",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:07Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Applications to open for 2027-28 Texas school vouchers, despite questions over program’s future",
-      "link": "https://www.houstonpublicmedia.org/articles/education/2026/12/04/568382/applications-to-open-for-2027-28-texas-school-vouchers-despite-questions-over-programs-future/?utm_source=rss-education-article&utm_medium=link&utm_campaign=hpm-rss-link",
-      "published": "2026-12-04T14:10:33Z",
-      "source": "Houston Public Media",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:07Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Texas hemp businesses hunker down ahead of federal THC ban",
-      "link": "https://www.houstonpublicmedia.org/articles/news/politics/2026/12/04/568378/texas-hemp-businesses-hunker-down-ahead-of-federal-thc-ban/?utm_source=rss-politics-article&utm_medium=link&utm_campaign=hpm-rss-link",
-      "published": "2026-12-04T14:05:31Z",
-      "source": "Houston Public Media",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:07Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Save A Step now serving customers in New Caney area",
-      "link": "https://communityimpact.com/new-caney-porter/business/save-a-step-now-serving-customers-in-new-caney-area/",
-      "published": "2026-12-04T14:00:00Z",
-      "source": "Community Impact (Houston)",
-      "area": "Region-wide",
-      "fetched_at": "2026-12-04T19:06:07Z",
-      "category": "Business"
-    },
-    {
-      "headline": "FM 1960 crash: Camaro driver killed, 2 hospitalized in north Harris County",
-      "link": "https://www.fox26houston.com/news/fm-1960-crash-camaro-driver-killed-2-hospitalized-north-harris-county",
-      "published": "2026-12-04T13:48:02Z",
-      "source": "Fox 26 Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:10Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "‘You gotta have big main character hot dog energy’: Oscar Mayer Wienermobile rolls into Greater Houston this weekend",
-      "link": "https://www.click2houston.com/news/local/2026/12/04/you-gotta-have-big-main-character-hot-dog-energy-oscar-mayer-wienermobile-rolls-into-greater-houston-this-weekend/",
-      "published": "2026-12-04T13:46:46Z",
-      "source": "KPRC Click2Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "'Dora Doe' was found dead along an Oklahoma highway in 1994. Now, investigators finally know her name",
-      "link": "https://www.khou.com/article/news/local/texas-missing/dora-doe-identified-maria-charlotte-kohls/285-3c135682-63cf-4357-9a61-ec31a7a85da6",
-      "published": "2026-12-04T13:42:20Z",
-      "source": "KHOU 11",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "After warm December rains this weekend comes a much colder airmass",
-      "link": "https://spacecityweather.com/after-warm-december-rains-this-weekend-comes-a-much-colder-airmass/",
-      "published": "2026-12-04T13:06:45Z",
-      "source": "Space City Weather",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:12Z",
-      "category": "Weather"
-    },
-    {
-      "headline": "State control of HISD nears end, leaders defend controversial reforms",
-      "link": "https://defendernetwork.com/news/education/state-control-of-hisd-nears-end-leaders-defend-controversial-reforms/",
-      "published": "2026-12-04T12:52:24Z",
-      "source": "Houston Defender",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Morgan Billingsley turns everyday moments into digital influence",
-      "link": "https://defendernetwork.com/people/dn-news-profiles/morgan-billingsley-turns-everyday-moments-into-digital-influence/",
-      "published": "2026-12-04T12:51:07Z",
-      "source": "Houston Defender",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Houston is home to some crazy crimes",
-      "link": "https://defendernetwork.com/news/local-state/houston-is-home-to-some-crazy-crimes/",
-      "published": "2026-12-04T12:40:46Z",
-      "source": "Houston Defender",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "KPRC 2’s Bill Spencer featured in new Netflix documentary revisiting infamous Pamela Smart murder case",
-      "link": "https://www.click2houston.com/news/local/2026/12/04/kprc-2s-bill-spencer-featured-in-new-netflix-documentary-revisiting-infamous-pamela-smart-murder-case/",
-      "published": "2026-12-04T12:40:38Z",
-      "source": "KPRC Click2Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Deadly, fiery crash shuts down FM 1960, knocks out power near North Freeway",
-      "link": "https://www.khou.com/article/news/local/houston-fm-1960-greenbrook-drive-fatal-crash/285-c0630179-4733-41ad-b1a1-7b4af44aa67c",
-      "published": "2026-12-04T12:39:57Z",
-      "source": "KHOU 11",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Traffic & Transit",
-      "local": true
-    },
-    {
-      "headline": "Warm Friday, wetter weekend ahead before a sharp cooldown",
-      "link": "https://cw39.com/weather/strong-cold-front-sunday/",
-      "published": "2026-12-04T12:21:59Z",
-      "source": "CW39",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:13Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "Houston Ballet’s Nutcracker Market raises estimated $6 million, draws nearly 90,000 shoppers",
-      "link": "https://www.click2houston.com/news/local/2026/12/04/houston-ballets-nutcracker-market-raises-estimated-6-million-draws-nearly-90000-shoppers/",
-      "published": "2026-12-04T12:16:19Z",
-      "source": "KPRC Click2Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "Actor Jim Parsons (Dec. 4, 2026)",
-      "link": "https://www.houstonpublicmedia.org/articles/shows/houston-matters/2026/12/04/567988/actor-jim-parsons-dec-4-2026/?utm_source=rss-houston-matters-article&utm_medium=link&utm_campaign=hpm-rss-link",
-      "published": "2026-12-04T12:00:56Z",
-      "source": "Houston Public Media",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:07Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Dense fog, near-record heat, and a powerful cold front: What Houston’s weather holds this weekend",
-      "link": "https://www.click2houston.com/weather/2026/12/04/thick-fog-for-houstons-morning-commute-another-round-of-storms-for-sunday/",
-      "published": "2026-12-04T11:58:31Z",
-      "source": "KPRC Click2Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "Flock Safety cuts nearly 400 jobs amid growing scrutiny of license plate readers",
-      "link": "https://www.click2houston.com/news/local/2026/12/04/flock-safety-cuts-nearly-400-jobs-amid-growing-scrutiny-of-license-plate-readers/",
-      "published": "2026-12-04T11:20:31Z",
-      "source": "KPRC Click2Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "One dead, two hospitalized after fiery crash at Houston-area intersection",
-      "link": "https://www.click2houston.com/news/local/2026/12/04/one-dead-two-hospitalized-after-fiery-crash-at-houston-area-intersection/",
-      "published": "2026-12-04T11:00:18Z",
-      "source": "KPRC Click2Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Openings and Closings: Tacos Dona Lena’s New Home",
-      "link": "https://www.houstonpress.com/restaurants/openings-and-closings-tacos-dona-lenas-new-home/",
-      "published": "2026-12-04T10:30:00Z",
-      "source": "Houston Press",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:08Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Titanic exhibition in Houston brings passengers’ stories to life — including two with local ties",
-      "link": "https://www.click2houston.com/news/local/2026/12/04/titanic-exhibition-in-houston-brings-passengers-stories-to-life-including-two-with-local-ties/",
-      "published": "2026-12-04T10:13:16Z",
-      "source": "KPRC Click2Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "The Engines of Our Ingenuity 1657: Of Nature and Multiplication",
-      "link": "https://www.houstonpublicmedia.org/articles/shows/engines-of-our-ingenuity/engines-podcast/2026/12/04/567748/the-engines-of-our-ingenuity-1657-of-nature-and-multiplication/?utm_source=rss-engines-podcast-article&utm_medium=link&utm_campaign=hpm-rss-link",
-      "published": "2026-12-04T06:01:01Z",
-      "source": "Houston Public Media",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:07Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Houston Fire Department medic unit flips over on Gulf Freeway feeder road near Howard, 1 person injured",
-      "link": "https://www.fox26houston.com/news/houston-fire-department-medic-unit-flips-over-gulf-freeway-feeder-road-near-howard-1-person-injured",
-      "published": "2026-12-04T05:48:12Z",
-      "source": "Fox 26 Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:10Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Hightower’s Oluwatomilol Ajao’s leadership extends beyond the football field",
-      "link": "https://defendernetwork.com/sports/high-school/hightowers-oluwatomilol-ajaos-leadership-extends-beyond-the-football-field/",
-      "published": "2026-12-04T05:29:19Z",
-      "source": "Houston Defender",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Reporter’s Message: TSU Enrollment, Gas Prices, Floyd Musical Backlash",
-      "link": "https://defendernetwork.com/news/opinion/reporters-message-tsu-enrollment-gas-prices-floyd-musical-backlash/",
-      "published": "2026-12-04T05:29:03Z",
-      "source": "Houston Defender",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Suspect captured after escaping Conroe hospital while in Montgomery County custody, girlfriend also charged",
-      "link": "https://www.fox26houston.com/news/conroe-escapee-update-captured-2026-december",
-      "published": "2026-12-04T04:29:20Z",
-      "source": "Fox 26 Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:10Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "One person hurt after vehicle strikes HFD medic unit, causing rollover near Gulf Freeway",
-      "link": "https://www.khou.com/article/traffic/incidents/hfd-medic-unit-rollover-gulf-freeway-crash/285-b4fd45fa-c68f-47be-bed0-f3baaf8a7163",
-      "published": "2026-12-04T04:14:44Z",
-      "source": "KHOU 11",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Traffic & Transit",
-      "local": true
-    },
-    {
-      "headline": "The Best Holiday Wines For Christmas, New Year’s Eve and More Festive Fun — For Giving and For Serving at Your Table",
-      "link": "https://www.papercitymag.com/restaurants/holiday-wines-christmas-new-years-eve-sparkling-wines-chardonnay-italian-merlot/",
-      "published": "2026-12-04T04:14:44Z",
-      "source": "PaperCity Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-05T02:05:59Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Now hiring: Magnolia Fire Department seeks 15 firefighters to keep pace with population growth",
-      "link": "https://www.khou.com/article/news/local/magnolia-fire-department-hiring-montgomery-county-growing-population/285-369b6a2b-64d3-454e-bf15-57ee4b30e5d8",
-      "published": "2026-12-04T04:12:36Z",
-      "source": "KHOU 11",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Conroe hospital escapee caught after trying to check into mental health facility, MCSO sheriff says",
-      "link": "https://www.khou.com/article/news/crime/conroe-hospital-escape-man-caught/285-67e949ed-6720-48d9-8dcb-760b17d78d02",
-      "published": "2026-12-04T04:12:28Z",
-      "source": "KHOU 11",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Witness describes brazen robbery at The Woodlands Mall as Crime Stoppers raises concerns about teen violence",
-      "link": "https://www.fox26houston.com/news/witness-describes-brazen-robbery-woodlands-mall-crime-stoppers-raises-concerns-about-teen-violence",
-      "published": "2026-12-04T03:35:34Z",
-      "source": "Fox 26 Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:10Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "SpaceX's controversial proposal to buy Boca Chica State Park back on the table at upcoming meeting",
-      "link": "https://www.fox26houston.com/news/proposed-sale-boca-chica-state-park-spacex-back-up-discussion-commissioners-meeting",
-      "published": "2026-12-04T03:29:48Z",
-      "source": "Fox 26 Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:10Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Woman convicted in Houston man's Christmas Day death denied parole after family's push for reconsideration",
-      "link": "https://www.khou.com/article/news/local/andrea-thimmig-ramon-ramos-death-parole-denied/285-b32af63c-71c2-41f0-a26f-06fd91aa2208",
-      "published": "2026-12-04T03:24:30Z",
-      "source": "KHOU 11",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "YouTube TV to raise base plan price again: Here's what to know",
-      "link": "https://www.fox26houston.com/news/youtube-tv-raises-base-plan-price-again-heres-what-know",
-      "published": "2026-12-04T03:22:24Z",
-      "source": "Fox 26 Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:10Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Ambulance flips after crash involving SUV on Gulf Freeway in southeast Houston",
-      "link": "https://www.click2houston.com/news/local/2026/12/04/ambulance-flips-after-crash-involving-suv-on-gulf-freeway-in-southeast-houston/",
-      "published": "2026-12-04T02:55:05Z",
-      "source": "KPRC Click2Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Traffic & Transit",
-      "local": true
-    },
-    {
-      "headline": "2 dead after plane falls from the sky, hits North Texas home",
-      "link": "https://www.fox26houston.com/news/2-dead-kaufman-county-plane-crash",
-      "published": "2026-12-04T01:58:41Z",
-      "source": "Fox 26 Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:10Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "HPD Lieutenant Amber Khan: New details released after she was criminally charged",
-      "link": "https://www.fox26houston.com/news/hpd-lieutenant-amber-khan-new-details-released-after-she-was-criminally-charged",
-      "published": "2026-12-04T01:48:43Z",
-      "source": "Fox 26 Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:10Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Houston drivers: What to know about high-water hotspots, live traffic updates and free roadside assistance",
-      "link": "https://www.click2houston.com/news/local/2026/12/03/houston-drivers-what-to-know-about-high-water-hotspots-live-traffic-updates-and-free-roadside-assistance/",
-      "published": "2026-12-04T01:35:26Z",
-      "source": "KPRC Click2Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Traffic & Transit",
-      "local": true
-    },
-    {
-      "headline": "‘Do right and risk the consequences’ | John Cornyn says farewell to the Senate after 24 years",
-      "link": "https://www.khou.com/article/news/politics/john-cornyn-farewell-senate/285-5a448592-4414-4873-b044-00831272c71a",
-      "published": "2026-12-04T01:14:40Z",
-      "source": "KHOU 11",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Trump signs bipartisan energy bill. Why Houston Rep. Christian Menefee voted no",
-      "link": "https://www.khou.com/article/news/politics/trump-signs-bipartisan-energy-bill-christian-menefee-vote/285-6b591fe3-83d1-4642-ac0e-c9a9b9800a05",
-      "published": "2026-12-04T00:52:50Z",
-      "source": "KHOU 11",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Houston, houses of worship partner to create affordable houses for the public",
-      "link": "https://www.khou.com/article/news/community/houston-churches-affordable-housing-third-ward/285-5b0f2df0-ec98-4920-8843-172fcbb120c6",
-      "published": "2026-12-04T00:32:49Z",
-      "source": "KHOU 11",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Rapper Trae Tha Truth transforms Houston middle school's counseling suite into free grocery store",
-      "link": "https://www.khou.com/article/life/heartwarming/rapper-trae-tha-truth-grocery-store-houston-school/285-2b84296c-fe81-42d2-a517-89340f724ad0",
-      "published": "2026-12-04T00:24:39Z",
-      "source": "KHOU 11",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Bond denied for Harris County man accused of killing girlfriend, stuffing her body in car trunk",
-      "link": "https://www.khou.com/article/news/crime/bond-denied-harris-county-man-accused-of-killing-girlfriend/285-293a1f05-bfe1-4bcc-ae16-ffc346f2ae64",
-      "published": "2026-12-04T00:10:24Z",
-      "source": "KHOU 11",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Queer Things to Do in Houston: Dec. 3 – 9",
-      "link": "https://www.outsmartmagazine.com/2026/12/queer-things-to-do-houston-december-3-9-2026/",
-      "published": "2026-12-03T23:38:14Z",
-      "source": "OutSmart Magazine",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:12Z",
-      "category": "Health",
-      "local": true
-    },
-    {
-      "headline": "Conroe voters to decide fate of Flock cameras after unanimous City Council vote",
-      "link": "https://www.khou.com/article/news/local/conroe-flock-cameras-voters-surveillance-restrictions-ballot/285-9edb5ecf-359d-45d2-b7c1-ad93f838d319",
-      "published": "2026-12-03T23:34:35Z",
-      "source": "KHOU 11",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:09Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "The Children's Place closing all Houston-area stores in nationwide exit",
-      "link": "https://houston.culturemap.com/news/fashion/childrens-place-closes-us-stores/",
-      "published": "2026-12-03T23:15:01Z",
-      "source": "CultureMap Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:10Z",
-      "category": "Business"
-    },
-    {
-      "headline": "Rosewood Mansion on Turtle Creek Launches New Online Shop — Cowboy Boots, Silk Scarves, and a Little Dallas Glamour at The Mansion Edit",
-      "link": "https://www.papercitymag.com/fashion/rosewood-mansion-turtle-creek-the-mansion-edit-dallas-retail/",
-      "published": "2026-12-03T23:12:07Z",
-      "source": "PaperCity Houston",
-      "area": "Houston",
-      "fetched_at": "2026-12-04T19:06:12Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Fort Bend ISD proposes prioritizing funding, instruction in 90th Legislative Session",
-      "link": "https://communityimpact.com/sugar-land-missouri-city/education/fort-bend-isd-proposes-prioritizing-funding-instruction-in-90th-legislative-session/",
-      "published": "2026-12-03T23:11:30Z",
-      "source": "Community Impact (Houston)",
-      "area": "Region-wide",
-      "fetched_at": "2026-12-04T19:06:07Z",
-      "category": "Education"
     }
   ],
   "link_only": [
