@@ -1,11 +1,658 @@
 {
-  "generated_at": "2026-12-23T00:03:39Z",
+  "generated_at": "2026-12-23T17:24:26Z",
   "name": "Seattle, WA",
   "areas": [
     "Seattle",
     "Tacoma"
   ],
   "articles": [
+    {
+      "headline": "FDA will decide next year whether to approve the first psychedelic medicine for depression",
+      "link": "https://www.king5.com/article/news/nation-world/fda-psychadelic-medication-approval-decision-depression-treatment/507-59416e96-a878-4234-8378-6af613f1be4b",
+      "published": "2026-12-23T17:15:12Z",
+      "source": "KING 5",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "Ink",
+      "link": "https://www.cascadepbs.org/show/flicks/episode/ink-03oena/",
+      "published": "2026-12-23T17:00:52Z",
+      "source": "Cascade PBS / Crosscut",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:22:55Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Pop Loser: Forget Christmas—I’m Celebrating the 10-Year Anniversary of Solange’s ‘A Seat at the Table’",
+      "link": "https://www.thestranger.com/pop-loser/pop-loser-forget-christmas-im-celebrating-the-10-year-anniversary-of-solanges-a-seat-at-the-table/",
+      "published": "2026-12-23T17:00:00Z",
+      "source": "The Stranger",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:22:56Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Clallam Co. woman survives 2 days trapped in her car from snowstorm; 2 dogs rescued",
+      "link": "https://www.kiro7.com/news/clallam-co-woman-survives-2-days-trapped-her-car-snowstorm-2-dogs-rescued/YTNSDFN7JVGM7J2SEMVTB6CM5E/",
+      "published": "2026-12-23T16:57:59Z",
+      "source": "KIRO 7",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "WEST SEATTLE WEATHER: Surprise rainbow",
+      "link": "https://westseattleblog.com/2026/12/west-seattle-weather-surprise-rainbow/",
+      "published": "2026-12-23T16:32:57Z",
+      "source": "West Seattle Blog",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Weather"
+    },
+    {
+      "headline": "Congress moves to ban prediction market bets on deaths, assassinations and wars",
+      "link": "https://www.king5.com/article/news/nation-world/congress-polymarket-bets-nicolas-maduro/507-154837e7-1377-4784-948f-9c9e0f2b6110",
+      "published": "2026-12-23T16:23:52Z",
+      "source": "KING 5",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "5-year farm bill to expand ethanol in gasoline, delay SNAP changes is soon to become law",
+      "link": "https://www.king5.com/article/news/nation-world/farm-bill-expand-ethanol-gasoline-delay-snap-changes-to-become-law/507-aa15c881-8858-4b87-8cb2-3f4782ce2f74",
+      "published": "2026-12-23T16:09:17Z",
+      "source": "KING 5",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "US confirms death of missing Afghan American businessman after Taliban provides DNA samples",
+      "link": "https://www.king5.com/article/news/nation-world/missing-afghan-american-businessman-confirmed-dead-taliban-dna-samples-tested/507-5402cfbc-efd7-448a-b1c3-3ed963e26dd4",
+      "published": "2026-12-23T16:04:55Z",
+      "source": "KING 5",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Driver flees after car hits tree, shutting down 15th Avenue NW in Ballard",
+      "link": "https://www.kiro7.com/news/local/driver-flees-after-car-hits-tree-shutting-down-15th-avenue-nw-ballard/LIFB7KDJYRDX7MB2GTMBT76HPE/",
+      "published": "2026-12-23T15:57:44Z",
+      "source": "KIRO 7",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Nduka Leads Eastside Catholic Past Lincoln 70-34 As Crusaders Remain Unbeaten",
+      "link": "https://seattlemedium.com/nduka-leads-eastside-catholic-past-lincoln-70-34-as-crusaders-remain-unbeaten/",
+      "published": "2026-12-23T15:45:00Z",
+      "source": "Seattle Medium",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:22:59Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "The holiday shipping fiasco that pushed Amazon to build its own delivery network",
+      "link": "https://www.geekwire.com/2026/the-holiday-shipping-fiasco-that-pushed-amazon-to-build-its-own-delivery-network/",
+      "published": "2026-12-23T15:43:43Z",
+      "source": "GeekWire",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:01Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Slog AM: Clint Eastwood Is Dead, Inflation Is Still High, Donald Trump Buys Red Cross Building for a Song",
+      "link": "https://www.thestranger.com/slog-am/slog-am-clint-eastwood-is-dead-inflation-is-still-high-donald-trump-buys-red-cross-building-for-a-song/",
+      "published": "2026-12-23T15:38:14Z",
+      "source": "The Stranger",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:22:56Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Rainier Beach Holds Off Bremerton 65-62 In Battle Of Defending State Champions",
+      "link": "https://seattlemedium.com/rainier-beach-holds-off-bremerton-65-62-in-battle-of-defending-state-champions/",
+      "published": "2026-12-23T15:30:00Z",
+      "source": "Seattle Medium",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:22:59Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Expedia sustainability leader Aditi Mohapatra wants travel to protect the places it takes you",
+      "link": "https://www.geekwire.com/2026/expedia-sustainability-leader-aditi-mohapatra-wants-travel-to-protect-the-places-it-takes-you/",
+      "published": "2026-12-23T15:30:00Z",
+      "source": "GeekWire",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:01Z",
+      "category": "Other"
+    },
+    {
+      "headline": "WA power outages linger into day 4 as more than 50,000 remain in the dark",
+      "link": "https://www.kiro7.com/news/local/wa-power-outages-linger-into-day-4-more-than-50000-remain-dark/QQYRYTJ2AVDXVADSRTIWKVM5ZY/",
+      "published": "2026-12-23T15:27:56Z",
+      "source": "KIRO 7",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Amtrak resumes Seattle-Portland trains after storm disruptions halted service across the region",
+      "link": "https://www.kiro7.com/news/local/amtrak-halts-seattle-portland-trains-storm-disruptions-continue-across-region/SVW5QVKIIZAOJH4M62CUZ6A56U/",
+      "published": "2026-12-23T15:17:07Z",
+      "source": "KIRO 7",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "Health Officials Urge Precautions Amid Elevated Flu Activity",
+      "link": "https://seattlemedium.com/health-officials-urge-precautions-amid-elevated-flu-activity/",
+      "published": "2026-12-23T15:15:00Z",
+      "source": "Seattle Medium",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:22:59Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "WA Outages: Thousands remain in the dark ahead of Christmas",
+      "link": "https://www.fox13seattle.com/news/wa-outages-dark-christmas",
+      "published": "2026-12-23T15:14:14Z",
+      "source": "FOX 13 Seattle",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Black Leaders Mobilize To Protect Community Investments Ahead Of Legislative Session",
+      "link": "https://seattlemedium.com/black-leaders-mobilize-to-protect-community-investments-ahead-of-legislative-session/",
+      "published": "2026-12-23T15:00:00Z",
+      "source": "Seattle Medium",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:22:59Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Erika Evans Reflects On Her First Year As Seattle City Attorney",
+      "link": "https://seattlemedium.com/erika-evans-reflects-on-her-first-year-as-seattle-city-attorney/",
+      "published": "2026-12-23T14:45:00Z",
+      "source": "Seattle Medium",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:22:59Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Woman found dead in home near Eatonville as sheriff’s office urges space heater safety",
+      "link": "https://www.kiro7.com/news/local/woman-found-dead-home-near-eatonville-sheriffs-office-urges-space-heater-safety/XIQ4AVFCDFEAHO5IOJ4KLKAG54/",
+      "published": "2026-12-23T14:41:41Z",
+      "source": "KIRO 7",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "King Tides follow the Cold Moon into Christmas week as winds raise coastal flooding concerns",
+      "link": "https://www.kiro7.com/news/local/king-tides-follow-cold-moon-into-christmas-week-winds-raise-coastal-flooding-concerns/OFGUJCAD55AFBNHXEBPNQVHFS4/",
+      "published": "2026-12-23T14:37:47Z",
+      "source": "KIRO 7",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "Tacoma man with gang ties indicted on drug trafficking, firearms charges",
+      "link": "https://www.kiro7.com/news/local/tacoma-man-with-gang-ties-indicted-drug-trafficking-firearms-charges/R45M6INA3RCSDPPKEU2DJ7SJXE/",
+      "published": "2026-12-23T14:31:56Z",
+      "source": "KIRO 7",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Americans 4 Equality Works To Ensure Underserved Communities Have A Place In The Digital Economy",
+      "link": "https://seattlemedium.com/americans-4-equality-works-to-ensure-underserved-communities-have-a-place-in-the-digital-economy/",
+      "published": "2026-12-23T14:30:00Z",
+      "source": "Seattle Medium",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:22:59Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Seattle Passes New Commercial Lease Protections For Small Businesses",
+      "link": "https://seattlemedium.com/seattle-passes-new-commercial-lease-protections-for-small-businesses/",
+      "published": "2026-12-23T14:15:00Z",
+      "source": "Seattle Medium",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:22:59Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "WEATHER, TRANSIT, TRAFFIC: Pre-holiday Wednesday info",
+      "link": "https://westseattleblog.com/2026/12/weather-transit-traffic-pre-holiday-wednesday-info/",
+      "published": "2026-12-23T14:03:37Z",
+      "source": "West Seattle Blog",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Traffic & Transit"
+    },
+    {
+      "headline": "Bainbridge Island Finally Approves Long-Delayed Growth Plan",
+      "link": "https://www.theurbanist.org/bainbridge-island-finally-approves-long-delayed-growth-plan/",
+      "published": "2026-12-23T14:00:00Z",
+      "source": "The Urbanist",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:22:57Z",
+      "category": "Development & Housing"
+    },
+    {
+      "headline": "Bipartisan Bill Would Ban Cellphone Use In Washington Schools",
+      "link": "https://seattlemedium.com/bipartisan-bill-would-ban-cellphone-use-in-washington-schools/",
+      "published": "2026-12-23T14:00:00Z",
+      "source": "Seattle Medium",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:22:59Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "SEA Airport heads into busiest days of 2026 holiday travel",
+      "link": "https://www.king5.com/article/travel/sea-airport-busiest-days-2026-holiday-travel/281-d5e8fc53-29f5-4ede-a48b-efe8f0cccdc4",
+      "published": "2026-12-23T13:55:46Z",
+      "source": "KING 5",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Traffic & Transit",
+      "local": true
+    },
+    {
+      "headline": "How to watch all the Christmas week NFL games | Week 16",
+      "link": "https://www.king5.com/article/sports/nfl/how-to-watch-nfl-games-week-16/507-dd542c2b-ca62-4ca3-8864-fb46cb39948f",
+      "published": "2026-12-23T13:00:10Z",
+      "source": "KING 5",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Storm system strengthens nationwide ahead of Christmas | Here are the states most impacted",
+      "link": "https://www.king5.com/article/weather/storm-system-national-weather-service-forecast/507-23e4996e-b461-4363-a08e-a5cfa58de016",
+      "published": "2026-12-23T12:56:28Z",
+      "source": "KING 5",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "Ballard residents fundraise for Jimothy statue after city drops decoration plan",
+      "link": "https://www.kiro7.com/news/local/ballard-residents-fundraise-jimothy-statue-after-city-drops-decoration-plan/4Z3GYSUS35F2HG6F2477SWKNIY/",
+      "published": "2026-12-23T12:03:20Z",
+      "source": "KIRO 7",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Mourners invited to leave flowers, messages on patrol vehicle for WSP Chief John Batiste",
+      "link": "https://www.kiro7.com/news/local/mourners-invited-leave-flowers-messages-patrol-vehicle-wsp-chief-john-batiste/ZURQEZTH2VCLRO6D37SIKT23YI/",
+      "published": "2026-12-23T12:03:07Z",
+      "source": "KIRO 7",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Woman wanted in 2 hit-and-runs arrested after crashing into Kitsap County deputy’s patrol car",
+      "link": "https://www.kiro7.com/news/local/woman-wanted-2-hit-and-runs-arrested-after-crashing-into-kitsap-county-deputys-patrol-car/F4LMTNHIHFDV5IKUURZATHUKAI/",
+      "published": "2026-12-23T12:02:40Z",
+      "source": "KIRO 7",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Seattle weather: Showers increase Wednesday, evening heavy mountain snow",
+      "link": "https://www.fox13seattle.com/weather/seattle-weather-showers-increase-wednesday-evening-heavy-mountain-snow",
+      "published": "2026-12-23T12:00:03Z",
+      "source": "FOX 13 Seattle",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "Power restored to Cougar Mountain Zoo; staff worked ‘around the clock’ to provide animal care",
+      "link": "https://www.kiro7.com/news/local/power-restored-cougar-mountain-zoo-staff-worked-around-clock-provide-animal-care/PGCJJ7KEERGFXJWNSDC6A5PCH4/",
+      "published": "2026-12-23T11:55:18Z",
+      "source": "KIRO 7",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Clint Eastwood, dead at 96, had deep Seattle ties and a brush with death out of Sand Point",
+      "link": "https://www.kiro7.com/news/local/clint-eastwood-dead-96-had-deep-seattle-ties-brush-with-death-out-sand-point/CF4UDIYGN5HZFMT3CXJRFUKRS4/",
+      "published": "2026-12-23T11:33:19Z",
+      "source": "KIRO 7",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Sports world figures we lost in 2026, from Olympic icons to pioneering champions",
+      "link": "https://www.king5.com/article/news/year-in-review/sports-figures-who-died-in-2026/507-1649207c-75fd-4771-bcbe-0f671bb1e773",
+      "published": "2026-12-23T10:56:15Z",
+      "source": "KING 5",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Where is Santa Claus right now? NORAD tracks for 71st year",
+      "link": "https://www.king5.com/article/news/nation-world/norad-santa-christmas-tracker-where-is-santa-now-2026/507-6014ece4-0629-4fc3-bf3d-59f17836bcd4",
+      "published": "2026-12-23T10:42:20Z",
+      "source": "KING 5",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Is Christmas Eve a federal holiday? Here's what to know",
+      "link": "https://www.king5.com/article/news/nation-world/is-christmas-eve-federal-holiday-what-to-know/507-213e5aa6-30c8-425b-b9ab-5de2009dcfd9",
+      "published": "2026-12-23T10:37:09Z",
+      "source": "KING 5",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Remembering Clint Eastwood: Where to stream his movies",
+      "link": "https://www.king5.com/article/news/nation-world/clint-eastwood-stream-dirty-harry-good-the-bad-and-the-ugly/507-5ea71cdc-ef12-401e-880f-a8eec2fcb1c6",
+      "published": "2026-12-23T10:24:15Z",
+      "source": "KING 5",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "WEST SEATTLE CRIME WATCH: More SW Brandon gunfire",
+      "link": "https://westseattleblog.com/2026/12/west-seattle-crime-watch-more-sw-brandon-gunfire/",
+      "published": "2026-12-23T10:01:15Z",
+      "source": "West Seattle Blog",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Relentless Edmonds-Woodway girls basketball overwhelms Snohomish",
+      "link": "https://www.heraldnet.com/2026/12/22/relentless-edmonds-woodway-girls-basketball-overwhelms-snohomish/",
+      "published": "2026-12-23T07:00:00Z",
+      "source": "The Daily Herald (Everett)",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:02Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Prep basketball: Isabella Calixto’s 24 leads Jackson past Bothell",
+      "link": "https://www.heraldnet.com/2026/12/22/prep-basketball-isabella-calixtos-24-leads-jackson-past-bothell/",
+      "published": "2026-12-23T06:54:00Z",
+      "source": "The Daily Herald (Everett)",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:02Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "FOLLOWUP: Artist explains what’s next in bringing fishing-boat sculpture Paragon back to West Marginal Way SW",
+      "link": "https://westseattleblog.com/2026/12/followup-artist-explains-whats-next-in-bringing-fishing-boat-sculpture-paragon-back-to-west-marginal-way-sw/",
+      "published": "2026-12-23T06:49:40Z",
+      "source": "West Seattle Blog",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Seattle Kraken drop 4th straight, fall 5-2 to Sharks",
+      "link": "https://www.fox13seattle.com/sports/kraken-drop-4th-straight-fall-5-2-sharks",
+      "published": "2026-12-23T06:28:23Z",
+      "source": "FOX 13 Seattle",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Snoqualmie, WA residents without power more than 48 hours after snowstorm",
+      "link": "https://www.fox13seattle.com/news/snoqualmie-without-power-48-hours",
+      "published": "2026-12-23T05:44:08Z",
+      "source": "FOX 13 Seattle",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "Arnold Schwarzenegger, Viola Davis, James Gunn and others honor Clint Eastwood after his death",
+      "link": "https://www.king5.com/article/news/nation-world/clint-eastwood-dead-tributes/507-fdc5ffd7-e9aa-4d79-a0f4-012b4050d64f",
+      "published": "2026-12-23T04:06:16Z",
+      "source": "KING 5",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "WEST SEATTLE CHRISTMAS LIGHTS: Moose sighting",
+      "link": "https://westseattleblog.com/2026/12/west-seattle-christmas-lights-moose-sighting/",
+      "published": "2026-12-23T03:56:44Z",
+      "source": "West Seattle Blog",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Outlaws, cowboys and cops: Here's a look back at Clint Eastwood's biggest movies as actor and director",
+      "link": "https://www.king5.com/article/news/nation-world/clint-eastwood-movies-biggest-roles-actor-director/507-678d5eaf-096d-48f9-9c82-824d6155f929",
+      "published": "2026-12-23T03:48:39Z",
+      "source": "KING 5",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "‘It’s extremely dire’: Nurses warn low pay and short staffing are putting patient care at risk",
+      "link": "https://www.king5.com/article/news/health/its-extremely-dire-nurses-warn-low-pay-and-short-staffing-are-putting-patient-care-at-risk/281-66c82dd9-9fe3-4a78-83ea-950da7506ac7",
+      "published": "2026-12-23T03:13:58Z",
+      "source": "KING 5",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "FOLLOWUP: Crews work on two transportation projects in Fauntleroy ferry-dock vicinity",
+      "link": "https://westseattleblog.com/2026/12/followup-crews-work-on-two-transportation-projects-in-fauntleroy-ferry-dock-vicinity/",
+      "published": "2026-12-23T03:01:49Z",
+      "source": "West Seattle Blog",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Byron Murphy II's breakout season nearing Seattle Seahawks milestone",
+      "link": "https://www.fox13seattle.com/sports/murphy-breakout-season-nearing-seahawks-milestone",
+      "published": "2026-12-23T03:00:29Z",
+      "source": "FOX 13 Seattle",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Clint Eastwood, legendary actor and director, dead at 96",
+      "link": "https://www.king5.com/article/news/nation-world/clint-eastwood-dies-96/507-e07ec7a1-1e36-4c62-a62f-26230a8e7915",
+      "published": "2026-12-23T02:38:10Z",
+      "source": "KING 5",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Indigenous voices work to tell Route 66's overlooked stories",
+      "link": "https://www.cascadepbs.org/show/newshour/extras/native-roots-1797978396/",
+      "published": "2026-12-23T02:00:59Z",
+      "source": "Cascade PBS / Crosscut",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:22:55Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Issaquah, WA neighbors face outages, downed trees days before Christmas",
+      "link": "https://www.fox13seattle.com/news/issaquah-outages-downed-trees-christmas",
+      "published": "2026-12-23T02:00:27Z",
+      "source": "FOX 13 Seattle",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Trump's plan to sell Red Cross HQ draws scrutiny",
+      "link": "https://www.cascadepbs.org/show/newshour/extras/controversial-sale-1797969584/",
+      "published": "2026-12-23T01:45:21Z",
+      "source": "Cascade PBS / Crosscut",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:22:55Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "'I never want to do this again': Seattle superintendent opens up about school closures",
+      "link": "https://www.king5.com/article/news/education/i-never-want-to-do-this-again-seattle-superintendent-opens-up-about-school-closures/281-2e20b8c3-70e3-478d-acfb-9573eea07d86",
+      "published": "2026-12-23T01:34:27Z",
+      "source": "KING 5",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "Researchers race to save shrinking osprey populations",
+      "link": "https://www.cascadepbs.org/show/newshour/extras/saving-ospreys-1797978344/",
+      "published": "2026-12-23T01:30:21Z",
+      "source": "Cascade PBS / Crosscut",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:22:55Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Archaeologists in Greece uncover ancient mosaic at site where Aristotle taught Alexander the Great",
+      "link": "https://www.king5.com/article/news/nation-world/archaeologists-greece-ancient-mosaic-aristotle-alexander/507-dd9e11f1-c3aa-43e1-b366-5431b7816d3c",
+      "published": "2026-12-23T01:20:10Z",
+      "source": "KING 5",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Stranded buses, $200 Ubers and downed trees: Seattle transit recovers after winter blast",
+      "link": "https://www.fox13seattle.com/news/seattle-transit-recovers-winter",
+      "published": "2026-12-23T00:56:18Z",
+      "source": "FOX 13 Seattle",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Traffic & Transit",
+      "local": true
+    },
+    {
+      "headline": "Travel woes continue at Sea-Tac Airport days after Seattle snowstorm",
+      "link": "https://www.fox13seattle.com/news/travel-woes-sea-tac-snowstorm",
+      "published": "2026-12-23T00:45:27Z",
+      "source": "FOX 13 Seattle",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "Mail carrier held at gunpoint, postal van stolen in Bellevue, WA",
+      "link": "https://www.fox13seattle.com/news/mail-carrier-held-gunpoint-bellevue",
+      "published": "2026-12-23T00:31:18Z",
+      "source": "FOX 13 Seattle",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "WSDOT to auction century-old 3-bedroom house in Montlake",
+      "link": "https://www.king5.com/article/news/community/transportation/wsdot-to-auction-century-old-3-bedroom-house-in-montlake/281-0e4590bc-be70-47b8-a7ce-207dc9c3bb2e",
+      "published": "2026-12-23T00:19:55Z",
+      "source": "KING 5",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:23:00Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "December 22, 2026 - PBS News Hour full episode",
+      "link": "https://www.cascadepbs.org/show/newshour/episode/december-22-2026-pbs-news-hour-full-episode-1797915601/",
+      "published": "2026-12-23T00:00:53Z",
+      "source": "Cascade PBS / Crosscut",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:22:55Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Wave of illnesses puts a damper on some holiday celebrations",
+      "link": "https://www.cascadepbs.org/show/newshour/extras/sick-season-1797969454/",
+      "published": "2026-12-23T00:00:53Z",
+      "source": "Cascade PBS / Crosscut",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:22:55Z",
+      "category": "Food & Events",
+      "local": true
+    },
     {
       "headline": "Dickmatized",
       "link": "https://www.thestranger.com/savage-love/dickmatized/",
@@ -160,6 +807,16 @@
       "local": true
     },
     {
+      "headline": "Preview of American Amazon: Secret Rivers",
+      "link": "https://www.cascadepbs.org/show/nature/trailers/about-american-amazon-secret-rivers/",
+      "published": "2026-12-22T22:45:25Z",
+      "source": "Cascade PBS / Crosscut",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:22:55Z",
+      "category": "Other",
+      "local": true
+    },
+    {
       "headline": "Fire in Kent damages Riverwood Apartments along Russell Road",
       "link": "https://www.rentonreporter.com/2026/12/22/fire-in-kent-damages-riverwood-apartments-along-russell-road/",
       "published": "2026-12-22T22:36:00Z",
@@ -176,6 +833,16 @@
       "area": "Seattle",
       "fetched_at": "2026-12-23T00:02:19Z",
       "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Patient Spotlight: Brittany’s Journey to Finding Answers at ICHS Holly Park",
+      "link": "https://iexaminer.org/patient-spotlight-brittanys-journey-to-finding-answers-at-ichs-holly-park/",
+      "published": "2026-12-22T22:30:06Z",
+      "source": "International Examiner",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:22:59Z",
+      "category": "Health",
       "local": true
     },
     {
@@ -234,6 +901,16 @@
       "source": "Cascade PBS / Crosscut",
       "area": "Seattle",
       "fetched_at": "2026-12-23T00:02:16Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Preview of American Amazon: Hidden Forests",
+      "link": "https://www.cascadepbs.org/show/nature/trailers/about-american-amazon-hidden-forests/",
+      "published": "2026-12-22T21:30:21Z",
+      "source": "Cascade PBS / Crosscut",
+      "area": "Seattle",
+      "fetched_at": "2026-12-23T17:22:55Z",
       "category": "Other",
       "local": true
     },
@@ -16223,817 +16900,6 @@
       "area": "Seattle",
       "fetched_at": "2026-12-10T01:00:13Z",
       "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "¡Por fin, Capitol Hill! — Fire Tacos & Cantina ready to bring birria and brunch to former Coastal Kitchen space",
-      "link": "https://www.capitolhillseattle.com/2026/12/por-fin-capitol-hill-fire-tacos-cantina-ready-to-bring-birria-and-brunch-to-former-coastal-kitchen-space/",
-      "published": "2026-12-09T17:15:43Z",
-      "source": "Capitol Hill Seattle Blog",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:12Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Here's how to submit an online wish to be released in Times Square at midnight on New Year's Eve",
-      "link": "https://www.king5.com/article/news/nation-world/new-year-wish-times-square-submission-2027/507-9e4280a0-ccf0-4d5d-bdd0-a55a7f9206ec",
-      "published": "2026-12-09T17:11:53Z",
-      "source": "KING 5",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:13Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Flavia: Girl Detective",
-      "link": "https://www.cascadepbs.org/show/flicks/episode/flavia-girl-detective-j2wdk3/",
-      "published": "2026-12-09T17:01:09Z",
-      "source": "Cascade PBS / Crosscut",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:09Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "City Council notes: A new Boylston Ave landmark, Seattle Transportation Benefit District sales tax, ‘Orca appeal’",
-      "link": "https://www.capitolhillseattle.com/2026/12/city-council-notes-a-new-boylston-ave-landmark-seattle-transportation-benefit-district-sales-tax-orca-appeal/",
-      "published": "2026-12-09T17:00:29Z",
-      "source": "Capitol Hill Seattle Blog",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:12Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Hate crime charges under investigation in Broadway assault",
-      "link": "https://www.capitolhillseattle.com/2026/12/hate-crime-charges-under-investigation-in-broadway-assault/",
-      "published": "2026-12-09T16:59:39Z",
-      "source": "Capitol Hill Seattle Blog",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:12Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Shooting at SeaTac, WA, Airbnb house party leaves one injured",
-      "link": "https://www.fox13seattle.com/news/shooting-seatac-airbnb-house-party",
-      "published": "2026-12-09T16:54:38Z",
-      "source": "FOX 13 Seattle",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:14Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Tukwila police arrest suspect at nearby apartment complex after deadly stabbing",
-      "link": "https://www.king5.com/article/news/crime/tukwila-police-arrest-suspect-nearby-apartment-complex-deadly-stabbing/281-0f72e19a-80cc-41dd-82df-a21f7c282d8b",
-      "published": "2026-12-09T16:43:24Z",
-      "source": "KING 5",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:13Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "How to watch this week's NFL games | Week 14",
-      "link": "https://www.king5.com/article/sports/nfl/how-to-watch-nfl-games-week-14/507-1b6b645e-4942-46b7-bcb9-283e40033c48",
-      "published": "2026-12-09T16:37:55Z",
-      "source": "KING 5",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:13Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "German AI business intelligence firm that tracks brand reputation opens Seattle office",
-      "link": "https://www.geekwire.com/2026/german-company-that-tracks-what-ai-chatbots-say-about-brands-opens-seattle-office/",
-      "published": "2026-12-09T16:32:23Z",
-      "source": "GeekWire",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:14Z",
-      "category": "Business"
-    },
-    {
-      "headline": "NBA commissioner drops more hints about Sonics return",
-      "link": "https://www.heraldnet.com/2026/12/09/nba-commissioner-drops-more-hints-about-sonics-return/",
-      "published": "2026-12-09T16:15:00Z",
-      "source": "The Daily Herald (Everett)",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:16Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Seattle Council Grants 'Orca Appeal' Carve-Out",
-      "link": "https://www.theurbanist.org/seattle-council-grants-orca-appeal-carve-out/",
-      "published": "2026-12-09T16:09:05Z",
-      "source": "The Urbanist",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:11Z",
-      "category": "Development & Housing"
-    },
-    {
-      "headline": "Slog AM: Iran Shuts Down, Steven Cheung Leaves Trump, and Rainier Releases Non-Alcoholic Beer",
-      "link": "https://www.thestranger.com/slog-am/slog-am-iran-shuts-down-steven-cheung-leaves-trump-and-rainier-releases-non-alcoholic-beer/",
-      "published": "2026-12-09T15:53:09Z",
-      "source": "The Stranger",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:10Z",
-      "category": "Weather"
-    },
-    {
-      "headline": "Just over half of US full-time workers earned a living wage in 2025, study finds",
-      "link": "https://www.king5.com/article/news/nation-world/just-over-half-us-full-time-workers-earned-living-wage-2025-study-finds/507-141496da-070a-4fcb-b275-4878b0612027",
-      "published": "2026-12-09T15:49:26Z",
-      "source": "KING 5",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:13Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "Troopers investigate deadly crash involving pedestrian in Pierce County, WA",
-      "link": "https://www.fox13seattle.com/news/pedestrian-killed-sr512-crash-pierce-county",
-      "published": "2026-12-09T15:42:32Z",
-      "source": "FOX 13 Seattle",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:14Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "As schools debate whether to let kids use AI, this nonprofit is helping them learn how it works",
-      "link": "https://www.geekwire.com/2026/as-schools-debate-whether-to-let-kids-use-ai-this-nonprofit-is-helping-them-learn-how-it-works/",
-      "published": "2026-12-09T15:38:11Z",
-      "source": "GeekWire",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:14Z",
-      "category": "Education"
-    },
-    {
-      "headline": "Tonita Webb And Verity Credit Union Earn Industry Honors",
-      "link": "https://seattlemedium.com/tonita-webb-and-verity-credit-union-earn-industry-honors/",
-      "published": "2026-12-09T15:30:00Z",
-      "source": "Seattle Medium",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:12Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Washington STEM Marks 15 Years With Renewed Push For Educational And Economic Equity",
-      "link": "https://seattlemedium.com/washington-stem-marks-15-years-with-renewed-push-for-educational-and-economic-equity/",
-      "published": "2026-12-09T15:20:00Z",
-      "source": "Seattle Medium",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:12Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "O’Dea’s J’Shaun Wilson Caps Historic Football Season With State Rushing Record, Gatorade Honors",
-      "link": "https://seattlemedium.com/odeas-jshaun-wilson-caps-historic-football-season-with-state-rushing-record-gatorade-honors/",
-      "published": "2026-12-09T15:10:00Z",
-      "source": "Seattle Medium",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:12Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Strickland Elected Congressional Black Caucus Vice Chair, Expands Capitol Hill Influence",
-      "link": "https://seattlemedium.com/strickland-elected-congressional-black-caucus-vice-chair-expands-capitol-hill-influence/",
-      "published": "2026-12-09T15:00:00Z",
-      "source": "Seattle Medium",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:12Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Seattle King County NAACP Honors Civil Rights Legacy Of Lacy And Dorothy Steele, Carolyn Riley-Payne",
-      "link": "https://seattlemedium.com/seattle-king-county-naacp-honors-civil-rights-legacy-of-lacy-and-dorothy-steele-carolyn-riley-payne/",
-      "published": "2026-12-09T14:45:00Z",
-      "source": "Seattle Medium",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:12Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Feds sue over Washington's ICE agent mask ban, 'sanctuary' laws",
-      "link": "https://www.king5.com/article/news/politics/immigration-news/feds-sue-over-washington-ice-agent-mask-ban-sanctuary-laws/281-fea0a97d-3840-4ec3-8985-d0db467e41df",
-      "published": "2026-12-09T14:41:54Z",
-      "source": "KING 5",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:13Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Despite Being Behind Bars, Christopher Blackwell Works To Give Incarcerated People A Voice",
-      "link": "https://seattlemedium.com/despite-being-behind-bars-christopher-blackwell-works-to-give-incarcerated-people-a-voice/",
-      "published": "2026-12-09T14:30:00Z",
-      "source": "Seattle Medium",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:12Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Ferguson Appoints Mike North To Lead OMWBE",
-      "link": "https://seattlemedium.com/ferguson-appoints-mike-north-to-lead-omwbe/",
-      "published": "2026-12-09T14:15:00Z",
-      "source": "Seattle Medium",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:12Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Beyond The Pulpit: Celebrating Rev. Samuel McKinney’s Legacy Through Arts And Culture",
-      "link": "https://seattlemedium.com/beyond-the-pulpit-celebrating-rev-samuel-mckinneys-legacy-through-arts-and-culture/",
-      "published": "2026-12-09T14:00:00Z",
-      "source": "Seattle Medium",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:12Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "How AI Is Unlocking Science’s Biggest Mysteries",
-      "link": "https://www.cascadepbs.org/show/amanpour-co/extras/how-ai-is-unlocking-sciences-biggest-mysteries-esjyry/",
-      "published": "2026-12-09T13:45:50Z",
-      "source": "Cascade PBS / Crosscut",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:09Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "December 8, 2026",
-      "link": "https://www.cascadepbs.org/show/amanpour-co/episode/december-8-2026-vytlih/",
-      "published": "2026-12-09T13:45:50Z",
-      "source": "Cascade PBS / Crosscut",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:09Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Caffeine with a dimmer switch: Seattle startup Caffree raises $6M for enzyme-based decaf",
-      "link": "https://www.geekwire.com/2026/caffeine-with-a-dimmer-switch-seattle-startup-caffree-raises-6m-for-enzyme-based-decaf/",
-      "published": "2026-12-09T13:00:00Z",
-      "source": "GeekWire",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:14Z",
-      "category": "Health"
-    },
-    {
-      "headline": "Navy says aircraft carrier strike groups reported 14 suicides this year",
-      "link": "https://www.king5.com/article/news/nation-world/navy-says-aircraft-carrier-strike-groups-reported-14-suicides/507-0e77e12f-5432-49f7-935c-2da12c20c5e2",
-      "published": "2026-12-09T12:52:05Z",
-      "source": "KING 5",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:13Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "International Lobster offers a fresh take on lobster rolls from around the world",
-      "link": "https://iexaminer.org/international-lobster-offers-a-fresh-take-on-lobster-rolls-from-around-the-world/",
-      "published": "2026-12-09T12:42:56Z",
-      "source": "International Examiner",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T08:39:54Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Congress could delay making states pay for SNAP benefits based on errors in the food aid program",
-      "link": "https://www.king5.com/article/news/nation-world/congress-could-delay-making-states-pay-snap-benefits-errors-food-aid-program/507-3df5ef70-e241-45c6-9cb7-b1d367596cf8",
-      "published": "2026-12-09T11:48:37Z",
-      "source": "KING 5",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:13Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "'In Waves' cast, creators preview Netflix animated film",
-      "link": "https://www.king5.com/article/entertainment/in-the-spotlight/in-waves-netflix-animated-movie-stephanie-hsu-will-sharpe-phuong-mai-nguyen-aj-dungo/507-fcea6d88-4979-4f7b-89d7-3a126d9240b7",
-      "published": "2026-12-09T11:12:57Z",
-      "source": "KING 5",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:13Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Editorial cartoons for Wednesday, December 9",
-      "link": "https://www.heraldnet.com/2026/12/09/editorial-cartoons-for-wednesday-december-9/",
-      "published": "2026-12-09T09:30:00Z",
-      "source": "The Daily Herald (Everett)",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:16Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Yule Melt, A Storybook Nutcracker, a video game concert and more",
-      "link": "https://www.heraldnet.com/2026/12/09/yule-melt-a-storybook-nutcracker-a-video-game-concert-and-more/",
-      "published": "2026-12-09T09:30:00Z",
-      "source": "The Daily Herald (Everett)",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:16Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Welch: Put kids first in Olympia this session. Two bills show how.",
-      "link": "https://www.heraldnet.com/2026/12/09/welch-put-kids-first-in-olympia-this-session-two-bills-show-how/",
-      "published": "2026-12-09T09:30:00Z",
-      "source": "The Daily Herald (Everett)",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:16Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Meadowdale boys basketball steals win from Mountlake Terrace",
-      "link": "https://www.heraldnet.com/2026/12/09/meadowdale-boys-basketball-steals-win-from-mountlake-terrace/",
-      "published": "2026-12-09T08:25:00Z",
-      "source": "The Daily Herald (Everett)",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:16Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Washington bill would make stealing any pet a felony, regardless of the animal's cost",
-      "link": "https://www.king5.com/article/news/politics/state-politics/washington-bill-would-make-stealing-any-pet-felony-regardless-of-the-animals-cost/281-8b3559f2-1541-4cad-8ea5-8f2ce69d3b6c",
-      "published": "2026-12-09T07:10:25Z",
-      "source": "KING 5",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:13Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Prep boys basketball: Monroe survives Tomahawks on the road",
-      "link": "https://www.heraldnet.com/2026/12/08/prep-boys-basketball-monroe-survives-tomahawks-on-the-road/",
-      "published": "2026-12-09T06:42:00Z",
-      "source": "The Daily Herald (Everett)",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:16Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Prep girls basketball: Glacier Peak stays perfect, Riechelson shines",
-      "link": "https://www.heraldnet.com/2026/12/08/glacier-peak-stays-perfect-riechelson-shines/",
-      "published": "2026-12-09T06:31:00Z",
-      "source": "The Daily Herald (Everett)",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:16Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Prep boys wrestling: Shorecrest nets 17 pins in three-team meet",
-      "link": "https://www.heraldnet.com/2026/12/08/prep-boys-wrestling-shorecrest-nets-17-pins-in-three-team-meet/",
-      "published": "2026-12-09T06:30:00Z",
-      "source": "The Daily Herald (Everett)",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T01:00:16Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "“Snowed In” brings warm, cozy holiday energy to the stage",
-      "link": "https://iexaminer.org/snowed-in-brings-warm-cozy-holiday-energy-to-the-stage/",
-      "published": "2026-12-09T06:16:15Z",
-      "source": "International Examiner",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T08:39:54Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "International, multi-sectoral coalition protests JBLM for role in US militarism, violence, and forced migration",
-      "link": "https://iexaminer.org/international-multi-sectoral-coalition-protests-jblm-for-role-in-us-militarism-violence-and-forced-migration/",
-      "published": "2026-12-09T06:05:13Z",
-      "source": "International Examiner",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T08:39:54Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Surveillance camera debate renewed after Seattle OIG releases Real Time Crime Center report",
-      "link": "https://www.kiro7.com/news/local/surveillance-camera-debate-renewed-after-seattle-oig-releases-real-time-crime-center-report/6KS3EASJRFG27DMXOMO5D4UGAI/",
-      "published": "2026-12-09T04:22:46Z",
-      "source": "KIRO 7",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:51Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Did anyone win the Mega Millions $781M jackpot? Winning numbers for Tuesday, Dec. 8",
-      "link": "https://www.king5.com/article/news/nation-world/mega-millions-winning-jackpot-tuesday-december-8-2026/507-361dc4aa-5b11-4b67-b4bb-15a8b8b79efa",
-      "published": "2026-12-09T04:09:12Z",
-      "source": "KING 5",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:51Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Deputies arrest 40-year-old son in Thurston County, WA mother's homicide",
-      "link": "https://www.fox13seattle.com/news/man-arrested-mother-homicide",
-      "published": "2026-12-09T03:57:08Z",
-      "source": "FOX 13 Seattle",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:52Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Vote for The Herald’s Prep Athlete of the Week for Nov. 2-Dec. 5",
-      "link": "https://www.heraldnet.com/2026/12/08/vote-for-the-heralds-prep-athlete-of-the-week-for-nov-2-dec-5/",
-      "published": "2026-12-09T03:44:00Z",
-      "source": "The Daily Herald (Everett)",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:54Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "TikTok's 2026 year in review: Top moments, biggest songs, more",
-      "link": "https://www.king5.com/article/news/nation-world/tiktok-2026-year-in-review-top-moments-most-viewed-video-top-artist/507-10b5625c-3123-4c76-bae7-32447da29088",
-      "published": "2026-12-09T03:19:40Z",
-      "source": "KING 5",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:51Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Washington civil rights icon Billy Frank Jr. to be honored with statue at U.S. Capitol",
-      "link": "https://www.kiro7.com/news/local/washington-civil-rights-icon-billy-frank-jr-be-honored-us-capitol/P5PGAUC6XVHYXASA6KQEJZTUKM/",
-      "published": "2026-12-09T03:18:09Z",
-      "source": "KIRO 7",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:51Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "'Miracle' dog survives attack by 5 coyotes outside Monroe home",
-      "link": "https://www.king5.com/article/life/animals/miracle-dog-survives-attack-5-coyotes-outside-monroe-home/281-c1459ee8-ca33-47be-a118-13b90f2db6f7",
-      "published": "2026-12-09T03:13:35Z",
-      "source": "KING 5",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:51Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Graffiti, vandalism plaguing nearly 80 parks across Tacoma",
-      "link": "https://www.kiro7.com/news/local/graffiti-vandalism-plaguing-nearly-80-parks-across-tacoma/AX4G26H6ZBGVVPR7QZYNGKFX2Y/",
-      "published": "2026-12-09T03:08:42Z",
-      "source": "KIRO 7",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:51Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Apple grabs the rest of Meta’s former Seattle campus in year’s biggest office deal, report says",
-      "link": "https://www.geekwire.com/2026/apple-grabs-the-rest-of-metas-former-seattle-campus-in-years-biggest-office-deal-report-says/",
-      "published": "2026-12-09T02:57:05Z",
-      "source": "GeekWire",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:52Z",
-      "category": "Development & Housing"
-    },
-    {
-      "headline": "Willie Nelson, 93, jokes he's only going to post black and white photos to 'desensitize' fans",
-      "link": "https://www.king5.com/article/news/nation-world/willie-nelson-black-and-white-photos-desensitize/507-42b2635b-326b-4459-9b80-01c7e962fa29",
-      "published": "2026-12-09T02:32:27Z",
-      "source": "KING 5",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:51Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "WEST SEATTLE CHRISTMAS LIGHTS: See who’s behind North Admiral’s ‘Charlie Brown’ display, marking a milestone anniversary",
-      "link": "https://westseattleblog.com/2026/12/west-seattle-christmas-lights-see-whos-behind-north-admirals-charlie-brown-display-marking-a-milestone-anniversary/",
-      "published": "2026-12-09T02:25:50Z",
-      "source": "West Seattle Blog",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:51Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "House Democrats Finalize New Land Use Committee with All-Star Lineup",
-      "link": "https://www.theurbanist.org/house-democrats-finalize-new-land-use-committee-with-all-star-lineup/",
-      "published": "2026-12-09T02:12:56Z",
-      "source": "The Urbanist",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:49Z",
-      "category": "Development & Housing"
-    },
-    {
-      "headline": "Homelessness Authority Spent $3.2 Million on Temps In 3 Years, Paying Up to $335 an Hour",
-      "link": "https://publicola.com/2026/12/08/homelessness-authority-spent-3-2-million-on-temps-in-3-years-paying-up-to-335-an-hour/?utm_source=rss&utm_medium=rss&utm_campaign=homelessness-authority-spent-3-2-million-on-temps-in-3-years-paying-up-to-335-an-hour",
-      "published": "2026-12-09T02:11:16Z",
-      "source": "PubliCola",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:48Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Kirkland, WA man pleads not guilty in case involving 8-year-old girl at elementary school",
-      "link": "https://www.fox13seattle.com/news/kirkland-man-communication-with-minor",
-      "published": "2026-12-09T02:08:08Z",
-      "source": "FOX 13 Seattle",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:52Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Seattle's wait for Sonics continues as NBA delays expansion timeline",
-      "link": "https://www.fox13seattle.com/sports/seattles-sonics-nba-delays-expansion-timeline",
-      "published": "2026-12-09T02:07:58Z",
-      "source": "FOX 13 Seattle",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:52Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Statue of Washington state civil rights leader to be unveiled at U.S. Capitol",
-      "link": "https://www.king5.com/article/news/politics/state-politics/statue-of-washington-state-civil-rights-leader-to-be-unveiled-at-us-capitol/281-d9bcd5e5-5dfc-4730-9c22-7561b567b817",
-      "published": "2026-12-09T02:05:14Z",
-      "source": "KING 5",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:51Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "SIFF workers union calls for boycott, asks for solidarity amidst ongoing contract negotiations",
-      "link": "https://www.kiro7.com/news/siff-workers-union-calls-boycott-asks-solidarity-amidst-ongoing-contract-negotiations/6RG73PTQ6ZCNFNJNRRZXBVU47I/",
-      "published": "2026-12-09T02:00:46Z",
-      "source": "KIRO 7",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:51Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Washington blocks 1,000+ CBP accounts over data misuse concerns",
-      "link": "https://www.fox13seattle.com/news/washington-blocks-cbp-accounts-data-misuse",
-      "published": "2026-12-09T01:53:05Z",
-      "source": "FOX 13 Seattle",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:52Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Mayor Wilson authorizes CCTV expansion after audit finds ‘plausible’ benefits but ‘significant’ privacy implications",
-      "link": "https://iexaminer.org/mayor-wilson-authorizes-cctv-expansion-after-audit-finds-plausible-benefits-but-significant-privacy-implications/",
-      "published": "2026-12-09T01:47:59Z",
-      "source": "International Examiner",
-      "area": "Seattle",
-      "fetched_at": "2026-12-10T08:39:54Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Crash, car fire blocks I-5 lanes in Tacoma",
-      "link": "https://www.king5.com/article/traffic/traffic-news/crash-car-fire-blocks-interstate-5-lanes-tacoma/281-a00e8a70-9af8-4390-8f12-80ba7f094f82",
-      "published": "2026-12-09T01:47:34Z",
-      "source": "KING 5",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:51Z",
-      "category": "Traffic & Transit",
-      "local": true
-    },
-    {
-      "headline": "Seattle City Council unanimously backs doubled transit sales tax voters approved in November",
-      "link": "https://www.king5.com/article/news/community/transportation/seattle-city-council-unanimously-backs-doubled-transit-sales-tax-voters-approved-in-november/281-4a96c816-c5fc-41b9-af49-8da3cb90fe16",
-      "published": "2026-12-09T01:40:10Z",
-      "source": "KING 5",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:51Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Seattle watchdog calls for stronger privacy safeguards on police cameras, license plate readers",
-      "link": "https://www.king5.com/article/news/local/seattle-watchdog-calls-for-stronger-privacy-safeguards-police-cameras-license-plate-readers/281-78a304ec-0338-4aeb-86a6-d4f22e2beb6e",
-      "published": "2026-12-09T01:38:58Z",
-      "source": "KING 5",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:51Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Pelosi's farewell address caps nearly 40 years in Congress",
-      "link": "https://www.king5.com/article/news/nation-world/pelosis-farewell-address-40-years-congress/507-aed3d4c2-62a8-403f-a4a7-d81e289831f1",
-      "published": "2026-12-09T01:23:31Z",
-      "source": "KING 5",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:51Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Skagit County woman killed in suspected drunk driving crash the night before Thanksgiving",
-      "link": "https://www.king5.com/article/news/crime/skagit-county-woman-killed-in-suspected-drunk-driving-crash-the-night-before-thanksgiving/281-779dba06-603b-4a66-8f69-e06448872d12",
-      "published": "2026-12-09T01:19:59Z",
-      "source": "KING 5",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:51Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "News Wrap: Ocasio-Cortez announces 2028 bid for Senate",
-      "link": "https://www.cascadepbs.org/show/newshour/extras/news-wrap-1796759881/",
-      "published": "2026-12-09T01:15:29Z",
-      "source": "Cascade PBS / Crosscut",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:47Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Ballet's intense demands drive new focus on dancers' health",
-      "link": "https://www.cascadepbs.org/show/newshour/extras/ballet-wellness-1796760059/",
-      "published": "2026-12-09T01:15:29Z",
-      "source": "Cascade PBS / Crosscut",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:47Z",
-      "category": "Health",
-      "local": true
-    },
-    {
-      "headline": "No humbugs here: Patron this puppet musical of ‘Scrooge’ at RCT",
-      "link": "https://www.seattleweekly.com/2026/12/08/no-humbugs-here-patron-this-puppet-musical-of-scrooge-at-rct/",
-      "published": "2026-12-09T01:10:00Z",
-      "source": "Seattle Weekly",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:51Z",
-      "category": "Other"
-    },
-    {
-      "headline": "No humbugs here: Patron this puppet musical of ‘Scrooge’ at RCT",
-      "link": "https://www.bellevuereporter.com/2026/12/08/no-humbugs-here-patron-this-puppet-musical-of-scrooge-at-rct/",
-      "published": "2026-12-09T01:10:00Z",
-      "source": "Bellevue Reporter",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:53Z",
-      "category": "Other"
-    },
-    {
-      "headline": "No humbugs here: Patron this puppet musical of ‘Scrooge’ at RCT",
-      "link": "https://www.issaquahreporter.com/2026/12/08/no-humbugs-here-patron-this-puppet-musical-of-scrooge-at-rct/",
-      "published": "2026-12-09T01:10:00Z",
-      "source": "Issaquah Reporter",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:53Z",
-      "category": "Other"
-    },
-    {
-      "headline": "No humbugs here: Patron this puppet musical of ‘Scrooge’ at RCT",
-      "link": "https://www.kentreporter.com/2026/12/08/no-humbugs-here-patron-this-puppet-musical-of-scrooge-at-rct/",
-      "published": "2026-12-09T01:10:00Z",
-      "source": "Kent Reporter",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:53Z",
-      "category": "Other"
-    },
-    {
-      "headline": "No humbugs here: Patron this puppet musical of ‘Scrooge’ at RCT",
-      "link": "https://www.rentonreporter.com/2026/12/08/no-humbugs-here-patron-this-puppet-musical-of-scrooge-at-rct/",
-      "published": "2026-12-09T01:10:00Z",
-      "source": "Renton Reporter",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:54Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Oak Harbor teen charged in Tacoma extortion case",
-      "link": "https://www.fox13seattle.com/news/oak-harbor-teen-charged-tacoma-extortion",
-      "published": "2026-12-09T01:08:18Z",
-      "source": "FOX 13 Seattle",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:52Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Ferguson Further Limits the Feds’ Access To Washington’s Data on Immigrants",
-      "link": "https://www.thestranger.com/news/ferguson-further-limits-the-feds-access-to-washingtons-data-on-immigrants/",
-      "published": "2026-12-09T01:02:54Z",
-      "source": "The Stranger",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:48Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Why the cost of building new homes continues to surge",
-      "link": "https://www.cascadepbs.org/show/newshour/extras/the-cost-of-building-1796759955/",
-      "published": "2026-12-09T01:00:42Z",
-      "source": "Cascade PBS / Crosscut",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:47Z",
-      "category": "Development & Housing",
-      "local": true
-    },
-    {
-      "headline": "Blue wave gives Democrats new power in state politics",
-      "link": "https://www.cascadepbs.org/show/newshour/extras/power-shift-1796759991/",
-      "published": "2026-12-09T01:00:42Z",
-      "source": "Cascade PBS / Crosscut",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:47Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Space weapons fuel a new arms race",
-      "link": "https://www.cascadepbs.org/show/newshour/extras/weaponizing-space-1796760040/",
-      "published": "2026-12-09T01:00:42Z",
-      "source": "Cascade PBS / Crosscut",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:47Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "GOP at odds over how to avoid government shutdown",
-      "link": "https://www.cascadepbs.org/show/newshour/extras/shutdown-showdown-1796767563/",
-      "published": "2026-12-09T01:00:42Z",
-      "source": "Cascade PBS / Crosscut",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:47Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Lindsey Vonn shares healing update months after Milan Cortina Games fall, injury",
-      "link": "https://www.king5.com/article/news/nation-world/lindsey-vonn-healing-update-broken-leg-olympics-skier/507-7ba8db04-2879-48b4-afd8-0c869b60ef4e",
-      "published": "2026-12-09T00:56:29Z",
-      "source": "KING 5",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:51Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "UPDATE: Crash blocking lanes just east of West Seattle low bridge",
-      "link": "https://westseattleblog.com/2026/12/traffic-alert-crash-blocking-lanes-just-east-of-west-seattle-low-bridge/",
-      "published": "2026-12-09T00:46:38Z",
-      "source": "West Seattle Blog",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:51Z",
-      "category": "Traffic & Transit"
-    },
-    {
-      "headline": "Deputies arrest son in Thurston County woman's homicide",
-      "link": "https://www.king5.com/article/news/crime/deputies-arrest-son-thurston-county-woman-homicide/281-420a9e9b-1e8e-45fb-a09b-9534a13ab04b",
-      "published": "2026-12-09T00:31:32Z",
-      "source": "KING 5",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:51Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Olympia firefighters urge residents to prepare for strong winds, possible power outages",
-      "link": "https://www.kiro7.com/news/local/olympia-firefighters-urge-residents-prepare-strong-winds-possible-power-outages/WO3X5EPQTZDIZKS744IEURKPQY/",
-      "published": "2026-12-09T00:24:57Z",
-      "source": "KIRO 7",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:51Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Swedish Edmonds launches free naloxone kiosk",
-      "link": "https://www.heraldnet.com/2026/12/08/swedish-edmonds-launches-free-naloxone-kiosk/",
-      "published": "2026-12-09T00:21:00Z",
-      "source": "The Daily Herald (Everett)",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:54Z",
-      "category": "Other"
-    },
-    {
-      "headline": "CO2 leak reported at South Seattle building; Area reopened as crews monitor conditions",
-      "link": "https://www.kiro7.com/news/local/co2-leak-reported-south-seattle-building-area-reopened-crews-monitor-conditions/HC6ISDSCW5F6DCWE77JJ6DLREA/",
-      "published": "2026-12-09T00:10:04Z",
-      "source": "KIRO 7",
-      "area": "Seattle",
-      "fetched_at": "2026-12-09T04:23:51Z",
-      "category": "Other",
       "local": true
     }
   ],
