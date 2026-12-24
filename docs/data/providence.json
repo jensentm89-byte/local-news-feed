@@ -1,11 +1,714 @@
 {
-  "generated_at": "2026-12-23T23:58:01Z",
+  "generated_at": "2026-12-24T17:22:37Z",
   "name": "Providence, RI",
   "areas": [
     "Providence",
     "East Bay & Newport County"
   ],
   "articles": [
+    {
+      "headline": "Care New England reports $26.3M operating loss in fiscal 2026",
+      "link": "https://pbn.com/care-new-england-reports-26-3m-operating-loss-in-fiscal-2026/",
+      "published": "2026-12-24T17:15:11Z",
+      "source": "Providence Business News",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:16Z",
+      "category": "Health"
+    },
+    {
+      "headline": "Webster man nearly strikes police cruiser head-on, registers nearly four times the legal alcohol limit, police allege",
+      "link": "https://www.bostonglobe.com/2026/12/24/metro/webster-oui-arrest-four-times-legal-limit/",
+      "published": "2026-12-24T17:13:05Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Suspect at large in fatal shooting in Chicopee",
+      "link": "https://www.bostonglobe.com/2026/12/24/metro/chicopee-fatal-shooting/",
+      "published": "2026-12-24T17:04:47Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Here’s what stores are open, and which ones are closed, on Christmas Day",
+      "link": "https://www.bostonglobe.com/2026/12/24/business/christmas-whats-open-closed-stores/",
+      "published": "2026-12-24T17:03:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Dozens of flights from Logan Airport canceled ahead of storm expected to bring heavy rains, winds",
+      "link": "https://www.bostonglobe.com/2026/12/24/metro/logan-flight-cancellations-christmas-eve/",
+      "published": "2026-12-24T17:00:49Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "Juvenile passenger hospitalized with serious injuries after car crashes into utility pole, house in Norton",
+      "link": "https://www.bostonglobe.com/2026/12/24/metro/norton-car-crash-leaves-juvenile-hospitalized/",
+      "published": "2026-12-24T16:44:47Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Traffic & Transit",
+      "local": true
+    },
+    {
+      "headline": "UNH’s Mike Souza is returning to the Spengler Cup after all, this time as head coach of the US Collegiate Selects team",
+      "link": "https://www.bostonglobe.com/2026/12/24/sports/mike-souza-spengler-cup/",
+      "published": "2026-12-24T16:43:58Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Blind date: ‘A funny coincidence was both of us having worked for that mouse at Disney World’",
+      "link": "https://www.bostonglobe.com/2026/12/24/magazine/disney-laughter-blind-date/",
+      "published": "2026-12-24T16:41:37Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Smiley vetoes Providence right-turn-on-red ban",
+      "link": "https://pbn.com/smiley-vetoes-providence-right-turn-on-red-ban/",
+      "published": "2026-12-24T16:41:23Z",
+      "source": "Providence Business News",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:16Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Grandparenting across the political divide",
+      "link": "https://www.bostonglobe.com/2026/12/24/magazine/grandparents-liberal-conservative-kinship/",
+      "published": "2026-12-24T16:41:20Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Condos in Newton and Revere that make it easy to keep a popular New Year’s resolution",
+      "link": "https://www.bostonglobe.com/2026/12/24/magazine/condo-revere-newton-fitness/",
+      "published": "2026-12-24T16:40:27Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Development & Housing",
+      "local": true
+    },
+    {
+      "headline": "A jam space with a dark and moody design elevates instruments as art",
+      "link": "https://www.bostonglobe.com/2026/12/24/magazine/music-studio-office-lounge/",
+      "published": "2026-12-24T16:39:36Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "From hiring decisions to the European trip of a lifetime, Globe readers weigh in",
+      "link": "https://www.bostonglobe.com/2026/12/24/magazine/comments-resume-alps-workplace-perks/",
+      "published": "2026-12-24T16:38:57Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Business",
+      "local": true
+    },
+    {
+      "headline": "Blame the economy or soaring pet ownership costs, but Mass. has a dog problem",
+      "link": "https://www.bostonglobe.com/2026/12/24/metro/dog-adoption-massachusetts/",
+      "published": "2026-12-24T16:34:51Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Business",
+      "local": true
+    },
+    {
+      "headline": "Santa stops to visit babies in NICU at Women & Infants",
+      "link": "https://www.wpri.com/news/its-good-news/santa-stops-to-visit-babies-in-nicu-at-women-infants/",
+      "published": "2026-12-24T16:33:28Z",
+      "source": "WPRI 12",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:16Z",
+      "category": "Other"
+    },
+    {
+      "headline": "How Trump found a UN partner for his deportation campaign",
+      "link": "https://www.bostonglobe.com/2026/12/24/nation/trump-united-nations-deportations/",
+      "published": "2026-12-24T16:18:34Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Tommy DeVito’s father says he’s the one who told agent Sean Stellato to tone things down",
+      "link": "https://www.bostonglobe.com/2026/12/24/sports/tommy-devito-sean-stellato-patriots/",
+      "published": "2026-12-24T16:01:37Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Warwick Neck Lighthouse sells for $1.74M at auction",
+      "link": "https://pbn.com/warwick-neck-lighthouse-sells-for-1-74m-at-auction/",
+      "published": "2026-12-24T15:59:52Z",
+      "source": "Providence Business News",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:16Z",
+      "category": "Development & Housing"
+    },
+    {
+      "headline": "Woman hurt after crashing into Woonsocket business",
+      "link": "https://www.wpri.com/news/local-news/blackstone-valley/woman-hurt-after-crashing-into-woonsocket-business/",
+      "published": "2026-12-24T15:52:59Z",
+      "source": "WPRI 12",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:16Z",
+      "category": "Traffic & Transit"
+    },
+    {
+      "headline": "‘I want to be the teller of a good story’: Bishop Julia Whitworth takes us to church",
+      "link": "https://www.bostonglobe.com/2026/12/24/opinion/christmas-christian-religion-faith-holidays-say-more-podcast/",
+      "published": "2026-12-24T15:51:18Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Ringleader of elder scam that stole $5 million by impersonating grandchildren sentenced to 9 years in prison",
+      "link": "https://www.bostonglobe.com/2026/12/24/metro/elder-scam-members-sentenced-massachusetts/",
+      "published": "2026-12-24T15:06:46Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "2 pets killed in Westerly townhouse fire",
+      "link": "https://www.wpri.com/news/local-news/south-county/2-pets-killed-in-westerly-townhouse-fire/",
+      "published": "2026-12-24T14:59:13Z",
+      "source": "WPRI 12",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:16Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "A Rhode Island ‘Twas the night before Christmas",
+      "link": "https://www.bostonglobe.com/2026/12/24/metro/rhode-island-twas-the-night-political-changes-and-community/",
+      "published": "2026-12-24T14:54:40Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Unemployment insurance changes increase overall costs for many R.I. employers in 2027",
+      "link": "https://pbn.com/unemployment-insurance-changes-increase-overall-costs-for-many-r-i-employers-in-2027/",
+      "published": "2026-12-24T14:50:09Z",
+      "source": "Providence Business News",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:16Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Greater Providence Chamber creates new advocacy leadership position",
+      "link": "https://pbn.com/greater-providence-chamber-creates-new-advocacy-leadership-position/",
+      "published": "2026-12-24T14:22:10Z",
+      "source": "Providence Business News",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:16Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "New CEO for Mass. hospital association is a familiar face",
+      "link": "https://www.bostonglobe.com/2026/12/24/business/mass-health-hospital-association/",
+      "published": "2026-12-24T14:15:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "Car slams into pole, home in Norton",
+      "link": "https://www.wpri.com/news/local-news/se-mass/car-slams-into-pole-home-in-norton/",
+      "published": "2026-12-24T14:07:19Z",
+      "source": "WPRI 12",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:16Z",
+      "category": "Other"
+    },
+    {
+      "headline": "‘Never give up’: Haverhill brothers earn all 144 Scouting America merit badges",
+      "link": "https://www.bostonglobe.com/2026/12/24/metro/haverhill-brothers-earn-144-scouting-merit-badges/",
+      "published": "2026-12-24T13:15:27Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "NH hosts one of the country’s longest-running ice climbing festivals",
+      "link": "https://www.bostonglobe.com/2026/12/24/lifestyle/nh-longest-running-ice-climbing-festivals/",
+      "published": "2026-12-24T13:00:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "MIT scientists show a surgery could help prosthetics feel like a natural extension of the body",
+      "link": "https://www.bostonglobe.com/2026/12/24/business/mit-study-prosthetics-robotics/",
+      "published": "2026-12-24T13:00:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "Shopping malls across Mass. are facing vastly different futures. Just look at Liberty Tree and Northshore.",
+      "link": "https://www.bostonglobe.com/2026/12/24/business/are-malls-still-relevant-massachusetts-it-depends-where-you-shop/",
+      "published": "2026-12-24T12:30:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Hockey coach pleads not guilty to assaulting referee during game in Attleboro",
+      "link": "https://www.bostonglobe.com/2026/12/24/metro/hockey-coach-accused-of-assaulting-referee-attleoboro/",
+      "published": "2026-12-24T12:07:37Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Last traditional lighthouse built in Rhode Island sells for $1.74 million to private bidder. See inside.",
+      "link": "https://www.bostonglobe.com/2026/12/24/metro/warwick-neck-lighthouse-sold-private-bidder/",
+      "published": "2026-12-24T11:00:01Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "URI men’s basketball coach retains title of R.I.’s highest paid state employee",
+      "link": "https://www.bostonglobe.com/2026/12/24/metro/rhode-island-highest-paid-state-employees/",
+      "published": "2026-12-24T11:00:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Three free movies to stream now",
+      "link": "https://www.bostonglobe.com/2026/12/24/arts/free-movies-to-stream/",
+      "published": "2026-12-24T11:00:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Six Providence-area theater productions that took a risk in 2026",
+      "link": "https://www.bostonglobe.com/2026/12/24/metro/ri-year-end-review-theater-productions-2026/",
+      "published": "2026-12-24T10:55:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Roberson comes home to Providence as the city’s next police chief",
+      "link": "https://www.bostonglobe.com/2026/12/24/metro/ri-roberson-new-providence-police-chief/",
+      "published": "2026-12-24T10:55:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Bally’s prepares for smoking ban by creating a smoking lounge in its Lincoln casino",
+      "link": "https://www.bostonglobe.com/2026/12/24/metro/rhode-island-casinos-enclosed-smoking-lounge-new-rules-2027/",
+      "published": "2026-12-24T10:55:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "The best of the best of this year’s books",
+      "link": "https://www.bostonglobe.com/2026/12/24/newsletters/starting-point-best-books/",
+      "published": "2026-12-24T10:33:26Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "‘Right away, we knew it was weird’: The discovery of an unknown bird has the URI campus aflutter",
+      "link": "https://www.bostonglobe.com/2026/12/24/metro/mysterious-bird-discovery-rhode-island/",
+      "published": "2026-12-24T10:30:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "10 new and classic movies and TV shows to stream this holiday weekend",
+      "link": "https://www.bostonglobe.com/2026/12/24/arts/movies-tv-streaming-christmas-weekend/",
+      "published": "2026-12-24T10:30:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "After missing another practice, TreVeyon Henderson’s return appears uncertain",
+      "link": "https://www.bostonglobe.com/2026/12/24/sports/patriots-treveyon-henderson-misses-practice-return/",
+      "published": "2026-12-24T10:00:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "After classic win over KC, can Patriots keep it going vs. Jets, plus players to watch, and a prediction",
+      "link": "https://www.bostonglobe.com/2026/12/24/sports/patriots-jets-preview-prediction/",
+      "published": "2026-12-24T10:00:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Globe Schools Insider: A wild No. 1 vs. No. 2 boys’ basketball showdown, plus all the OT winners",
+      "link": "https://www.bostonglobe.com/2026/12/24/sports/globe-schools-insider-highlights-takeaways/",
+      "published": "2026-12-24T10:00:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "From the stands, Bruins dad Vic DiPietro is living the dream, watching his son Mikey play in the NHL",
+      "link": "https://www.bostonglobe.com/2026/12/24/sports/bruins-goalie-mikey-dipietro-father-vic/",
+      "published": "2026-12-24T10:00:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Today in history: World War I ‘Christmas truce’ begins",
+      "link": "https://www.bostonglobe.com/2026/12/24/metro/today-history-world-war-i-christmas-truce-begins/",
+      "published": "2026-12-24T09:10:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Where is Santa? Track his journey with NORAD",
+      "link": "https://www.wpri.com/holidays/where-is-santa-track-his-journey-with-norad-2026/",
+      "published": "2026-12-24T09:00:00Z",
+      "source": "WPRI 12",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:16Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Five policy wins that made us better off in 2026",
+      "link": "https://www.bostonglobe.com/2026/12/24/opinion/epstein-democrats-mamdani-housing-citizenship/",
+      "published": "2026-12-24T08:00:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Eastern Mass. girls’ basketball: Players of the Week for Dec. 16-22",
+      "link": "https://www.bostonglobe.com/2026/12/24/sports/miaa-girls-basketball-players-of-the-week/",
+      "published": "2026-12-24T08:00:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "Globe Top 20 girls’ basketball poll: Norwood, Archbishop Williams on the rise",
+      "link": "https://www.bostonglobe.com/2026/12/24/sports/miaa-girls-basketball-rankings-globe-top-20/",
+      "published": "2026-12-24T08:00:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "With a toughness only older brothers can imbue, Denai Williams has strengthened Natick girls’ basketball",
+      "link": "https://www.bostonglobe.com/2026/12/24/sports/natick-girls-basketball-denai-williams/",
+      "published": "2026-12-24T08:00:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "AI peer review is a blunt, sometimes faulty, instrument",
+      "link": "https://www.bostonglobe.com/2026/12/24/opinion/letters-ai-peer-review-blunt-tool-scientific-research/",
+      "published": "2026-12-24T07:30:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "The issue is wage and wealth inequity, not ‘affordability’",
+      "link": "https://www.bostonglobe.com/2026/12/24/opinion/letters-wage-wealth-gaps-affordability-new-congress/",
+      "published": "2026-12-24T07:20:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "After closing practice, MGB will have 10,000 patients to check in on",
+      "link": "https://www.bostonglobe.com/2026/12/24/opinion/letters-mgb-closing-downtown-primary-care-practice/",
+      "published": "2026-12-24T07:10:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "Disorder in the court: Trump’s DOJ lawyers are not blameless",
+      "link": "https://www.bostonglobe.com/2026/12/24/opinion/letters-justice-dept-lawyers-poor-performance/",
+      "published": "2026-12-24T07:00:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Some retailers cut costs to avoid holiday price hikes that might turn off US shoppers",
+      "link": "https://www.bostonglobe.com/2026/12/24/nation/retailers-holiday-shopping/",
+      "published": "2026-12-24T05:10:44Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "The little white lie in the big red suit",
+      "link": "https://www.bostonglobe.com/2026/12/24/metro/santa-claus-psychology-conversation-debate-magic/",
+      "published": "2026-12-24T05:01:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "In Chelsea, a Christmas story for the age of ICE",
+      "link": "https://www.bostonglobe.com/2026/12/24/metro/chelsea-christmas-story-immigration/",
+      "published": "2026-12-24T05:01:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Everyone in community is invited except one couple",
+      "link": "https://www.bostonglobe.com/2026/12/24/lifestyle/everyone-community-is-invited-except-one-couple/",
+      "published": "2026-12-24T05:00:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Ademola Ajoa steal, Elkin Pena finish lifts No. 2 Central Catholic past No. 1 Andover in MVC thriller",
+      "link": "https://www.bostonglobe.com/2026/12/23/sports/central-catholic-andover-boys-basketball/",
+      "published": "2026-12-24T04:30:00Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Celtics make late push to force overtime, win their 10th in a row",
+      "link": "https://www.bostonglobe.com/2026/12/23/sports/celtics-trail-blazers-td-garden/",
+      "published": "2026-12-24T03:53:43Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Prosecutors in Lindsay Clancy’s murder case want to tamp down media access, sequester jurors during retrial in March",
+      "link": "https://www.bostonglobe.com/2026/12/23/metro/lindsay-clancy-murder-case-retrial-media/",
+      "published": "2026-12-24T03:39:51Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Police seek owner of dog found in zipped tote bag",
+      "link": "https://www.wpri.com/new-england/massachusetts/police-seek-owner-of-dog-found-in-zipped-up-tote-bag/",
+      "published": "2026-12-24T03:34:14Z",
+      "source": "WPRI 12",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:16Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Tiverton estate on more than 7 acres sells for $2.15M",
+      "link": "https://pbn.com/tiverton-estate-on-more-than-7-acres-sells-for-2-15m/",
+      "published": "2026-12-24T03:30:38Z",
+      "source": "Providence Business News",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:16Z",
+      "category": "Development & Housing"
+    },
+    {
+      "headline": "Framingham hiker rescued from Mount Liberty in the White Mountains",
+      "link": "https://www.bostonglobe.com/2026/12/23/metro/hiker-mount-liberty-nh-rescue-white-mountains/",
+      "published": "2026-12-24T03:23:35Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Five Questions With: Alex Mitchell",
+      "link": "https://pbn.com/five-questions-with-alex-mitchell/",
+      "published": "2026-12-24T03:20:08Z",
+      "source": "Providence Business News",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:16Z",
+      "category": "Development & Housing"
+    },
+    {
+      "headline": "Block Island home overlooking Great Salt Pond sells for $3.35M",
+      "link": "https://pbn.com/block-island-home-overlooking-great-salt-pond-sells-for-3-35m/",
+      "published": "2026-12-24T03:10:30Z",
+      "source": "Providence Business News",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:16Z",
+      "category": "Development & Housing"
+    },
+    {
+      "headline": "Robert Eisenman, who helped unlock the Dead Sea Scrolls, dies at 89",
+      "link": "https://www.bostonglobe.com/2026/12/23/metro/robert-eisenman-dead-sea-scrolls/",
+      "published": "2026-12-24T03:04:24Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Bristol water-view estate on Poppasquash Point sells for $2.95M",
+      "link": "https://pbn.com/bristol-water-view-estate-on-poppasquash-point-sells-for-2-95m/",
+      "published": "2026-12-24T03:00:02Z",
+      "source": "Providence Business News",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:16Z",
+      "category": "Development & Housing"
+    },
+    {
+      "headline": "G-League Showcase a valuable experience for the Celtics’ Dillon Mitchell",
+      "link": "https://www.bostonglobe.com/2026/12/23/sports/celtics-g-league-showcase/",
+      "published": "2026-12-24T01:45:20Z",
+      "source": "Boston Globe Rhode Island",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Trump administration says the US and China agree to extend their trade truce for 6 months",
+      "link": "https://www.wpri.com/news/us-and-world/trump-administration-says-the-us-and-china-agree-to-extend-their-trade-truce-for-6-months/",
+      "published": "2026-12-24T00:07:28Z",
+      "source": "WPRI 12",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:16Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Fire aboard 110-foot fishing vessel challenges New Bedford firefighters",
+      "link": "https://www.wpri.com/news/local-news/se-mass/fire-110-foot-fishing-vessel-challenges-new-bedford-crews/",
+      "published": "2026-12-23T23:57:05Z",
+      "source": "WPRI 12",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:16Z",
+      "category": "Crime & Safety"
+    },
     {
       "headline": "Hockey coach pleads not guilty to assaulting referee at Attleboro rink",
       "link": "https://www.wpri.com/news/local-news/se-mass/hockey-coach-pleads-not-guilty-assaulting-referee-attleboro-rink/",
@@ -259,6 +962,15 @@
       "category": "Crime & Safety"
     },
     {
+      "headline": "Heavy rain could bring flooding for Christmas",
+      "link": "https://pbn.com/heavy-rain-could-bring-flooding-for-christmas/",
+      "published": "2026-12-23T20:07:01Z",
+      "source": "Providence Business News",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:16Z",
+      "category": "Sports"
+    },
+    {
       "headline": "Warwick Neck Lighthouse sells at auction for $1.7M",
       "link": "https://www.wpri.com/news/local-news/west-bay/warwick-neck-lighthouse-sells-at-auction-for-1-7m/",
       "published": "2026-12-23T20:04:37Z",
@@ -365,6 +1077,15 @@
       "local": true
     },
     {
+      "headline": "Merry Christmas from Newport This Week",
+      "link": "https://www.newportthisweek.com/articles/merry-christmas-from-newport-this-week/",
+      "published": "2026-12-23T17:41:57Z",
+      "source": "Newport This Week",
+      "area": "East Bay & Newport County",
+      "fetched_at": "2026-12-24T17:20:19Z",
+      "category": "Food & Events"
+    },
+    {
       "headline": "FDA will decide next year whether to approve the first psychedelic medicine for depression",
       "link": "https://www.wpri.com/health/fda-will-decide-next-year-whether-to-approve-the-first-psychedelic-medicine-for-depression/",
       "published": "2026-12-23T17:38:44Z",
@@ -372,6 +1093,15 @@
       "area": "Providence",
       "fetched_at": "2026-12-23T23:55:05Z",
       "category": "Health"
+    },
+    {
+      "headline": "(NARFE) Chapter 0869, Newport Meeting",
+      "link": "https://www.newportthisweek.com/articles/narfe-chapter-0869-newport-meeting/",
+      "published": "2026-12-23T17:35:44Z",
+      "source": "Newport This Week",
+      "area": "East Bay & Newport County",
+      "fetched_at": "2026-12-24T17:20:19Z",
+      "category": "Other"
     },
     {
       "headline": "AI can help manage your finances. Banks have concerns",
@@ -391,6 +1121,24 @@
       "fetched_at": "2026-12-23T23:55:08Z",
       "category": "Other",
       "local": true
+    },
+    {
+      "headline": "Police Report: December 7 to December 13",
+      "link": "https://www.newportthisweek.com/articles/police-report-december-7-to-december-13/",
+      "published": "2026-12-23T17:24:27Z",
+      "source": "Newport This Week",
+      "area": "East Bay & Newport County",
+      "fetched_at": "2026-12-24T17:20:19Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Real Estate: December 7 to December 11",
+      "link": "https://www.newportthisweek.com/articles/real-estate-december-7-to-december-11/",
+      "published": "2026-12-23T17:23:11Z",
+      "source": "Newport This Week",
+      "area": "East Bay & Newport County",
+      "fetched_at": "2026-12-24T17:20:19Z",
+      "category": "Development & Housing"
     },
     {
       "headline": "Mike Leigh’s ‘Tender Loving Care’ is one of the year’s best movies",
@@ -735,6 +1483,86 @@
       "local": true
     },
     {
+      "headline": "Homeowner files suit challenging foreclosure of her Cumberland property",
+      "link": "https://www.valleybreeze.com/news/homeowner-files-suit-challenging-foreclosure-of-her-cumberland-property/article_fa234343-0848-4a8c-9b0a-ba8f27eed7d1.html",
+      "published": "2026-12-23T11:00:00Z",
+      "source": "Valley Breeze",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Development & Housing",
+      "local": true
+    },
+    {
+      "headline": "Local 'elves' deliver holiday cheer to northern R.I. seniors",
+      "link": "https://www.valleybreeze.com/news/local-elves-deliver-holiday-cheer-to-northern-r-i-seniors/article_6c91b72d-3a14-4189-89a4-e8a1ccd751c1.html",
+      "published": "2026-12-23T11:00:00Z",
+      "source": "Valley Breeze",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Ebony Village at National Black Doll Museum features hundreds of Black Christmas characters",
+      "link": "https://www.valleybreeze.com/news/ebony-village-at-national-black-doll-museum-features-hundreds-of-black-christmas-characters/article_dc819e56-0ac8-4db4-afdf-3cb65222b540.html",
+      "published": "2026-12-23T11:00:00Z",
+      "source": "Valley Breeze",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "'Snowman heist' adds extra magic to Christmas in Cumberland",
+      "link": "https://www.valleybreeze.com/news/snowman-heist-adds-extra-magic-to-christmas-in-cumberland/article_9550126d-cda7-4bd4-bc66-1c7438aff6f3.html",
+      "published": "2026-12-23T11:00:00Z",
+      "source": "Valley Breeze",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "Scituate Preservation Society inducts six new members into Hall of Fame",
+      "link": "https://www.valleybreeze.com/news/scituate-preservation-society-inducts-six-new-members-into-hall-of-fame/article_723a0c38-4141-4685-8dac-b5fafda4d050.html",
+      "published": "2026-12-23T11:00:00Z",
+      "source": "Valley Breeze",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Application for 400-unit Douglas Pike development still deemed incomplete",
+      "link": "https://www.valleybreeze.com/news/application-for-400-unit-douglas-pike-development-still-deemed-incomplete/article_68562dc5-7711-402c-a715-c91e83fe1bf8.html",
+      "published": "2026-12-23T11:00:00Z",
+      "source": "Valley Breeze",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Development & Housing",
+      "local": true
+    },
+    {
+      "headline": "Pawtucket resident shares the gift of giving in her younger sister's honor",
+      "link": "https://www.valleybreeze.com/news/pawtucket-resident-shares-the-gift-of-giving-in-her-younger-sisters-honor/article_a3674d26-36a3-4319-be3b-f9aaf586f71a.html",
+      "published": "2026-12-23T11:00:00Z",
+      "source": "Valley Breeze",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Resident brings neighbors Christmas spirit through decorated home for 6th year",
+      "link": "https://www.valleybreeze.com/news/resident-brings-neighbors-christmas-spirit-through-decorated-home-for-6th-year/article_c6a03d90-f761-44a4-aeea-0418ad1add15.html",
+      "published": "2026-12-23T11:00:00Z",
+      "source": "Valley Breeze",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
       "headline": "Beacon Hill’s working holiday",
       "link": "https://www.bostonglobe.com/2026/12/23/newsletters/storylines-to-watch-2026-the-scrum/",
       "published": "2026-12-23T10:57:07Z",
@@ -879,6 +1707,16 @@
       "area": "Providence",
       "fetched_at": "2026-12-23T17:21:51Z",
       "category": "Education",
+      "local": true
+    },
+    {
+      "headline": "Correction: North Providence Planning Board meeting scheduled for January 13",
+      "link": "https://www.valleybreeze.com/news/correction-north-providence-planning-board-meeting-scheduled-for-january-13/article_c643d13a-c5f5-4aea-a64a-88c5dba5933a.html",
+      "published": "2026-12-23T10:00:00Z",
+      "source": "Valley Breeze",
+      "area": "Providence",
+      "fetched_at": "2026-12-24T17:20:18Z",
+      "category": "Other",
       "local": true
     },
     {
@@ -13291,644 +14129,6 @@
       "area": "Rhode Island",
       "fetched_at": "2026-12-11T03:32:39Z",
       "category": "Business"
-    },
-    {
-      "headline": "Voyager Therapeutics’ Alzheimer’s drug fails amid tau momentum",
-      "link": "https://www.bostonglobe.com/2026/12/10/business/voyager-therapeutics-alzheimers-drug-tau/",
-      "published": "2026-12-10T17:22:23Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:42Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "A Jake Auchincloss event was disrupted by climate activists. Are these the voices Democrats should listen to?",
-      "link": "https://www.bostonglobe.com/2026/12/10/opinion/climate-protest-activists-moderate-democrats/",
-      "published": "2026-12-10T17:21:32Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:42Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Federal judge doesn’t remove Rhode Island US attorney despite ruling his appointment unlawful",
-      "link": "https://rhodeislandcurrent.com/2026/12/10/federal-judge-doesnt-remove-rhode-island-us-attorney-despite-ruling-his-appointment-unlawful/",
-      "published": "2026-12-10T17:18:21Z",
-      "source": "Rhode Island Current",
-      "area": "Rhode Island",
-      "fetched_at": "2026-12-11T03:32:39Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Deloitte to end RIBridges contract as Rhode Island faces major benefit changes",
-      "link": "https://www.wpri.com/target-12/deloitte-to-end-ribridges-contract-as-rhode-island-faces-major-benefit-changes/",
-      "published": "2026-12-10T17:08:53Z",
-      "source": "WPRI 12",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:40Z",
-      "category": "Other"
-    },
-    {
-      "headline": "PBN summit: Workplace inclusion evolves amid changing workforce needs",
-      "link": "https://pbn.com/pbn-summit-workplace-inclusion-evolves-amid-changing-workforce-needs/",
-      "published": "2026-12-10T16:57:35Z",
-      "source": "Providence Business News",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:40Z",
-      "category": "Health"
-    },
-    {
-      "headline": "Bruins at Lightning preview: Boston looks to salvage Florida trip with a split",
-      "link": "https://www.bostonglobe.com/2026/12/10/sports/bruins-lightning-preview-december-10/",
-      "published": "2026-12-10T16:52:28Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:42Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Report: Brown Physicians Inc. patients’ medical information part of data breach",
-      "link": "https://pbn.com/report-brown-physicians-inc-patients-medical-information-part-of-data-breach/",
-      "published": "2026-12-10T16:47:24Z",
-      "source": "Providence Business News",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:40Z",
-      "category": "Health"
-    },
-    {
-      "headline": "Judge: Calenda unlawfully serving as U.S. attorney in R.I.",
-      "link": "https://pbn.com/judge-calenda-unlawfully-serving-as-u-s-attorney-in-r-i/",
-      "published": "2026-12-10T16:25:15Z",
-      "source": "Providence Business News",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:40Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
-      "link": "https://www.wpri.com/news/us-and-world/us-labor-department-investigating-ai-assisted-attacks-that-hit-state-unemployment-systems/",
-      "published": "2026-12-10T15:55:08Z",
-      "source": "WPRI 12",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:40Z",
-      "category": "Business"
-    },
-    {
-      "headline": "Jon Lester is one of the last workhorses MLB will see. Is it enough to put him in the Hall of Fame?",
-      "link": "https://www.bostonglobe.com/2026/12/10/sports/jon-lester-hall-of-fame/",
-      "published": "2026-12-10T14:50:43Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:42Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Sims Metal Throws Curveball at CRMC Hearing on Public Street Right-of-Way",
-      "link": "https://ecori.org/sims-metal-throws-curveball-at-crmc-hearing-on-public-street-right-of-way/",
-      "published": "2026-12-10T14:43:19Z",
-      "source": "ecoRI News",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:40Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Inflation remained high last month even as gas prices fell",
-      "link": "https://pbn.com/inflation-remained-high-last-month-even-as-gas-prices-fell/",
-      "published": "2026-12-10T14:41:53Z",
-      "source": "Providence Business News",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:40Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Diner’s Update",
-      "link": "https://www.rimonthly.com/diners-update-7/",
-      "published": "2026-12-10T14:30:10Z",
-      "source": "Rhode Island Monthly",
-      "area": "Providence",
-      "fetched_at": "2026-12-14T08:49:16Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "4 Spots in Rhode Island to Dine in an Outdoor Igloo",
-      "link": "https://www.rimonthly.com/spots-in-rhode-island-to-dine-in-an-outdoor-igloo/",
-      "published": "2026-12-10T14:00:38Z",
-      "source": "Rhode Island Monthly",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:40Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "Babson College names Kate Walsh, former Cornell dean, as its 15th president",
-      "link": "https://www.bostonglobe.com/2026/12/10/metro/babson-college-kate-walsh/",
-      "published": "2026-12-10T13:30:00Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:42Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Patriots-Vikings forecast: Chilly night at Gillette for prime time matchup",
-      "link": "https://www.bostonglobe.com/2026/12/10/metro/patriots-vikings-game-weather-forecast/",
-      "published": "2026-12-10T13:22:27Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:42Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "I’m my father’s estate executor. When can I grieve?",
-      "link": "https://www.bostonglobe.com/2026/12/10/magazine/estate-executor-mourning/",
-      "published": "2026-12-10T13:10:27Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-12T03:27:12Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "3 crashes snarl traffic on Braga Bridge",
-      "link": "https://www.wpri.com/news/local-news/se-mass/crash-shuts-down-2-lanes-on-braga-bridge/",
-      "published": "2026-12-10T13:09:46Z",
-      "source": "WPRI 12",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:40Z",
-      "category": "Traffic & Transit"
-    },
-    {
-      "headline": "Eversource will expand its first-in-the-nation geothermal pilot in Framingham",
-      "link": "https://www.bostonglobe.com/2026/12/10/science/eversource-framingham-geothermal-energy-pilot/",
-      "published": "2026-12-10T12:00:00Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-13T02:04:30Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Inflation lingers at uncomfortable levels, challenging consumers and the Fed",
-      "link": "https://www.wpri.com/money/inflation-likely-stayed-high-last-month-even-as-gas-prices-fell/",
-      "published": "2026-12-10T11:31:18Z",
-      "source": "WPRI 12",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:40Z",
-      "category": "Business"
-    },
-    {
-      "headline": "35 years ago, a beloved pair of friends was killed in their Portsmouth, N.H., home. Their murders have never been solved.",
-      "link": "https://www.bostonglobe.com/2026/12/10/metro/stella-bolton-james-moore/",
-      "published": "2026-12-10T11:00:01Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-13T02:04:30Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Hope Historical Society hosts annual Christmas meeting Dec. 12",
-      "link": "https://www.valleybreeze.com/news/hope-historical-society-hosts-annual-christmas-meeting-dec-12/article_1345b802-5c4a-4faa-a871-26efe837639a.html",
-      "published": "2026-12-10T11:00:00Z",
-      "source": "Valley Breeze",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:43Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Smithfield Town Council sworn in Tuesday, Bovis to lead",
-      "link": "https://www.valleybreeze.com/news/smithfield-town-council-sworn-in-tuesday-bovis-to-lead/article_812facaf-cf3d-411a-b9a8-4a3aad6504d2.html",
-      "published": "2026-12-10T11:00:00Z",
-      "source": "Valley Breeze",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:43Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "A history of giving: Freemason lodge donates more than $6K to Woonsocket's Milk Fund",
-      "link": "https://www.valleybreeze.com/news/a-history-of-giving-freemason-lodge-donates-more-than-6k-to-woonsockets-milk-fund/article_31704338-904f-4f84-b0a4-51b4e79b50a4.html",
-      "published": "2026-12-10T11:00:00Z",
-      "source": "Valley Breeze",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:43Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Christmas lights, decorations inspire children's book on Mrs. Claus",
-      "link": "https://www.valleybreeze.com/news/christmas-lights-decorations-inspire-childrens-book-on-mrs-claus/article_c12715ab-22d6-4725-8b93-67a2f65d1c9e.html",
-      "published": "2026-12-10T11:00:00Z",
-      "source": "Valley Breeze",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:43Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Chief makes case for EMS staffing increase in Cumberland",
-      "link": "https://www.valleybreeze.com/news/chief-makes-case-for-ems-staffing-increase-in-cumberland/article_6ee94ac3-3f38-415f-a2d3-237ad7742975.html",
-      "published": "2026-12-10T11:00:00Z",
-      "source": "Valley Breeze",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:43Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Veolia to begin 20-day, $56K cleaning of section of sewer line on Mendon Road",
-      "link": "https://www.valleybreeze.com/news/veolia-to-begin-20-day-56k-cleaning-of-section-of-sewer-line-on-mendon-road/article_80e8223a-d761-4a69-b148-406da7bc5c32.html",
-      "published": "2026-12-10T11:00:00Z",
-      "source": "Valley Breeze",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:43Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Annual tree lighting at Monastery marks holiday season with healing for local families",
-      "link": "https://www.valleybreeze.com/news/annual-tree-lighting-at-monastery-marks-holiday-season-with-healing-for-local-families/article_882893bd-a7cd-4554-b752-a5505b9daad1.html",
-      "published": "2026-12-10T11:00:00Z",
-      "source": "Valley Breeze",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:43Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Abutters oppose weddings at vineyard; King lands Glocester School Committee seat",
-      "link": "https://www.valleybreeze.com/news/abutters-oppose-weddings-at-vineyard-king-lands-glocester-school-committee-seat/article_42e03ad4-4f97-4f93-a5dc-a674cc6f583f.html",
-      "published": "2026-12-10T11:00:00Z",
-      "source": "Valley Breeze",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:43Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Andruzzi Foundation provides holiday meals to 125 families affected by cancer",
-      "link": "https://www.valleybreeze.com/news/andruzzi-foundation-provides-holiday-meals-to-125-families-affected-by-cancer/article_efdb798a-72c6-4e89-88b0-1ccccd2dd5cd.html",
-      "published": "2026-12-10T11:00:00Z",
-      "source": "Valley Breeze",
-      "area": "Providence",
-      "fetched_at": "2026-12-15T07:45:26Z",
-      "category": "Health",
-      "local": true
-    },
-    {
-      "headline": "Day of Giving: Help your neighbors in need",
-      "link": "https://www.wpri.com/community/12-charity-connection/day-of-giving-help-your-neighbors-in-need-on-dec-10-2026/",
-      "published": "2026-12-10T10:53:46Z",
-      "source": "WPRI 12",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:40Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Haverhill has known about its water problem for decades. So why is the city facing a drought?",
-      "link": "https://www.bostonglobe.com/2026/12/10/metro/haverhill-water-emergency-well-shortage/",
-      "published": "2026-12-10T10:30:00Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:42Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "You call that a fight club? Boston area’s history of underground fights makes Abington look tame.",
-      "link": "https://www.bostonglobe.com/2026/12/10/metro/fight-club-abington-boston-boxing-history/",
-      "published": "2026-12-10T10:30:00Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:42Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "How to arm yourself against the Sunday Night Blahs",
-      "link": "https://www.bostonglobe.com/2026/12/10/arts/sunday-night-blahs-entertainment-rx/",
-      "published": "2026-12-10T10:30:00Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:42Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "How real are NBA championship hangovers, and is the Celtics’ Mitchell Robinson in the middle of one now?",
-      "link": "https://www.bostonglobe.com/2026/12/10/sports/mitchell-robinson-nba-championship-hangover/",
-      "published": "2026-12-10T10:00:00Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:42Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Weather Now: Mainly Dry Now Through Sunday",
-      "link": "https://www.wpri.com/weather-now/weather-now-for-thu-12-10-26/",
-      "published": "2026-12-10T09:08:30Z",
-      "source": "WPRI 12",
-      "area": "Providence",
-      "fetched_at": "2026-12-11T03:32:40Z",
-      "category": "Weather"
-    },
-    {
-      "headline": "Abby Broderick bucked the trend, stayed at Medfield, and made her hoop dreams come true",
-      "link": "https://www.bostonglobe.com/2026/12/10/sports/miaa-girls-basketball-medfield-abby-broderick/",
-      "published": "2026-12-10T08:00:00Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T08:38:51Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "The 12 Eastern Mass. girls’ basketball players to watch this season",
-      "link": "https://www.bostonglobe.com/2026/12/10/sports/miaa-girls-basketball-players-to-watch-2026-27/",
-      "published": "2026-12-10T08:00:00Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T08:38:51Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "See the first Globe Top 20 girls’ basketball rankings of the 2026-27 season",
-      "link": "https://www.bostonglobe.com/2026/12/10/sports/miaa-girls-basketball-top-20-rankings/",
-      "published": "2026-12-10T08:00:00Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T08:38:51Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Ending parking spot mandates would be a boon to small firms, too",
-      "link": "https://www.bostonglobe.com/2026/12/10/opinion/letters-removing-parking-spot-requirements/",
-      "published": "2026-12-10T07:20:00Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T08:38:51Z",
-      "category": "Traffic & Transit",
-      "local": true
-    },
-    {
-      "headline": "This simple Cape Cod ranch conceals colorful mid-century modern flare",
-      "link": "https://www.bostonglobe.com/2026/12/10/real-estate/cape-cod-west-harwich-midcentury-home/",
-      "published": "2026-12-10T07:00:00Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T08:38:51Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Judge set to decide future of Luigi Mangione’s state murder case amid double jeopardy fight",
-      "link": "https://www.bostonglobe.com/2026/12/10/nation/luigi-mangione-state-murder-case/",
-      "published": "2026-12-10T05:24:35Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T08:38:51Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Inflation likely stayed high last month even as gas prices fell",
-      "link": "https://www.bostonglobe.com/2026/12/10/business/consumer-prices-report/",
-      "published": "2026-12-10T05:14:26Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T08:38:51Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "Parents have one goal: To see smiles on their children’s faces",
-      "link": "https://www.bostonglobe.com/2026/12/10/metro/parents-have-one-goal-see-smiles-their-childrens-faces/",
-      "published": "2026-12-10T05:01:00Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T08:38:51Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Priest makes life miserable for church secretary",
-      "link": "https://www.bostonglobe.com/2026/12/10/lifestyle/priest-makes-life-miserable-church-secretary/",
-      "published": "2026-12-10T05:00:00Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T08:38:51Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
-      "link": "https://www.bostonglobe.com/2026/12/09/business/ai-attacks-hit-state-unemployment-systems/",
-      "published": "2026-12-10T03:57:52Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T08:38:51Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "East Side colonial in Providence sells for $1.33M",
-      "link": "https://pbn.com/east-side-colonial-in-providence-sells-for-1-33m/",
-      "published": "2026-12-10T03:30:00Z",
-      "source": "Providence Business News",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T08:38:50Z",
-      "category": "Development & Housing"
-    },
-    {
-      "headline": "Five Questions With: Mike Pereira",
-      "link": "https://pbn.com/five-questions-with-mike-pereira-4/",
-      "published": "2026-12-10T03:20:57Z",
-      "source": "Providence Business News",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T08:38:50Z",
-      "category": "Development & Housing"
-    },
-    {
-      "headline": "Providence office and warehouse properties sell together for $625K",
-      "link": "https://pbn.com/providence-office-and-warehouse-properties-sell-together-for-625k/",
-      "published": "2026-12-10T03:10:56Z",
-      "source": "Providence Business News",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T08:38:50Z",
-      "category": "Development & Housing"
-    },
-    {
-      "headline": "Upper Elmgrove colonial in Providence sells for $1.26M",
-      "link": "https://pbn.com/upper-elmgrove-colonial-in-providence-sells-for-1-26m/",
-      "published": "2026-12-10T03:00:22Z",
-      "source": "Providence Business News",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T08:38:50Z",
-      "category": "Development & Housing"
-    },
-    {
-      "headline": "Liz Schepers scores two power-play goals to lift Fleet past Charge in first home opener at Agganis Arena",
-      "link": "https://www.bostonglobe.com/2026/12/09/sports/charge-fleet-home-opener/",
-      "published": "2026-12-10T02:54:43Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T08:38:51Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Four injured after two motorcyles and a car crash in West Brookfield",
-      "link": "https://www.bostonglobe.com/2026/12/09/metro/four-injured-car-motorcycle-crash-west-brookfield/",
-      "published": "2026-12-10T02:48:41Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T08:38:51Z",
-      "category": "Traffic & Transit",
-      "local": true
-    },
-    {
-      "headline": "Red Sox add two pitchers in minor league Rule 5 draft",
-      "link": "https://www.bostonglobe.com/2026/12/09/sports/red-sox-minor-league-rule-5-draft/",
-      "published": "2026-12-10T02:44:26Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T08:38:51Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Payton Pritchard, Mitchell Robinson step up to send Celtics to NBA Cup finals",
-      "link": "https://www.bostonglobe.com/2026/12/09/sports/celtics-payton-pritchard-mitchell-robinson-nba-cup/",
-      "published": "2026-12-10T01:55:58Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T08:38:51Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Judge approves $53 million settlement in Harvard Medical School stolen body parts case",
-      "link": "https://www.bostonglobe.com/2026/12/09/metro/judge-approves-53-million-settlement-for-harvard-morgue-case/",
-      "published": "2026-12-10T01:49:53Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T08:38:51Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "With measles spreading, US pediatricians advise vaccinating more babies early",
-      "link": "https://www.wpri.com/health/with-measles-spreading-us-pediatricians-advise-vaccinating-more-babies-early/",
-      "published": "2026-12-10T01:44:35Z",
-      "source": "WPRI 12",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T08:38:50Z",
-      "category": "Health"
-    },
-    {
-      "headline": "Former state rep. Scott Guthrie passes away",
-      "link": "https://www.wpri.com/news/local-news/west-bay/former-state-rep-scott-guthrie-passes-away/",
-      "published": "2026-12-10T01:31:59Z",
-      "source": "WPRI 12",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T08:38:50Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Boy injured in Springfield shooting, police say",
-      "link": "https://www.bostonglobe.com/2026/12/09/metro/springfield-shooting-injured-juvenile/",
-      "published": "2026-12-10T01:26:01Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T08:38:51Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "New Bedford Fishing Heritage Center nets $38k grant for family story telling project",
-      "link": "https://www.bostonglobe.com/2026/12/09/metro/new-bedford-fishing-heritage-center-grant/",
-      "published": "2026-12-10T01:14:57Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T08:38:51Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "A left-leaning nonprofit slides toward collapse, alarming liberal groups",
-      "link": "https://www.bostonglobe.com/2026/12/09/nation/liberal-nonprofit-collapse-democratic-party/",
-      "published": "2026-12-10T00:54:32Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T00:59:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Can we trust medical research? Kay Dickersin resolved to find out.",
-      "link": "https://www.bostonglobe.com/2026/12/09/nation/kay-dickersin-drug-trials-trust/",
-      "published": "2026-12-10T00:39:54Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T00:59:05Z",
-      "category": "Health",
-      "local": true
-    },
-    {
-      "headline": "Patriots prepare for Vikings, second matchup with Kirk Cousins this season",
-      "link": "https://www.wpri.com/sports/patriots-new-england-nation/patriots-prepare-for-vikings-second-matchup-with-kirk-cousins-this-season/",
-      "published": "2026-12-10T00:25:19Z",
-      "source": "WPRI 12",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T00:59:03Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Bristol County Sheriff's Office K-9 Unit donates gifts to foster kids",
-      "link": "https://www.wpri.com/news/local-news/se-mass/bristol-county-sheriffs-office-k-9-unit-donates-gifts-to-foster-kids/",
-      "published": "2026-12-10T00:14:56Z",
-      "source": "WPRI 12",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T00:59:03Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Former Red Sox pitcher Billy Rohr, who came within one out of no-hitting the Yankees in his major league debut, dead at 81",
-      "link": "https://www.bostonglobe.com/2026/12/09/sports/billy-rohr-red-sox-death/",
-      "published": "2026-12-10T00:08:55Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T00:59:05Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Mass. lawmakers are poised to pass some of the country’s most stringent social media restrictions. Here’s what to know.",
-      "link": "https://www.bostonglobe.com/2026/12/09/metro/legislature-social-media-cell-phones-schools/",
-      "published": "2026-12-10T00:07:44Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T00:59:05Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Nvidia outlines new risks to its business in filing",
-      "link": "https://www.bostonglobe.com/2026/12/09/business/nvidia-new-risks-business-filing/",
-      "published": "2026-12-09T23:59:35Z",
-      "source": "Boston Globe Rhode Island",
-      "area": "Providence",
-      "fetched_at": "2026-12-10T00:59:05Z",
-      "category": "Business",
-      "local": true
     }
   ],
   "link_only": [
