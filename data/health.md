@@ -1,6 +1,6 @@
 # Source health
 
-Generated 2026-12-25 17:20Z.
+Generated 2026-12-25 23:39Z.
 
 Active feeds: 679 · link-only: 303 · paused: 1
 
@@ -12,40 +12,39 @@ Active feeds: 679 · link-only: 303 · paused: 1
 
 ## Birmingham, AL
 
-- **failing** The Daily Mountain Eagle (Jasper): 3 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **failing** The Daily Mountain Eagle (Jasper): 4 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Charlotte, NC
 
 - **no stories yet** Mooresville Tribune
-- **failing** Independent Tribune (Concord): 4 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **failing** Independent Tribune (Concord): 5 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Cincinnati, OH
 
-- **failing** The News Record (UC): 3 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
-- **failing** Middletown Journal: 5 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **failing** The News Record (UC): 4 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Columbus, OH
 
-- **failing** Delaware Gazette: 136 runs in a row (PermissionError: robots.txt disallows this feed)
-- **silent** Circleville Herald: newest story 29 days old
+- **failing** Delaware Gazette: 137 runs in a row (PermissionError: robots.txt disallows this feed)
+- **no stories yet** Circleville Herald
 
 ## Dallas–Fort Worth, TX
 
-- **no stories yet** Plano Star Courier (Star Local Media)
+- **failing** Plano Star Courier (Star Local Media): 3 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Denver, CO
 
 - **silent** La Voz Colorado: newest story 16 days old
-- **failing** Douglas County News-Press: 4 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **failing** Douglas County News-Press: 5 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Indianapolis, IN
 
 - **silent** Indy Maven: newest story 10 days old
-- **failing** Greenfield Daily Reporter: 136 runs in a row (PermissionError: robots.txt disallows this feed)
+- **failing** Greenfield Daily Reporter: 137 runs in a row (PermissionError: robots.txt disallows this feed)
 
 ## Jacksonville, FL
 
-- **silent** WJCT News: newest story 10 days old
+- **silent** WJCT News: newest story 11 days old
 
 ## Los Angeles, CA
 
@@ -54,16 +53,15 @@ Active feeds: 679 · link-only: 303 · paused: 1
 ## Louisville, KY
 
 - **silent** The Voice-Tribune: newest story 16 days old
-- **failing** Oldham Era: 5 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Memphis, TN
 
-- **failing** The Evening Times (West Memphis): 4 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **failing** The Evening Times (West Memphis): 5 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Minneapolis–St. Paul, MN
 
-- **silent** Park Bugle: newest story 23 days old
-- **failing** Stillwater Gazette: 6 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **silent** Park Bugle: newest story 24 days old
+- **failing** Stillwater Gazette: 7 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## New York, NY
 
@@ -73,7 +71,7 @@ Active feeds: 679 · link-only: 303 · paused: 1
 ## Oklahoma City, OK
 
 - **no stories yet** The City Sentinel
-- **silent** Oklahoma Magazine: newest story 24 days old
+- **silent** Oklahoma Magazine: newest story 25 days old
 - **silent** Edmond Life & Leisure: newest story 24 days old
 
 ## Pittsburgh, PA
@@ -82,8 +80,8 @@ Active feeds: 679 · link-only: 303 · paused: 1
 
 ## Portland, OR
 
-- **silent** BikePortland: newest story 15 days old
-- **failing** The Vanguard (PSU): 9 runs in a row (HTTPError: HTTP Error 403: Forbidden)
+- **silent** BikePortland: newest story 16 days old
+- **failing** The Vanguard (PSU): 10 runs in a row (HTTPError: HTTP Error 403: Forbidden)
 - **silent** Southeast Examiner: newest story 28 days old
 - **silent** Vancouver Business Journal: newest story 11 days old
 
@@ -99,7 +97,7 @@ Active feeds: 679 · link-only: 303 · paused: 1
 ## Riverside–San Bernardino, CA
 
 - **silent** Highlander (UCR): newest story 25 days old
-- **failing** Big Bear Grizzly: 4 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **failing** Big Bear Grizzly: 5 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Salt Lake City, UT
 
@@ -111,4 +109,4 @@ Active feeds: 679 · link-only: 303 · paused: 1
 
 ## Washington, DC
 
-- **failing** Greater Greater Washington: 103 runs in a row (HTTPError: HTTP Error 403: Forbidden)
+- **failing** Greater Greater Washington: 104 runs in a row (HTTPError: HTTP Error 403: Forbidden)
