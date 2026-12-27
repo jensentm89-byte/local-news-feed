@@ -1,6 +1,6 @@
 # Source health
 
-Generated 2026-12-27 17:04Z.
+Generated 2026-12-27 23:20Z.
 
 Active feeds: 679 · link-only: 303 · paused: 1
 
@@ -17,7 +17,7 @@ Active feeds: 679 · link-only: 303 · paused: 1
 ## Birmingham, AL
 
 - **silent** The Alabama Gazette: newest story 11 days old
-- **failing** The Daily Mountain Eagle (Jasper): 7 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **failing** The Daily Mountain Eagle (Jasper): 8 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Charlotte, NC
 
@@ -29,11 +29,11 @@ Active feeds: 679 · link-only: 303 · paused: 1
 
 ## Cincinnati, OH
 
-- **silent** The News Record (UC): newest story 21 days old
+- **silent** The News Record (UC): newest story 22 days old
 
 ## Columbus, OH
 
-- **failing** Delaware Gazette: 140 runs in a row (PermissionError: robots.txt disallows this feed)
+- **failing** Delaware Gazette: 141 runs in a row (PermissionError: robots.txt disallows this feed)
 - **no stories yet** Circleville Herald
 
 ## Dallas–Fort Worth, TX
@@ -43,12 +43,12 @@ Active feeds: 679 · link-only: 303 · paused: 1
 ## Indianapolis, IN
 
 - **silent** Indy Maven: newest story 12 days old
-- **failing** Greenfield Daily Reporter: 140 runs in a row (PermissionError: robots.txt disallows this feed)
-- **failing** Anderson Herald Bulletin: 4 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **failing** Greenfield Daily Reporter: 141 runs in a row (PermissionError: robots.txt disallows this feed)
 
 ## Jacksonville, FL
 
-- **silent** WJCT News: newest story 12 days old
+- **silent** WJCT News: newest story 13 days old
+- **silent** Jacksonville Free Press: newest story 10 days old
 
 ## Los Angeles, CA
 
@@ -60,8 +60,9 @@ Active feeds: 679 · link-only: 303 · paused: 1
 
 ## Minneapolis–St. Paul, MN
 
-- **silent** Park Bugle: newest story 25 days old
+- **silent** Park Bugle: newest story 26 days old
 - **no stories yet** Stillwater Gazette
+- **failing** Hudson Star-Observer: 3 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## New York, NY
 
@@ -70,8 +71,8 @@ Active feeds: 679 · link-only: 303 · paused: 1
 
 ## Oklahoma City, OK
 
-- **failing** The City Sentinel: 3 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
-- **silent** Oklahoma Magazine: newest story 26 days old
+- **no stories yet** The City Sentinel
+- **silent** Oklahoma Magazine: newest story 27 days old
 - **silent** Edmond Life & Leisure: newest story 26 days old
 
 ## Pittsburgh, PA
@@ -80,15 +81,16 @@ Active feeds: 679 · link-only: 303 · paused: 1
 
 ## Portland, OR
 
-- **silent** Street Roots: newest story 10 days old
-- **silent** BikePortland: newest story 17 days old
-- **failing** The Vanguard (PSU): 13 runs in a row (HTTPError: HTTP Error 403: Forbidden)
+- **silent** Street Roots: newest story 11 days old
+- **silent** BikePortland: newest story 18 days old
+- **failing** The Vanguard (PSU): 14 runs in a row (HTTPError: HTTP Error 403: Forbidden)
 - **no stories yet** Southeast Examiner
 - **silent** Vancouver Business Journal: newest story 13 days old
 
 ## Providence, RI
 
 - **no stories yet** The Public's Radio
+- **silent** ecoRI News: newest story 10 days old
 - **no stories yet** The Sun Chronicle (Attleboro)
 
 ## Richmond, VA
@@ -97,12 +99,15 @@ Active feeds: 679 · link-only: 303 · paused: 1
 
 ## Riverside–San Bernardino, CA
 
-- **silent** Highlander (UCR): newest story 26 days old
-- **failing** Big Bear Grizzly: 8 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
+- **silent** Highlander (UCR): newest story 27 days old
 
 ## Salt Lake City, UT
 
 - **silent** The Daily Utah Chronicle: newest story 13 days old
+
+## San Antonio, TX
+
+- **failing** Herald-Zeitung (New Braunfels): 3 runs in a row (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Tampa–St. Petersburg, FL
 
@@ -115,4 +120,4 @@ Active feeds: 679 · link-only: 303 · paused: 1
 
 ## Washington, DC
 
-- **failing** Greater Greater Washington: 107 runs in a row (HTTPError: HTTP Error 403: Forbidden)
+- **failing** Greater Greater Washington: 108 runs in a row (HTTPError: HTTP Error 403: Forbidden)
