@@ -1,11 +1,684 @@
 {
-  "generated_at": "2026-12-29T02:38:29Z",
+  "generated_at": "2026-12-29T18:07:59Z",
   "name": "Salt Lake City, UT",
   "areas": [
     "Salt Lake City",
     "Summit & Tooele Counties"
   ],
   "articles": [
+    {
+      "headline": "Utah launches $9.5 million food security grant program for 2027",
+      "link": "https://www.abc4.com/news/local-news/utah-opens-food-security-grants-2027/",
+      "published": "2026-12-29T18:05:28Z",
+      "source": "ABC4",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:00Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Traffic jam in Little Cottonwood Canyon? Utahns paid for it.",
+      "link": "https://www.cityweekly.net/opinion/traffic-jam-in-little-cottonwood-canyon-utahns-paid-for-it-293c7aa8",
+      "published": "2026-12-29T17:12:07Z",
+      "source": "City Weekly",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:01Z",
+      "category": "Traffic & Transit"
+    },
+    {
+      "headline": "Utah Highway Patrol uses nonlethal projectiles to subdue suspected DUI driver on Christmas",
+      "link": "https://www.parkrecord.com/2026/12/29/utah-highway-patrol-uses-nonlethal-projectiles-to-subdue-suspected-dui-driver-on-christmas/",
+      "published": "2026-12-29T17:00:00Z",
+      "source": "The Park Record",
+      "area": "Summit & Tooele Counties",
+      "fetched_at": "2026-12-29T18:06:06Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Utah County doctor pleads guilty to attempted online exploitation of 14-year-old girl",
+      "link": "https://www.abc4.com/news/crimes-against-children/utah-county-doctor-pleads-guilty-14yo/",
+      "published": "2026-12-29T16:41:16Z",
+      "source": "ABC4",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:00Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Swaner Preserve & EcoCenter kicks off 2027 with walks and crafts",
+      "link": "https://www.parkrecord.com/2026/12/29/swaner-preserve-ecocenter-kicks-off-2027-with-walks-and-crafts/",
+      "published": "2026-12-29T16:30:00Z",
+      "source": "The Park Record",
+      "area": "Summit & Tooele Counties",
+      "fetched_at": "2026-12-29T18:06:06Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Atmospheric river forecast to bring Utah a mild, soggy end to 2026",
+      "link": "https://www.deseret.com/utah/2026/12/29/utah-to-end-2026-with-wet-weather/",
+      "published": "2026-12-29T16:08:26Z",
+      "source": "Deseret News",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:59Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "Toast: The Best of Bread heats up hits from the ’70s Hot 100",
+      "link": "https://www.parkrecord.com/2026/12/29/toast-the-best-of-bread-heats-up-hits-from-the-70s-hot-100/",
+      "published": "2026-12-29T16:00:00Z",
+      "source": "The Park Record",
+      "area": "Summit & Tooele Counties",
+      "fetched_at": "2026-12-29T18:06:06Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Here are the moments of Utah life that Salt Lake Tribune photographers captured in 2026",
+      "link": "https://www.sltrib.com/news/2026/12/29/photos-year-salt-lake-tribune/",
+      "published": "2026-12-29T15:53:32Z",
+      "source": "The Salt Lake Tribune",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:58Z",
+      "category": "Other"
+    },
+    {
+      "headline": "An OpenAI model took it upon itself to write poems and plan a wedding. Here's what to know",
+      "link": "https://www.abc4.com/news/national/openai-model-write-poems-plan-wedding/",
+      "published": "2026-12-29T15:35:59Z",
+      "source": "ABC4",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:00Z",
+      "category": "Other"
+    },
+    {
+      "headline": "'Yellowstone' actor Marlin 'Boots' Southerland dies at 80: 'Last ride outta here'",
+      "link": "https://www.abc4.com/news/national/marlin-boots-southerland-dies-80/",
+      "published": "2026-12-29T15:31:15Z",
+      "source": "ABC4",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:00Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Canyons Village parking garage delays early December opening, no confirmed date",
+      "link": "https://www.parkrecord.com/2026/12/29/canyons-village-parking-garage-delays-early-december-opening-no-confirmed-date/",
+      "published": "2026-12-29T15:30:00Z",
+      "source": "The Park Record",
+      "area": "Summit & Tooele Counties",
+      "fetched_at": "2026-12-29T18:06:06Z",
+      "category": "Traffic & Transit"
+    },
+    {
+      "headline": "Man, 75, arrested in connection to cold-case murder of Colorado teen in 1970",
+      "link": "https://www.abc4.com/colorado/man-arrested-cold-case-murder-teen-1970/",
+      "published": "2026-12-29T15:27:50Z",
+      "source": "ABC4",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:00Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Deseret News archives: Woody Hayes punch ended a Hall of Fame career",
+      "link": "https://www.deseret.com/utah/2024/12/29/deseret-news-archives-woody-hayes-punch-ended-a-hall-of-fame-career/",
+      "published": "2026-12-29T15:22:42Z",
+      "source": "Deseret News",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:59Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "10 things you didn’t know were made in Utah",
+      "link": "https://www.utahbusiness.com/industry/2026/12/29/pepperidge-farm-alinco-costumes-wheelchairs-soapcreek-enve-composites/",
+      "published": "2026-12-29T15:00:00Z",
+      "source": "Utah Business",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:04Z",
+      "category": "Other"
+    },
+    {
+      "headline": "One dead following police shooting in Ogden",
+      "link": "https://www.abc4.com/news/northern-utah/one-dead-police-shooting-ogden/",
+      "published": "2026-12-29T14:40:59Z",
+      "source": "ABC4",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:00Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Woman who was fatally shot by police in Oregon was unarmed, officials say",
+      "link": "https://www.sltrib.com/news/nation-world/2026/12/29/katherine-timmerman-who-was/",
+      "published": "2026-12-29T13:28:22Z",
+      "source": "The Salt Lake Tribune",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:58Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Voices: Washington keeps putting off its debt problem. Utahns will inherit the bill.",
+      "link": "https://www.sltrib.com/opinion/commentary/2026/12/29/voices-if-washington-keeps-putting/",
+      "published": "2026-12-29T13:05:00Z",
+      "source": "The Salt Lake Tribune",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:58Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Letter: Trump’s illegal attacks on Cuba present Republican lawmakers with consequential choices",
+      "link": "https://www.sltrib.com/opinion/letters/2026/12/29/letter-trumps-illegal-attacks-cuba/",
+      "published": "2026-12-29T13:01:00Z",
+      "source": "The Salt Lake Tribune",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:58Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Opinion: With the attack on Cuba, Trump is repeating his own worst mistake",
+      "link": "https://www.sltrib.com/opinion/commentary/2026/12/29/opinion-with-attack-cuba-trump-is/",
+      "published": "2026-12-29T13:01:00Z",
+      "source": "The Salt Lake Tribune",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:58Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Why Utah football’s Fiesta Bowl choice could give the Utes an advantage in the College Football Playoff",
+      "link": "https://www.sltrib.com/sports/utah-utes/2026/12/29/familiar-destination-much-bigger/",
+      "published": "2026-12-29T13:00:01Z",
+      "source": "The Salt Lake Tribune",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:58Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Devon Dampier could have cashed in elsewhere. Here’s why he chose to stay at Utah.",
+      "link": "https://www.sltrib.com/sports/utah-utes/2026/12/29/why-devon-dampier-decided-stay/",
+      "published": "2026-12-29T13:00:01Z",
+      "source": "The Salt Lake Tribune",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:58Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Buzz of the Week: Should Congress have to approve military strikes?",
+      "link": "https://www.sltrib.com/news/2026/12/29/should-congress-have-approve/",
+      "published": "2026-12-29T13:00:01Z",
+      "source": "The Salt Lake Tribune",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:58Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Mike Korologos, who chronicled Utah’s ski industry and Olympic legacy, dies",
+      "link": "https://www.sltrib.com/news/2026/12/29/mike-korologos-dies-former-tribune/",
+      "published": "2026-12-29T13:00:01Z",
+      "source": "The Salt Lake Tribune",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:58Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Kenny Albert has called 7 Winter Olympics. It all started with an unexpected opportunity in Utah.",
+      "link": "https://www.sltrib.com/sports/utah-hockey-club/2026/12/29/kenny-albert-reminisces-2002/",
+      "published": "2026-12-29T13:00:01Z",
+      "source": "The Salt Lake Tribune",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:58Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "BYU players put NFL dreams on hold for a ‘moment like this.’ Here comes No. 1 Georgia.",
+      "link": "https://www.sltrib.com/sports/byu-cougars/2026/12/29/byu-knocked-off-defending-champs/",
+      "published": "2026-12-29T13:00:01Z",
+      "source": "The Salt Lake Tribune",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:58Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Utah just approved a multibillion-dollar tax break for a new Google data center. What do Utahns get out of the deal?",
+      "link": "https://www.sltrib.com/news/environment/2026/12/29/utah-inland-port-authority/",
+      "published": "2026-12-29T13:00:01Z",
+      "source": "The Salt Lake Tribune",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:58Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "MIDA’s mission has ‘expanded tremendously’ since it began. Here’s how it happened.",
+      "link": "https://www.sltrib.com/news/2026/12/29/mida-how-utah-agencys-mission/",
+      "published": "2026-12-29T13:00:01Z",
+      "source": "The Salt Lake Tribune",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:58Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Salt Lake City’s airport renaissance might include a new hotel. Here’s what needs to happen first.",
+      "link": "https://www.sltrib.com/news/2026/12/29/slc-airport-could-add-hotel/",
+      "published": "2026-12-29T13:00:01Z",
+      "source": "The Salt Lake Tribune",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:58Z",
+      "category": "Traffic & Transit"
+    },
+    {
+      "headline": "Letter: How to explain the cutbacks in staff and funding in Utah’s VA facilities as the patient population keeps growing?",
+      "link": "https://www.sltrib.com/opinion/letters/2026/12/29/letter-how-explain-cutbacks-staff/",
+      "published": "2026-12-29T13:00:00Z",
+      "source": "The Salt Lake Tribune",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:58Z",
+      "category": "Health"
+    },
+    {
+      "headline": "After a catastrophic wildfire season, crews are helping Utah recover one seed at a time",
+      "link": "https://www.sltrib.com/news/environment/2026/12/29/nondescript-warehouse-utah-plays/",
+      "published": "2026-12-29T13:00:00Z",
+      "source": "The Salt Lake Tribune",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:58Z",
+      "category": "Weather"
+    },
+    {
+      "headline": "A Salt Lake City autism center on coveted land near the U. could become apartments. These families are fighting to save it.",
+      "link": "https://www.sltrib.com/news/business/2026/12/29/families-fight-keep-slc-autism/",
+      "published": "2026-12-29T13:00:00Z",
+      "source": "The Salt Lake Tribune",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:58Z",
+      "category": "Development & Housing"
+    },
+    {
+      "headline": "‘Ya yo no podía garantizar esa seguridad’: Por miedo a ICE, una mujer tomó la ‘desgarradora’ decisión de cerrar sus centros de cuidado infantil en Utah",
+      "link": "https://www.sltrib.com/news/2026/12/29/ante-el-temor-de-que-ice-llegara/",
+      "published": "2026-12-29T13:00:00Z",
+      "source": "The Salt Lake Tribune",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:58Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Letter: Trump is doing Putin’s work at Putin’s pace. Please don’t stay quiet.",
+      "link": "https://www.sltrib.com/opinion/letters/2026/12/29/letter-trump-is-doing-putins-work/",
+      "published": "2026-12-29T13:00:00Z",
+      "source": "The Salt Lake Tribune",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:58Z",
+      "category": "Government & Politics"
+    },
+    {
+      "headline": "Utah's biggest sports stories of 2026: Historic seasons, playoff runs and unforgettable moments",
+      "link": "https://www.fox13now.com/sports/utahs-biggest-sports-stories-of-2026-historic-seasons-playoff-runs-and-unforgettable-moments",
+      "published": "2026-12-29T12:00:00Z",
+      "source": "FOX 13 Salt Lake City",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:59Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "10 newsworthy medical advances we saw in 2026",
+      "link": "https://www.deseret.com/lifestyle/2026/12/29/big-medical-news-2026-pancreatic-cancer-pig-kidney-glp-1-pills-oral-cholesterol-medicine/",
+      "published": "2026-12-29T11:00:00Z",
+      "source": "Deseret News",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:59Z",
+      "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "Gen Z are living through a revolution, and they know it",
+      "link": "https://www.deseret.com/business/2026/12/29/gen-z-students-discuss-ai-implications/",
+      "published": "2026-12-29T11:00:00Z",
+      "source": "Deseret News",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:59Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "After being locked out of title game — twice — No. 2 Utes finally get their shot",
+      "link": "https://www.deseret.com/sports/2026/12/29/utah-utes-finally-get-shot-at-national-championship/",
+      "published": "2026-12-29T11:00:00Z",
+      "source": "Deseret News",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:59Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Ogden Police officers shoot, kill person with firearm during incident",
+      "link": "https://www.fox13now.com/news/local-news/ogden/ogden-police-officers-shoot-kill-person-with-firearm-during-incident",
+      "published": "2026-12-29T09:09:24Z",
+      "source": "FOX 13 Salt Lake City",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:59Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "ARG Industrial expands into Utah with two new locations, starting in Salt Lake City",
+      "link": "https://www.utahbusiness.com/press-releases/2026/12/29/arg-industrial-expands-into-utah-with-two-new-locations-starting-in-salt-lake-city/",
+      "published": "2026-12-29T08:33:43Z",
+      "source": "Utah Business",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:04Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Higher educational attainment linked to greater regional economic prosperity",
+      "link": "https://www.utahbusiness.com/press-releases/2026/12/29/higher-educational-attainment-greater-regional-economic-prosperity-utah/",
+      "published": "2026-12-29T08:29:57Z",
+      "source": "Utah Business",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:04Z",
+      "category": "Business"
+    },
+    {
+      "headline": "Backyard Bookkeeper becomes BBK Accounting after 18 years of growth",
+      "link": "https://www.utahbusiness.com/press-releases/2026/12/28/backyard-bookkeeper-becomes-bbk-accounting-18-years-growth-utah/",
+      "published": "2026-12-29T06:48:28Z",
+      "source": "Utah Business",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:04Z",
+      "category": "Other"
+    },
+    {
+      "headline": "$42 million in state infrastructure grants to support 3,276 new attainable homes",
+      "link": "https://www.utahbusiness.com/press-releases/2026/12/28/42-million-utah-division-housing-community-development-infrastructure-grants/",
+      "published": "2026-12-29T06:41:50Z",
+      "source": "Utah Business",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:04Z",
+      "category": "Business"
+    },
+    {
+      "headline": "Have you seen me? 18-year-old reported missing and at-risk out of West Valley City",
+      "link": "https://www.abc4.com/news/missing-in-utah/18-year-old-missing-at-risk/",
+      "published": "2026-12-29T05:52:11Z",
+      "source": "ABC4",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:00Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Olympic heroes light torch at Rice-Eccles Stadium — again",
+      "link": "https://www.deseret.com/sports/2026/12/28/rice-eccles-stadium-olympic-cauldron-jack-hughes-connor-hellebuyck-clayton-keller-vincent-trocheck/",
+      "published": "2026-12-29T05:30:09Z",
+      "source": "Deseret News",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:59Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Utah student group condemns strikes on Cuba in Provo protest rally",
+      "link": "https://www.fox13now.com/news/local-news/utah-county/utah-student-group-condemns-strikes-on-cuba-in-provo-protest-rally",
+      "published": "2026-12-29T05:26:15Z",
+      "source": "FOX 13 Salt Lake City",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:59Z",
+      "category": "Education"
+    },
+    {
+      "headline": "'Last thing I want for my people': Utahns react after US strikes on Cuba",
+      "link": "https://www.abc4.com/news/wasatch-front/community-reacts-us-strikes-cuba/",
+      "published": "2026-12-29T03:26:24Z",
+      "source": "ABC4",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:00Z",
+      "category": "Other"
+    },
+    {
+      "headline": "10 unforgettable animals we said goodbye to in 2026",
+      "link": "https://www.abc4.com/news/10-unforgettable-animals-died-2026/",
+      "published": "2026-12-29T03:13:33Z",
+      "source": "ABC4",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:00Z",
+      "category": "Other"
+    },
+    {
+      "headline": "TRAFFIC ALERT: Southbound I-15 closed due to crash",
+      "link": "https://www.abc4.com/news/traffic/traffic-alert-southbound-i-15-closed-due-to-crash/",
+      "published": "2026-12-29T02:55:55Z",
+      "source": "ABC4",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:00Z",
+      "category": "Traffic & Transit"
+    },
+    {
+      "headline": "‘It’s a party when you get off the plane’: Utes arrive to a warm reception in Phoenix for Fiesta Bowl",
+      "link": "https://www.deseret.com/sports/2026/12/28/utah-football-arrives-in-phoenix-fiesta-bowl/",
+      "published": "2026-12-29T02:35:13Z",
+      "source": "Deseret News",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:59Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "BYU hires former Utah, Michigan assistant coach Lewis Powell",
+      "link": "https://www.deseret.com/sports/2026/12/28/lewis-powell-hired-byu-football/",
+      "published": "2026-12-29T02:28:47Z",
+      "source": "Deseret News",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:59Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "A Utah LDS meetinghouse is getting recognition on a national scale: Find out why",
+      "link": "https://www.abc4.com/news/religion/lds-meetinghouse-historic-places-register/",
+      "published": "2026-12-29T02:11:56Z",
+      "source": "ABC4",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:00Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Trial date set for former Tremonton fire chief facing child sexual exploitation charges",
+      "link": "https://www.abc4.com/news/crimes-against-children/trial-date-former-tremonton-fire-chief-child-sex-crimes/",
+      "published": "2026-12-29T01:37:27Z",
+      "source": "ABC4",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:00Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Utah or Miami: Who’s the real U?",
+      "link": "https://www.deseret.com/sports/2026/12/28/utah-or-miami-who-is-the-real-u/",
+      "published": "2026-12-29T01:30:00Z",
+      "source": "Deseret News",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:59Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Deseret News NBA power rankings: Flagg powers Dallas’ surge as Utah lingers in bottom 5",
+      "link": "https://www.deseret.com/sports/2026/12/28/deseret-news-nba-power-rankings-week-11/",
+      "published": "2026-12-29T00:54:19Z",
+      "source": "Deseret News",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:59Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Top Five Tracks from My Spotify Wrapped that Put Me on Trial",
+      "link": "https://www.slugmag.com/music/top-five/top-five-tracks-from-my-spotify-wrapped-that-put-me-on-trial/",
+      "published": "2026-12-29T00:44:01Z",
+      "source": "SLUG Magazine",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:03Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Sheriff’s Report: Deputies unable to find suspect in attempted Coalville burglary",
+      "link": "https://www.parkrecord.com/2026/12/28/sheriffs-report-deputies-unable-to-find-suspect-in-attempted-coalville-burglary/",
+      "published": "2026-12-29T00:39:52Z",
+      "source": "The Park Record",
+      "area": "Summit & Tooele Counties",
+      "fetched_at": "2026-12-29T18:06:06Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Red Cross announces $2 million donor match to support disaster relief",
+      "link": "https://www.abc4.com/news/top-stories/red-cross-donation-matching/",
+      "published": "2026-12-29T00:13:24Z",
+      "source": "ABC4",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:00Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Man charged with exchanging cocaine for sex with teen girl",
+      "link": "https://www.abc4.com/news/crime/man-charged-exchanging-cocaine-sex-teen/",
+      "published": "2026-12-28T23:44:24Z",
+      "source": "ABC4",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:00Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "NHL Winter Classic week is here! Olympic gold medalists to light 2002 Olympic cauldron to kick off celebrations",
+      "link": "https://www.abc4.com/sports/nhl-winter-classic-week-cauldron-lighting-gold-medalists/",
+      "published": "2026-12-28T23:39:47Z",
+      "source": "ABC4",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:00Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Cache County warns residents against rising fuel theft",
+      "link": "https://www.abc4.com/news/local-news/cache-county-residents-fuel-theft/",
+      "published": "2026-12-28T23:38:53Z",
+      "source": "ABC4",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:00Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Anti-Xmas Suicide Prevention Benefit Show @ Aces 12.19.2026",
+      "link": "https://www.slugmag.com/music/concert/show-reviews/anti-xmas-suicide-prevention-benefit-show-aces-12-19-2026/",
+      "published": "2026-12-28T23:29:30Z",
+      "source": "SLUG Magazine",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:03Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Details: What led up to the fatal shooting of a Utah woman in Oregon",
+      "link": "https://www.abc4.com/news/local-news/utah-woman-killed-oregon-details-officer-identified/",
+      "published": "2026-12-28T23:27:15Z",
+      "source": "ABC4",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:00Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "Big 12 fast break: Krivas sets a record, Colorado rains 3s, Utah sweats out Southern Utah",
+      "link": "https://www.deseret.com/sports/2026/12/28/big-12-fast-break-krivas-sets-a-record-colorado-rains-3s-utah-sweats-out-southern-utah/",
+      "published": "2026-12-28T23:07:00Z",
+      "source": "Deseret News",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:59Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "An Ode to Artistic Realness: A “Those Bitches” Farewell",
+      "link": "https://www.slugmag.com/arts/art/performance-theatre/an-ode-to-artistic-realness-a-those-bitches-farewell/",
+      "published": "2026-12-28T22:56:15Z",
+      "source": "SLUG Magazine",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:03Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "This just reportedly became the highest-grossing single concert in history",
+      "link": "https://www.deseret.com/entertainment/2026/12/28/alan-jackson-farewell-show-makes-concert-history/",
+      "published": "2026-12-28T22:51:27Z",
+      "source": "Deseret News",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:59Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Mammoth unveil new ball hockey facility in Sandy",
+      "link": "https://www.deseret.com/sports/2026/12/28/utah-mammoth-ball-hockey-facility-unveiled/",
+      "published": "2026-12-28T22:49:50Z",
+      "source": "Deseret News",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:59Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Faletau Satuala cemented his place in BYU immortality against Indiana. Is he the key to upsetting Georgia?",
+      "link": "https://www.deseret.com/sports/2026/12/28/byu-football-faletau-satuala-defense-nfl-turn-pro-indiana-who-is-immortality/",
+      "published": "2026-12-28T22:45:00Z",
+      "source": "Deseret News",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:59Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Utah awards $42 million in grants for affordable housing infrastructure",
+      "link": "https://www.abc4.com/news/utah-housing/utah-grants-affordable-housing/",
+      "published": "2026-12-28T22:27:15Z",
+      "source": "ABC4",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:00Z",
+      "category": "Development & Housing"
+    },
+    {
+      "headline": "Red Cross 2026 review shows thousands helped during floods, wildfires, other disasters",
+      "link": "https://www.deseret.com/u-s-world/2026/12/28/american-red-cross-disaster-relief-2026-fires-flooding-storms-/",
+      "published": "2026-12-28T22:24:16Z",
+      "source": "Deseret News",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:59Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "City of Hines releases statement in connection with Katie Timmerman's death investigation",
+      "link": "https://www.abc4.com/news/local-news/city-of-hines-statement-katie-timmerman-death-investigation/",
+      "published": "2026-12-28T21:58:00Z",
+      "source": "ABC4",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:00Z",
+      "category": "Other"
+    },
+    {
+      "headline": "What to know about new fast-Sunday lessons in Primary in 2027",
+      "link": "https://www.deseret.com/faith/2026/12/28/church-news-what-to-know-about-fast-sunday-lessons-beginning-january-2027/",
+      "published": "2026-12-28T21:57:40Z",
+      "source": "Deseret News",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:05:59Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Local Review: Sectyde — Eat More Bugs",
+      "link": "https://www.slugmag.com/music/local-review-sectyde-eat-more-bugs/",
+      "published": "2026-12-28T21:10:45Z",
+      "source": "SLUG Magazine",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:03Z",
+      "category": "Other"
+    },
+    {
+      "headline": "Utah weather: Warming up to close out the final week of 2026!",
+      "link": "https://www.abc4.com/utah-weather/warming-up-close-out-2026/",
+      "published": "2026-12-28T21:04:06Z",
+      "source": "ABC4",
+      "area": "Salt Lake City",
+      "fetched_at": "2026-12-29T18:06:00Z",
+      "category": "Weather"
+    },
     {
       "headline": "Momentum will be critical for BYU in showdown vs. No. 1 Georgia",
       "link": "https://www.deseret.com/sports/2026/12/28/byu-cougars-will-need-momentum-to-down-top-ranked-georgia-bulldogs/",
@@ -9712,441 +10385,6 @@
       "area": "Salt Lake City",
       "fetched_at": "2026-12-16T04:50:00Z",
       "category": "Sports"
-    },
-    {
-      "headline": "Charges dropped against woman accused of assaulting Utah Tech Turning Point USA chapter president",
-      "link": "https://www.abc4.com/news/southern-utah/charges-dropped-utah-tech-tpusa-president-assault/",
-      "published": "2026-12-15T18:07:40Z",
-      "source": "ABC4",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-16T04:50:00Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Taxes for SLC sports district could grow to $2.7 billion.",
-      "link": "https://www.cityweekly.net/opinion/taxes-for-slc-sports-district-could-jump-to-27-billion-d10dcde2",
-      "published": "2026-12-15T17:42:42Z",
-      "source": "City Weekly",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-16T04:50:01Z",
-      "category": "Education"
-    },
-    {
-      "headline": "'Ozempic breast': Surgeons report changes in GLP-1 patients",
-      "link": "https://www.abc4.com/news/national/ozempic-breast-surgeons-report-changes-in-glp-1-patients/",
-      "published": "2026-12-15T16:57:17Z",
-      "source": "ABC4",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-16T04:50:00Z",
-      "category": "Health"
-    },
-    {
-      "headline": "Man sentenced after being found guilty of 2024 murder of father in West Valley City home",
-      "link": "https://www.abc4.com/news/crime/man-sentenced-2024-west-valley-city-murder-father/",
-      "published": "2026-12-15T16:35:40Z",
-      "source": "ABC4",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-16T04:50:00Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Bagley Cartoon: Easily Distracted",
-      "link": "https://www.sltrib.com/opinion/bagley/2026/12/15/bagley-cartoon-easily-distracted/",
-      "published": "2026-12-15T16:07:02Z",
-      "source": "The Salt Lake Tribune",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-16T04:49:56Z",
-      "category": "Other"
-    },
-    {
-      "headline": "7even Skis’ Todd Herilla Gets Skiers Ready for a Great Day on the Hill, One Tune At a Time",
-      "link": "https://www.saltlakemagazine.com/7even-skis-todd-herilla-gets-skiers-ready-for-a-great-day-on-the-hill-one-tune-at-a-time/",
-      "published": "2026-12-15T16:00:00Z",
-      "source": "Salt Lake Magazine",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-16T04:50:02Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Moore introduces bipartisan bill to increase access to breakthrough medical devices",
-      "link": "https://utahpolicy.com/news-release/78840-moore-introduces-bipartisan-bill-to-increase-access-to-breakthrough-medical-devices",
-      "published": "2026-12-15T15:24:35Z",
-      "source": "UtahPolicy",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-16T04:50:04Z",
-      "category": "Health"
-    },
-    {
-      "headline": "4-month-old mauled to death by pet raccoon at Florida daycare",
-      "link": "https://www.abc4.com/news/national/4-month-old-mauled-to-death-by-pet-raccoon-at-florida-daycare/",
-      "published": "2026-12-15T15:01:14Z",
-      "source": "ABC4",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-16T04:50:00Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Shop local at the Salt Lake City International Airport",
-      "link": "https://www.utahbusiness.com/industry/2026/12/15/salt-lake-international-airport-shop-local-dining-shopping-street-pricing/",
-      "published": "2026-12-15T15:00:00Z",
-      "source": "Utah Business",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-16T04:50:03Z",
-      "category": "Traffic & Transit"
-    },
-    {
-      "headline": "Utah weather: Brief snow showers Tuesday before a quieter pattern returns",
-      "link": "https://www.abc4.com/utah-weather/brief-snow-showers-quieter-pattern-returns/",
-      "published": "2026-12-15T14:44:58Z",
-      "source": "ABC4",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T14:52:55Z",
-      "category": "Weather"
-    },
-    {
-      "headline": "High school baseball: Deseret News 2026 1A all-state team",
-      "link": "https://www.deseret.com/sports/2026/12/15/high-school-1a-baseball-all-state-2026/",
-      "published": "2026-12-15T14:25:31Z",
-      "source": "Deseret News",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T14:52:53Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Letter: The world needs American leadership, not a spectacle designed to glorify Trump",
-      "link": "https://www.sltrib.com/opinion/letters/2026/12/15/letter-world-needs-american/",
-      "published": "2026-12-15T13:01:00Z",
-      "source": "The Salt Lake Tribune",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T14:52:51Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Opinion: A.O.C. is out of the presidential race. To whom can progressives turn?",
-      "link": "https://www.sltrib.com/opinion/commentary/2026/12/15/opinion-aoc-is-out-presidential/",
-      "published": "2026-12-15T13:00:01Z",
-      "source": "The Salt Lake Tribune",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T14:52:51Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Opinion: I’m sick of antihero worship",
-      "link": "https://www.sltrib.com/opinion/commentary/2026/12/15/opinion-im-sick-antihero-worship/",
-      "published": "2026-12-15T13:00:01Z",
-      "source": "The Salt Lake Tribune",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T14:52:51Z",
-      "category": "Other"
-    },
-    {
-      "headline": "‘It’s dour’: Colorado River talks have stalled. Utah and other states are hashing out short-term plans.",
-      "link": "https://www.sltrib.com/news/environment/2026/12/15/colorado-river-talks-remain/",
-      "published": "2026-12-15T13:00:01Z",
-      "source": "The Salt Lake Tribune",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T14:52:51Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Buzz of the Week: Have housing costs made you think about leaving Utah?",
-      "link": "https://www.sltrib.com/news/2026/12/15/have-housing-costs-made-you-think/",
-      "published": "2026-12-15T13:00:01Z",
-      "source": "The Salt Lake Tribune",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T14:52:51Z",
-      "category": "Development & Housing"
-    },
-    {
-      "headline": "Letter: Second chances are real. I am living proof, right here in Utah.",
-      "link": "https://www.sltrib.com/opinion/letters/2026/12/15/letter-second-chances-are-real-i/",
-      "published": "2026-12-15T13:00:01Z",
-      "source": "The Salt Lake Tribune",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T14:52:51Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Gordon Monson: Utah football features not a no-name star, rather one with a hard-to-pronounce name",
-      "link": "https://www.sltrib.com/sports/utah-utes/2026/12/15/meet-utah-offensive-lineman-with/",
-      "published": "2026-12-15T13:00:01Z",
-      "source": "The Salt Lake Tribune",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T14:52:51Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "BYU football’s ‘Shmev’ is back after an injury scare. Just in time for the playoff.",
-      "link": "https://www.sltrib.com/sports/byu-cougars/2026/12/15/byus-footballs-shmev-is-back-after/",
-      "published": "2026-12-15T13:00:01Z",
-      "source": "The Salt Lake Tribune",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T14:52:51Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Ducks in the Great Salt Lake had elevated levels of cancer-causing ‘forever chemicals,’ sparking concern and now a lawsuit",
-      "link": "https://www.sltrib.com/news/politics/2026/12/15/utah-suing-25-companies-over/",
-      "published": "2026-12-15T13:00:01Z",
-      "source": "The Salt Lake Tribune",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T14:52:51Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "This Utah county is determined to succeed where Elon Musk’s DOGE ‘failed’",
-      "link": "https://www.sltrib.com/news/2026/12/15/cache-county-executive-george/",
-      "published": "2026-12-15T13:00:01Z",
-      "source": "The Salt Lake Tribune",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T14:52:51Z",
-      "category": "Other"
-    },
-    {
-      "headline": "‘They need to feel the pain’: A Utah ski resort town is raising its parking fines to $500 or more",
-      "link": "https://www.sltrib.com/news/environment/2026/12/15/brighton-increases-parking/",
-      "published": "2026-12-15T13:00:01Z",
-      "source": "The Salt Lake Tribune",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T14:52:51Z",
-      "category": "Traffic & Transit"
-    },
-    {
-      "headline": "Big 12’s new coaching gems give it a better shot at chasing the SEC and Big Ten",
-      "link": "https://www.deseret.com/sports/2026/12/15/big-12-football-coaching-hires-look-impressive-2026/",
-      "published": "2026-12-15T11:00:00Z",
-      "source": "Deseret News",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T14:52:53Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Opinion: Make Republicans Republican again",
-      "link": "https://www.deseret.com/opinion/2026/12/15/making-republicans-republican-again/",
-      "published": "2026-12-15T11:00:00Z",
-      "source": "Deseret News",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T14:52:53Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Opinion: Studying family structure is not a right-wing plot",
-      "link": "https://www.deseret.com/opinion/2026/12/15/family-structure-questions-utah-schools-success-sequence/",
-      "published": "2026-12-15T11:00:00Z",
-      "source": "Deseret News",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T14:52:53Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Poll: Do you trust that your ballot makes it into the right hands?",
-      "link": "https://www.deseret.com/utah/2026/12/15/utah-election-trust-poll-results/",
-      "published": "2026-12-15T11:00:00Z",
-      "source": "Deseret News",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T14:52:53Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "He protected the NFL’s best quarterbacks. He tragically couldn’t protect himself",
-      "link": "https://www.deseret.com/sports/2026/12/15/super-bowl-nfl-jordan-devey-protected-nfl-best-quarterbacks-but-he-couldnt-protect-himself-from-depression/",
-      "published": "2026-12-15T11:00:00Z",
-      "source": "Deseret News",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T14:52:53Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Utah was never afraid to face Colorado at the Winter Classic. They just showed why",
-      "link": "https://www.deseret.com/sports/2026/12/15/utah-mammoth-beat-colorado-avalanche-3-2-in-overtime/",
-      "published": "2026-12-15T07:02:58Z",
-      "source": "Deseret News",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T07:45:19Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Q&A: Fullcast’s $34 million raise, acquisition strategy and what’s next",
-      "link": "https://www.utahbusiness.com/qa/2026/12/15/fullcast-34-million-raise-acquisition-strategy-amy-cook-ai-powered-revenue-software/",
-      "published": "2026-12-15T07:01:00Z",
-      "source": "Utah Business",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T07:45:26Z",
-      "category": "Business"
-    },
-    {
-      "headline": "Guenther scores game-winner in OT for Mammoth",
-      "link": "https://www.abc4.com/sports/guenther-scores-game-winner-in-ot-for-mammoth/",
-      "published": "2026-12-15T06:05:56Z",
-      "source": "ABC4",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T07:45:22Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Jackson returns, but Jazz lose to Minnesota, 119-115",
-      "link": "https://www.abc4.com/sports/jackson-returns-but-jazz-lose-to-minnesota-119-115/",
-      "published": "2026-12-15T05:56:25Z",
-      "source": "ABC4",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T07:45:22Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "Jazz’s health step forward meets another setback in loss to Timberwolves",
-      "link": "https://www.deseret.com/sports/2026/12/14/jaren-jackson-jr-returns-in-jazz-timberwolves-loss/",
-      "published": "2026-12-15T05:54:33Z",
-      "source": "Deseret News",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T07:45:19Z",
-      "category": "Health",
-      "local": true
-    },
-    {
-      "headline": "Utah mother challenges reading assignments labeling people as ‘fat’",
-      "link": "https://www.fox13now.com/news/local-news/davis-county/utah-mother-challenges-reading-assignments-labeling-people-as-fat",
-      "published": "2026-12-15T05:48:19Z",
-      "source": "FOX 13 Salt Lake City",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T07:45:19Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Friends, family and skiiers remember Junior Bounous, a pioneering skier who broke records well into his 90s",
-      "link": "https://www.fox13now.com/news/local-news/salt-lake-county/friends-family-and-skiiers-remember-junior-bounous-a-pioneering-skier-who-broke-records-well-into-his-90s",
-      "published": "2026-12-15T05:40:47Z",
-      "source": "FOX 13 Salt Lake City",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T07:45:19Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Here’s the newest winner of ‘The Voice’",
-      "link": "https://www.deseret.com/entertainment/2026/12/14/who-won-the-voice-2026-season-30-winner/",
-      "published": "2026-12-15T05:20:08Z",
-      "source": "Deseret News",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T07:45:19Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Man sentenced after shooting, killing neighbor in South Ogden",
-      "link": "https://www.abc4.com/news/northern-utah/man-sentenced-killing-neighbor-south-ogden/",
-      "published": "2026-12-15T05:03:00Z",
-      "source": "ABC4",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T07:45:22Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "The Big 12 has reportedly found its new commissioner. Who is Jordan Bazant?",
-      "link": "https://www.deseret.com/sports/2026/12/14/who-is-jordan-bazant-new-big-12-commissioner-fox-executive/",
-      "published": "2026-12-15T05:02:55Z",
-      "source": "Deseret News",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T07:45:19Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Woman charged with child sexual extortion after threatening to distribute explicit photos of teen daughter",
-      "link": "https://www.abc4.com/news/crimes-against-children/woman-charged-sexual-extortion-teen-daughter/",
-      "published": "2026-12-15T04:53:48Z",
-      "source": "ABC4",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T07:45:22Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Bodycam video shows police response to crash that closed I-80 through Carlin Tunnel in Nevada",
-      "link": "https://www.fox13now.com/news/national-news/bodycam-video-shows-police-response-to-crash-that-closed-i-80-through-carlin-tunnel-in-nevada",
-      "published": "2026-12-15T04:53:11Z",
-      "source": "FOX 13 Salt Lake City",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T07:45:19Z",
-      "category": "Traffic & Transit"
-    },
-    {
-      "headline": "'He was a pillar': Family members and local leaders share legacy of Utah labor rights advocate",
-      "link": "https://www.abc4.com/news/wasatch-front/family-leaders-share-legacy-labor-rights-advocate/",
-      "published": "2026-12-15T04:34:22Z",
-      "source": "ABC4",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T07:45:22Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Minky Couture Week 21 high school star athletes of the week",
-      "link": "https://www.deseret.com/sports/2026/12/14/high-school-preps-athletes-of-the-week-21-football-soccer/",
-      "published": "2026-12-15T04:16:44Z",
-      "source": "Deseret News",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T07:45:19Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Singer Benson Boone celebrates ScenicView Academy graduates",
-      "link": "https://www.abc4.com/news/local-news/benson-boone-celebrates-graduates/",
-      "published": "2026-12-15T04:13:07Z",
-      "source": "ABC4",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T07:45:22Z",
-      "category": "Education"
-    },
-    {
-      "headline": "Man charged with sexually abusing granddaughter for 7 years",
-      "link": "https://www.abc4.com/news/crimes-against-children/man-charged-sexually-abusing-granddaughter/",
-      "published": "2026-12-15T04:04:55Z",
-      "source": "ABC4",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T07:45:22Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "'I didn't even know you could flip that many times': Resident speaks out after vehicle crashes near Eagle Mountain neighborhood playground",
-      "link": "https://www.abc4.com/news/local-news/resident-speaks-vehicle-crashes-eagle-mountain-neighborhood/",
-      "published": "2026-12-15T03:39:19Z",
-      "source": "ABC4",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T07:45:22Z",
-      "category": "Traffic & Transit"
-    },
-    {
-      "headline": "WATCH: Bodycam footage shows response to 15-vehicle crash, fire in Carlin Tunnels",
-      "link": "https://www.abc4.com/news/nevada/bodycam-footage-carlin-tunnels-crash-fire/",
-      "published": "2026-12-15T03:11:09Z",
-      "source": "ABC4",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T07:45:22Z",
-      "category": "Traffic & Transit"
-    },
-    {
-      "headline": "Utah's largest faith calls new leaders to advise Primary",
-      "link": "https://www.abc4.com/news/religion/new-leaders-to-advise-primary/",
-      "published": "2026-12-15T03:10:43Z",
-      "source": "ABC4",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T07:45:22Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Educated economies: Linking college degree attainment with community-wide prosperity",
-      "link": "https://www.deseret.com/education/2026/12/14/higher-education-community-economics-utah/",
-      "published": "2026-12-15T03:00:00Z",
-      "source": "Deseret News",
-      "area": "Salt Lake City",
-      "fetched_at": "2026-12-15T07:45:19Z",
-      "category": "Education",
-      "local": true
     }
   ],
   "link_only": [
