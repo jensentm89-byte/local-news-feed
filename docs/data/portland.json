@@ -1,11 +1,874 @@
 {
-  "generated_at": "2027-01-01T01:02:17Z",
+  "generated_at": "2027-01-01T18:19:29Z",
   "name": "Portland, OR",
   "areas": [
     "Portland",
     "Vancouver & Clark County, WA"
   ],
   "articles": [
+    {
+      "headline": "Oregon State Police conclude investigation into deadly police shooting of woman in Burns",
+      "link": "https://www.kgw.com/article/news/crime/oregon-state-police-conclude-investigation-into-deadly-police-shooting-woman-in-burns/283-4f9df348-1d66-4077-8ea2-e75cc94a6d03",
+      "published": "2027-01-01T18:10:14Z",
+      "source": "KGW",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:18Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Analysis: A new dilemma for Republicans in Congress: Cooperate or Capitulate",
+      "link": "https://www.columbian.com/news/2027/jan/01/analysis-a-new-dilemma-for-republicans-in-congress-cooperate-or-capitulate/",
+      "published": "2027-01-01T17:47:04Z",
+      "source": "The Columbian",
+      "area": "Vancouver & Clark County, WA",
+      "fetched_at": "2027-01-01T18:17:24Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Congress makes disaster aid easier to get in 2027",
+      "link": "https://www.columbian.com/news/2027/jan/01/congress-makes-disaster-aid-easier-to-get-in-2027/",
+      "published": "2027-01-01T17:35:35Z",
+      "source": "The Columbian",
+      "area": "Vancouver & Clark County, WA",
+      "fetched_at": "2027-01-01T18:17:24Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "A mostly dry start before a warmer, wetter week",
+      "link": "https://www.kptv.com/2027/01/01/mostly-dry-start-before-warmer-wetter-week/",
+      "published": "2027-01-01T17:34:11Z",
+      "source": "FOX 12 Oregon",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:20Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Trump’s ban on payments to Somalia may backfire",
+      "link": "https://www.columbian.com/news/2027/jan/01/trumps-ban-on-payments-to-somalia-may-backfire/",
+      "published": "2027-01-01T17:25:35Z",
+      "source": "The Columbian",
+      "area": "Vancouver & Clark County, WA",
+      "fetched_at": "2027-01-01T18:17:24Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Kalshi in contempt for violating WA gambling laws, judge rules",
+      "link": "https://www.columbian.com/news/2027/jan/01/kalshi-in-contempt-for-violating-wa-gambling-laws-judge-rules/",
+      "published": "2027-01-01T17:24:36Z",
+      "source": "The Columbian",
+      "area": "Vancouver & Clark County, WA",
+      "fetched_at": "2027-01-01T18:17:24Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "At least 31 killed as avalanche buries village in Indian Kashmir",
+      "link": "https://www.columbian.com/news/2027/jan/01/at-least-31-killed-as-avalanche-buries-village-in-indian-kashmir/",
+      "published": "2027-01-01T17:20:33Z",
+      "source": "The Columbian",
+      "area": "Vancouver & Clark County, WA",
+      "fetched_at": "2027-01-01T18:17:24Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Trump chooses EPA administrator Lee Zeldin as acting ambassador to the U.N.",
+      "link": "https://www.columbian.com/news/2027/jan/01/trump-chooses-epa-administrator-lee-zeldin-as-acting-ambassador-to-the-u-n/",
+      "published": "2027-01-01T17:18:13Z",
+      "source": "The Columbian",
+      "area": "Vancouver & Clark County, WA",
+      "fetched_at": "2027-01-01T18:17:24Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "A live band, beginner lessons and rotating partners. Here's how Tualatin is ringing in the new year with Irish folk dancing",
+      "link": "https://www.oregonlive.com/washingtoncounty/2027/01/ring-in-the-new-year-with-traditional-irish-dancing-in-tualatin-no-experience-needed.html",
+      "published": "2027-01-01T17:00:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Katie Timmerman shooting: Oregon State Police concludes investigation",
+      "link": "https://www.oregonlive.com/pacific-northwest-news/2027/01/katie-timmerman-shooting-oregon-state-police-concludes-investigation.html",
+      "published": "2027-01-01T16:58:18Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Woodburn teacher arrested, accused of sexually exploiting a minor",
+      "link": "https://www.oregonlive.com/crime/2027/01/woodburn-teacher-arrested-accused-of-sexually-exploiting-a-minor.html",
+      "published": "2027-01-01T16:47:42Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Polymarket launches $25 New Year’s Day promo code “OREGON” for Iowa-Notre Dame",
+      "link": "https://www.oregonlive.com/betting/2027/01/polymarket-launches-25-new-years-day-promo-code-oregon-for-iowa-notre-dame.html",
+      "published": "2027-01-01T16:45:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "The world’s oldest living chicken has a pampered perch just outside Portland",
+      "link": "https://www.oregonlive.com/living/2027/01/meet-the-fluffy-oregon-silkie-enjoying-a-pampered-life-as-the-worlds-oldest-chicken.html",
+      "published": "2027-01-01T16:30:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "'SIPWNE,' 'GETSUM': See the custom license plates the Oregon DMV rejected in 2026",
+      "link": "https://www.koin.com/news/oregon/sipwne-getsum-see-the-custom-license-plates-the-oregon-dmv-rejected-in-2026/",
+      "published": "2027-01-01T16:30:00Z",
+      "source": "KOIN 6",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:19Z",
+      "category": "Sports"
+    },
+    {
+      "headline": "Dear Annie: Choose hope over fear, grace over judgment as the new year begins",
+      "link": "https://www.oregonlive.com/advice/2027/01/dear-annie-choose-hope-over-fear-grace-over-judgment-as-the-new-year-begins.html",
+      "published": "2027-01-01T16:00:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Forest Grove asks residents: Fix parks or add new amenities?",
+      "link": "https://www.oregonlive.com/washingtoncounty/2027/01/repairs-or-splash-pads-forest-grove-asks-residents-to-help-set-parks-priorities.html",
+      "published": "2027-01-01T16:00:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Washington’s latest emission report far from reaching 2030 requirement",
+      "link": "https://www.koin.com/news/washington/washingtons-latest-emission-report-far-from-reaching-2030-requirement/",
+      "published": "2027-01-01T16:00:00Z",
+      "source": "KOIN 6",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:19Z",
+      "category": "Other"
+    },
+    {
+      "headline": "What weather to expect in Portland at the start of the New Year",
+      "link": "https://www.koin.com/weather/what-weather-to-expect-in-portland-at-the-start-of-the-new-year/",
+      "published": "2027-01-01T15:33:45Z",
+      "source": "KOIN 6",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:19Z",
+      "category": "Weather"
+    },
+    {
+      "headline": "Dry January Fest, 50 First Jokes among Portland's weekend events",
+      "link": "https://www.koin.com/news/portland/dry-january-fest-50-first-jokes-among-portlands-weekend-events/",
+      "published": "2027-01-01T15:30:00Z",
+      "source": "KOIN 6",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:19Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Gas prices take Washington motorists on a roller coaster ride in 2026",
+      "link": "https://www.columbian.com/news/2027/jan/01/gas-prices-take-washington-motorists-on-a-roller-coaster-ride-in-2026/",
+      "published": "2027-01-01T15:23:35Z",
+      "source": "The Columbian",
+      "area": "Vancouver & Clark County, WA",
+      "fetched_at": "2027-01-01T18:17:24Z",
+      "category": "Business",
+      "local": true
+    },
+    {
+      "headline": "Oil tank catches fire at Nippon Dynawave plant in Longview",
+      "link": "https://www.kptv.com/2027/01/01/oil-tank-catches-fire-nippon-dynawave-plant-longview/",
+      "published": "2027-01-01T15:20:43Z",
+      "source": "FOX 12 Oregon",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:20Z",
+      "category": "Business",
+      "local": true
+    },
+    {
+      "headline": "Planning a Portland park wedding? Here's how to snag the best dates",
+      "link": "https://www.oregonlive.com/portland/2026/12/planning-a-portland-park-wedding-heres-how-to-snag-the-best-2027-dates.html",
+      "published": "2027-01-01T15:00:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Dear Doctor: When doctors disagree, who's right about your sodium?",
+      "link": "https://www.oregonlive.com/advice/2027/01/dear-doctor-one-doctor-says-drink-less-water-another-disagrees-who-should-i-listen-to.html",
+      "published": "2027-01-01T15:00:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "Police respond after 3 people hurt in downtown Portland shooting",
+      "link": "https://www.koin.com/news/portland/police-respond-after-3-people-hurt-in-downtown-portland-shooting/",
+      "published": "2027-01-01T14:48:54Z",
+      "source": "KOIN 6",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:19Z",
+      "category": "Crime & Safety"
+    },
+    {
+      "headline": "2 hospitalized after stabbing each other during fight in SE Portland, police say",
+      "link": "https://www.kptv.com/2027/01/01/2-hospitalized-after-stabbing-each-other-during-fight-se-portland-police-say/",
+      "published": "2027-01-01T14:45:17Z",
+      "source": "FOX 12 Oregon",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:20Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Your January to-do list for indoor and outdoor gardening in Oregon",
+      "link": "https://www.oregonlive.com/hg/2027/01/your-january-to-do-list-for-indoor-and-outdoor-gardening-in-oregon.html",
+      "published": "2027-01-01T14:30:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "3 injured in New Year’s shooting in downtown Portland",
+      "link": "https://www.kptv.com/2027/01/01/3-injured-shooting-downtown-portland/",
+      "published": "2027-01-01T14:26:09Z",
+      "source": "FOX 12 Oregon",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:20Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Camas woman advocates for wildlife crossing on state Highway 14",
+      "link": "https://www.columbian.com/news/2027/jan/01/camas-woman-advocates-for-wildlife-crossing-on-state-highway-14/",
+      "published": "2027-01-01T14:05:37Z",
+      "source": "The Columbian",
+      "area": "Vancouver & Clark County, WA",
+      "fetched_at": "2027-01-01T18:17:24Z",
+      "category": "Traffic & Transit",
+      "local": true
+    },
+    {
+      "headline": "Seahawks face Panthers in Week 17 in (another) possible playoff preview",
+      "link": "https://www.columbian.com/news/2027/jan/01/seahawks-face-panthers-in-week-17-in-another-possible-playoff-preview/",
+      "published": "2027-01-01T14:05:13Z",
+      "source": "The Columbian",
+      "area": "Vancouver & Clark County, WA",
+      "fetched_at": "2027-01-01T18:17:24Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Damian Lillard and the unseen layers to his legacy are beginning to show in Portland",
+      "link": "https://www.columbian.com/news/2027/jan/01/damian-lillard-and-the-unseen-layers-to-his-legacy-are-beginning-to-show-in-portland/",
+      "published": "2027-01-01T14:00:41Z",
+      "source": "The Columbian",
+      "area": "Vancouver & Clark County, WA",
+      "fetched_at": "2027-01-01T18:17:24Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Miss Manners: Do I need to change my policy on when to send thank-you notes?",
+      "link": "https://www.oregonlive.com/advice/2027/01/miss-manners-do-i-need-to-change-my-policy-on-when-to-send-thank-you-notes.html",
+      "published": "2027-01-01T14:00:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "The Ojibwe origin story behind America’s most recognized Native symbol",
+      "link": "https://www.oregonlive.com/native-american-news/2027/01/the-ojibwe-origin-story-behind-americas-most-recognized-native-symbol.html",
+      "published": "2027-01-01T14:00:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Readers respond: Murder tree headline overstates risk",
+      "link": "https://www.oregonlive.com/opinion/2027/01/readers-respond-murder-tree-headline-overstates-risk.html",
+      "published": "2027-01-01T14:00:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Stargazing calendar 2027: What to see in the night sky this year",
+      "link": "https://www.oregonlive.com/weather/2027/01/stargazing-calendar-2027-an-extra-long-eclipse-and-a-mountain-sized-asteroid.html",
+      "published": "2027-01-01T14:00:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Yelloweye rockfish fishery to open off Oregon Coast for first time in over 20 years",
+      "link": "https://www.opb.org/article/2027/01/01/oregon-coast-yelloweye-rockfish-fishery-open-2027-first-time-20-years/",
+      "published": "2027-01-01T14:00:00Z",
+      "source": "OPB",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:17Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "These new Washington laws take effect Jan. 1",
+      "link": "https://www.opb.org/article/2027/01/01/new-washington-laws-take-effect-january-1-2027/",
+      "published": "2027-01-01T14:00:00Z",
+      "source": "OPB",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:17Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "New year, new rules: A look at some of the Oregon laws kicking in Jan. 1",
+      "link": "https://www.opb.org/article/2027/01/01/new-laws-oregon-campaign-finance-ai-chatbot/",
+      "published": "2027-01-01T14:00:00Z",
+      "source": "OPB",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:17Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "‘Ouroboros Sonnet’",
+      "link": "https://www.wweek.com/guides/winter/2027/01/02/ouroboros-sonnet/",
+      "published": "2027-01-01T14:00:00Z",
+      "source": "Willamette Week",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "1 critically injured in N Portland shooting on NYE",
+      "link": "https://www.kptv.com/2027/01/01/1-critically-injured-n-portland-shooting-nye/",
+      "published": "2027-01-01T13:50:01Z",
+      "source": "FOX 12 Oregon",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:20Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Assistance League holds annual Sleigh Bell Benefit fundraiser",
+      "link": "https://www.columbian.com/news/2027/jan/01/assistance-league-holds-annual-sleigh-bell-benefit-fundraiser/",
+      "published": "2027-01-01T13:08:35Z",
+      "source": "The Columbian",
+      "area": "Vancouver & Clark County, WA",
+      "fetched_at": "2027-01-01T18:17:24Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "When does season 2 of ‘Heated Rivalry’ come out?",
+      "link": "https://www.oregonlive.com/trending/2027/01/when-does-season-2-of-heated-rivalry-come-out.html",
+      "published": "2027-01-01T13:05:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "NFL announcer rankings reveal surprising winners, losers and Tom Brady’s rise",
+      "link": "https://www.oregonlive.com/trending/2027/01/nfl-fans-rank-best-and-worst-announcers-of-2026-tom-brady-delivers-a-surprise.html",
+      "published": "2027-01-01T13:00:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Asking Eric: Friend makes my pale skin the punch line. How do I tell her the joke’s got wrinkles?",
+      "link": "https://www.oregonlive.com/advice/2027/01/asking-eric-friend-makes-my-pale-skin-the-punch-line-how-do-i-tell-her-the-jokes-got-wrinkles.html",
+      "published": "2027-01-01T13:00:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Artichoke January Shows",
+      "link": "https://www.southeastexaminer.com/2027/01/artichoke-january-shows/",
+      "published": "2027-01-01T12:55:00Z",
+      "source": "Southeast Examiner",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:22Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "January at Tomorrow Theater",
+      "link": "https://www.southeastexaminer.com/2027/01/january-at-tomorrow-theater/",
+      "published": "2027-01-01T12:50:00Z",
+      "source": "Southeast Examiner",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:22Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Families of the 67 people who died in 2025 midair collision near DC become lobbyists for bill Trump signed",
+      "link": "https://www.kgw.com/article/news/nation-world/families-of-people-who-died-2025-midair-collision-become-lobbyists-bill-trump-signs/507-45b3c65e-6d6e-4055-b545-3aed70596051",
+      "published": "2027-01-01T12:49:42Z",
+      "source": "KGW",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:18Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Psychological Thriller at 21ten",
+      "link": "https://www.southeastexaminer.com/2027/01/psychological-thriller-at-21ten/",
+      "published": "2027-01-01T12:45:00Z",
+      "source": "Southeast Examiner",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:22Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Why wasn’t ‘Rockin’ New Year’s Eve’ on TV? Some stations skip Ryan Seacrest broadcast",
+      "link": "https://www.oregonlive.com/nation/2027/01/why-wasnt-rockin-new-years-eve-on-tv-some-stations-skip-ryan-seacrest-broadcast.html",
+      "published": "2027-01-01T12:43:48Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "NFL fans call for Al Michaels to retire after his reaction to a wild touchdown",
+      "link": "https://www.oregonlive.com/trending/2027/01/al-michaels-faces-fresh-retirement-calls-after-nfl-touchdown-leaves-fans-frustrated.html",
+      "published": "2027-01-01T12:41:28Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Juice Blocks Jazz",
+      "link": "https://www.southeastexaminer.com/2027/01/juice-blocks-jazz/",
+      "published": "2027-01-01T12:40:00Z",
+      "source": "Southeast Examiner",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:22Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Interviewing the Audience",
+      "link": "https://www.southeastexaminer.com/2027/01/interviewing-the-audience/",
+      "published": "2027-01-01T12:35:00Z",
+      "source": "Southeast Examiner",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:22Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Heart Ornament Workshop",
+      "link": "https://www.southeastexaminer.com/2027/01/heart-ornament-workshop/",
+      "published": "2027-01-01T12:30:00Z",
+      "source": "Southeast Examiner",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:22Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Report: Wash. still far from climate goals",
+      "link": "https://www.columbian.com/news/2027/jan/01/report-wash-still-far-from-climate-goals/",
+      "published": "2027-01-01T12:27:45Z",
+      "source": "The Columbian",
+      "area": "Vancouver & Clark County, WA",
+      "fetched_at": "2027-01-01T18:17:24Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Two OMSI Events Offer Special Environments for Guests",
+      "link": "https://www.southeastexaminer.com/2027/01/two-omsi-events-offer-special-environments-for-guests/",
+      "published": "2027-01-01T12:25:00Z",
+      "source": "Southeast Examiner",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:22Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Rick Steves saves Lynnwood Hygiene Center again",
+      "link": "https://www.columbian.com/news/2027/jan/01/rick-steves-saves-lynnwood-hygiene-center-again/",
+      "published": "2027-01-01T12:21:14Z",
+      "source": "The Columbian",
+      "area": "Vancouver & Clark County, WA",
+      "fetched_at": "2027-01-01T18:17:24Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Lone Fir Cemetery Tours",
+      "link": "https://www.southeastexaminer.com/2027/01/lone-fir-cemetery-tours/",
+      "published": "2027-01-01T12:20:00Z",
+      "source": "Southeast Examiner",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:22Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Birdie at Reed College",
+      "link": "https://www.southeastexaminer.com/2027/01/birdie-at-reed-college/",
+      "published": "2027-01-01T12:15:00Z",
+      "source": "Southeast Examiner",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:22Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Aerial Arts Production",
+      "link": "https://www.southeastexaminer.com/2027/01/aerial-arts-production/",
+      "published": "2027-01-01T12:10:00Z",
+      "source": "Southeast Examiner",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:22Z",
+      "category": "Food & Events"
+    },
+    {
+      "headline": "Today’s horoscope: Virgo - Sensitive issues require compromise, incentives (Jan. 1, 2027)",
+      "link": "https://www.oregonlive.com/advice/2027/01/todays-horoscope-virgo-sensitive-issues-require-compromise-incentives-jan-1-2027.html",
+      "published": "2027-01-01T12:00:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Holiday bakers are frustrated with Hershey's Kisses. Here's why",
+      "link": "https://www.oregonlive.com/nation/2027/01/whats-going-on-with-this-beloved-chocolate-candy-bakers-want-answers.html",
+      "published": "2027-01-01T12:00:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Why is the Rose Bowl Parade postponed?",
+      "link": "https://www.oregonlive.com/trending/2027/01/why-is-the-rose-bowl-parade-postponed.html",
+      "published": "2027-01-01T11:47:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Country singer’s ex-wife speaks out after his third marriage ends in just 7 months",
+      "link": "https://www.oregonlive.com/trending/2027/01/country-singers-ex-wife-speaks-out-after-his-third-marriage-ends-in-just-7-months.html",
+      "published": "2027-01-01T11:35:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Dear Abby: 'Hangry' stranger took out his frustration on me over a closed restaurant",
+      "link": "https://www.oregonlive.com/advice/2027/01/dear-abby-hangry-stranger-took-out-his-frustration-on-me-over-a-closed-restaurant.html",
+      "published": "2027-01-01T11:00:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Perijove COVID variant is spreading fast. What doctors say about symptoms and risks",
+      "link": "https://www.oregonlive.com/nation/2027/01/new-covid-variant-spreads-as-infections-rise-in-45-states-what-are-the-symptoms.html",
+      "published": "2027-01-01T10:00:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Health",
+      "local": true
+    },
+    {
+      "headline": "Country music singers who died in 2026: The legends and stars we lost",
+      "link": "https://www.oregonlive.com/trending/2027/01/country-music-singers-who-died-in-2026-the-legends-and-stars-we-lost.html",
+      "published": "2027-01-01T10:00:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Food & Events",
+      "local": true
+    },
+    {
+      "headline": "Military lasers could destroy drones near nuclear sites, but rain poses a problem",
+      "link": "https://www.oregonlive.com/nation/2027/01/us-tests-lasers-to-stop-drones-near-nuclear-sites-why-could-rain-be-a-problem.html",
+      "published": "2027-01-01T09:00:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Weather",
+      "local": true
+    },
+    {
+      "headline": "Shattering Records, Give!Guide Raises $10.1 Million for Local Nonprofits",
+      "link": "https://www.wweek.com/giveguide/2027/01/01/shattering-records-giveguide-raises-101-million-for-local-nonprofits/",
+      "published": "2027-01-01T08:06:32Z",
+      "source": "Willamette Week",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Boeing jets face new FAA inspections after cracks found in wings. What to know",
+      "link": "https://www.oregonlive.com/nation/2027/01/faa-orders-boeing-757-inspections-after-wing-cracks-found-which-jets-are-affected.html",
+      "published": "2027-01-01T08:00:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Portion of NE Halsey closed for water main repair",
+      "link": "https://www.kptv.com/2027/01/01/portion-ne-halsey-closed-water-main-repair/",
+      "published": "2027-01-01T07:13:18Z",
+      "source": "FOX 12 Oregon",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:20Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "New Year’s celebration held at Pioneer Courthouse Square to ring in 2027",
+      "link": "https://www.kptv.com/2027/01/01/new-years-celebration-held-pioneer-courthouse-square-ring-2027/",
+      "published": "2027-01-01T06:33:57Z",
+      "source": "FOX 12 Oregon",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:20Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "A possum, a potato, a drag queen: Here are some of the stranger things cities drop to ring in the new year",
+      "link": "https://www.kgw.com/article/news/nation-world/possum-potato-drag-queen-strange-things-cities-drop-new-year/507-1f8e814e-bd1f-4a3f-b9ea-fd7b990bfaf3",
+      "published": "2027-01-01T04:58:35Z",
+      "source": "KGW",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:18Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Hundreds visit Oregon Coast for Whale Watch Week",
+      "link": "https://www.kptv.com/2027/01/01/hundreds-visit-oregon-coast-whale-watch-week/",
+      "published": "2027-01-01T04:44:23Z",
+      "source": "FOX 12 Oregon",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:20Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "PGE sues Port of Morrow for reneging on 30-year-old clean water promise",
+      "link": "https://www.koin.com/news/oregon/pge-sues-port-of-morrow-for-reneging-on-30-year-old-clean-water-promise/",
+      "published": "2027-01-01T04:30:13Z",
+      "source": "KOIN 6",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:19Z",
+      "category": "Other"
+    },
+    {
+      "headline": "LEGO just marked down dozens of sets by up to 50% off during end-of-year sale",
+      "link": "https://www.oregonlive.com/shopping-deals/2027/01/lego-just-marked-down-dozens-of-sets-by-up-to-50-off-during-end-of-year-sale.html",
+      "published": "2027-01-01T04:00:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Nostradamus’ prophecies for 2027: Financial crash, fires and political uprising",
+      "link": "https://www.oregonlive.com/trending/2027/01/nostradamus-prophecies-for-2027-financial-crash-fires-and-political-uprising.html",
+      "published": "2027-01-01T03:10:13Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Traffic & Transit",
+      "local": true
+    },
+    {
+      "headline": "Woodburn High teacher accused of sexually exploiting a minor",
+      "link": "https://www.kgw.com/article/news/crime/woodburn-high-school-teacher-arrested-sexual-corruption-minor/283-dac172df-e769-4092-ba87-07a4199e0b8d",
+      "published": "2027-01-01T02:59:30Z",
+      "source": "KGW",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:18Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "NFL Polymarket promo code “OREGON” upgrades $25 Thursday Night Football bonus on New Year’s Eve",
+      "link": "https://www.oregonlive.com/betting/2027/01/nfl-polymarket-promo-code-oregon-upgrades-25-thursday-night-football-bonus-on-new-years-eve.html",
+      "published": "2027-01-01T02:59:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Sports",
+      "local": true
+    },
+    {
+      "headline": "Woodburn teacher arrested on child sexual exploitation charges",
+      "link": "https://www.kptv.com/2027/01/01/woodburn-teacher-arrested-child-sexual-exploitation-charges/",
+      "published": "2027-01-01T02:52:28Z",
+      "source": "FOX 12 Oregon",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:20Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Woodburn High School teacher offered girls gift cards for sexually explicit material, police say",
+      "link": "https://www.koin.com/local/marion-county/woodburn-high-school-teacher-offered-girls-gift-cards-for-sexually-explicit-material-police-say/",
+      "published": "2027-01-01T02:44:12Z",
+      "source": "KOIN 6",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:19Z",
+      "category": "Education"
+    },
+    {
+      "headline": "Portland closes out 2026 with fewest homicides in 8 years",
+      "link": "https://www.kptv.com/2027/01/01/portland-closes-out-2026-with-fewest-homicides-8-years/",
+      "published": "2027-01-01T02:27:51Z",
+      "source": "FOX 12 Oregon",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:20Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Prosper Portland director steps down",
+      "link": "https://www.kgw.com/article/money/business/prosper-portland-director-resigns/283-3004b216-a793-475c-b535-4bf943b82a2b",
+      "published": "2027-01-01T02:20:53Z",
+      "source": "KGW",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:18Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Oregon's plastic bag ban expands in 2027. Here's what shoppers and restaurants need to know",
+      "link": "https://www.kgw.com/article/money/business/oregon-plastic-bag-ban-expands-2027-what-to-know/283-c4fca524-b186-4ad6-bd00-ecfa88830e66",
+      "published": "2027-01-01T02:19:07Z",
+      "source": "KGW",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:18Z",
+      "category": "Government & Politics",
+      "local": true
+    },
+    {
+      "headline": "Vancouver police investigate string of Walgreens robberies",
+      "link": "https://www.kgw.com/article/news/crime/vancouver-police-investigate-armed-walgreens-robberies/283-e94f163c-d809-49d9-96dd-ec0bcecfaf4b",
+      "published": "2027-01-01T02:15:09Z",
+      "source": "KGW",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:18Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "Mom seeks answers after 2-year-old daughter’s sudden death",
+      "link": "https://www.kptv.com/2027/01/01/mom-seeks-answers-after-2-year-old-daughters-sudden-death/",
+      "published": "2027-01-01T01:49:37Z",
+      "source": "FOX 12 Oregon",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:20Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Police officer who shot unarmed woman in Burns has received threats, attorney says",
+      "link": "https://www.kgw.com/article/news/investigations/police-officer-shot-woman-burns-has-received-threats-attorney-says/283-ed865dcd-2489-45b1-9596-229bbd54fa15",
+      "published": "2027-01-01T01:26:38Z",
+      "source": "KGW",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:18Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "What we know, and what police haven’t said, about Katie Timmerman shooting",
+      "link": "https://www.oregonlive.com/pacific-northwest-news/2027/01/what-we-know-and-what-police-havent-said-about-katie-timmerman-shooting.html",
+      "published": "2027-01-01T01:21:17Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Crime & Safety",
+      "local": true
+    },
+    {
+      "headline": "New $25 Polymarket Referral Code “OREGON” released for Ravens-Bengals on New Year’s Eve",
+      "link": "https://www.oregonlive.com/betting/2027/01/new-25-polymarket-referral-code-oregon-released-for-ravens-bengals-on-new-years-eve.html",
+      "published": "2027-01-01T01:00:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Other",
+      "local": true
+    },
+    {
+      "headline": "Polymarket promo code “OREGON” launches $25 New Year’s bonus for Thursday Night Football",
+      "link": "https://www.oregonlive.com/betting/2027/01/polymarket-promo-code-oregon-launches-25-new-years-bonus-for-thursday-night-football.html",
+      "published": "2027-01-01T01:00:00Z",
+      "source": "The Oregonian",
+      "area": "Portland",
+      "fetched_at": "2027-01-01T18:17:16Z",
+      "category": "Sports",
+      "local": true
+    },
     {
       "headline": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
       "link": "https://www.kgw.com/article/news/nation-world/planning-commission-approves-trumps-dc-golf-course/507-e5793763-02e9-4254-b161-ec2b45254969",
@@ -22179,1535 +23042,6 @@
       "area": "Portland",
       "fetched_at": "2026-12-18T23:07:39Z",
       "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Nick Cannon reveals what led to the end of his marriage with ‘dream girl’ Mariah Carey",
-      "link": "https://www.oregonlive.com/trending/2026/12/nick-cannon-reveals-what-led-to-the-end-of-his-marriage-with-dream-girl-mariah-carey.html",
-      "published": "2026-12-18T18:16:37Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Sweepstakes casino promo codes: 3 offers worth claiming before the weekend",
-      "link": "https://www.oregonlive.com/sweepstakes/2026/12/sweepstakes-casino-promo-codes-3-offers-worth-claiming-before-the-weekend.html",
-      "published": "2026-12-18T18:16:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "New details reveal top Trump official may sit out 2028 presidential race",
-      "link": "https://www.oregonlive.com/nation/2026/12/new-details-reveal-top-trump-official-may-sit-out-2028-presidential-race.html",
-      "published": "2026-12-18T18:07:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Beloved actor hints at retirement after nearly 40 years: ‘I’m going to drop the mic’",
-      "link": "https://www.oregonlive.com/trending/2026/12/beloved-actor-hints-at-retirement-after-nearly-40-years-im-going-to-drop-the-mic.html",
-      "published": "2026-12-18T18:01:18Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Death Notices for Dec. 18, 2026",
-      "link": "https://www.columbian.com/news/2026/dec/18/death-notices-for-dec-18-2026/",
-      "published": "2026-12-18T18:00:12Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T23:07:43Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Oregon’s top education official will resign",
-      "link": "https://www.oregonlive.com/education/2026/12/oregons-top-education-official-will-resign.html",
-      "published": "2026-12-18T18:00:03Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "The Best Bang for Your Buck Events in Portland This Weekend: Dec 18–20, 2026",
-      "link": "https://www.portlandmercury.com/everout/the-best-bang-for-your-buck-events-in-portland-this-weekend-dec-18-20-2026/",
-      "published": "2026-12-18T18:00:00Z",
-      "source": "Portland Mercury",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Food & Events"
-    },
-    {
-      "headline": "He aged out of foster care. Now he teaches jiu jitsu to kids.",
-      "link": "https://www.kptv.com/2026/12/18/he-aged-out-foster-care-now-he-teaches-jiu-jitsu-kids/",
-      "published": "2026-12-18T17:53:18Z",
-      "source": "FOX 12 Oregon",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:40Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Highway 20 reopens after road collapse near Philomath",
-      "link": "https://www.kgw.com/article/traffic/highway-20-reopens-road-collapse-near-philomath/283-2edfcc1b-bda1-42a0-ac17-51ce79679124",
-      "published": "2026-12-18T17:51:42Z",
-      "source": "KGW",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Traffic & Transit",
-      "local": true
-    },
-    {
-      "headline": "Actress says she’d be ‘destroyed’ if estranged husband started dating",
-      "link": "https://www.oregonlive.com/trending/2026/12/american-pie-stars-estranged-wife-says-shed-be-destroyed-if-he-started-dating.html",
-      "published": "2026-12-18T17:49:31Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Get outside this winter solstice and help restore the Tualatin River",
-      "link": "https://www.oregonlive.com/washingtoncounty/2026/12/hot-cocoa-cookies-and-a-chance-to-restore-a-river-tualatins-winter-solstice-event-has-it-all.html",
-      "published": "2026-12-18T17:49:01Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "'Survivor 51' finale is streaming now — here's how to watch free",
-      "link": "https://www.oregonlive.com/tv/2026/12/survivor-season-51-finale-how-to-watch-free-on-demand-icymi-live.html",
-      "published": "2026-12-18T17:48:06Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "College football Polymarket Promo Code “OREGON” enhances $25 bonus for Friday night",
-      "link": "https://www.oregonlive.com/betting/2026/12/college-football-polymarket-promo-code-oregon-enhances-25-bonus-for-friday-night.html",
-      "published": "2026-12-18T17:45:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "College football Kalshi Promo Code “OREGONLIVE55” enhances $55 bonus for Friday night",
-      "link": "https://www.oregonlive.com/betting/2026/12/college-football-kalshi-promo-code-oregonlive55-enhances-55-bonus-for-friday-night.html",
-      "published": "2026-12-18T17:45:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Beloved restaurant chain shuts down rumors after $15M sale: ‘It’s business as usual’",
-      "link": "https://www.oregonlive.com/trending/2026/12/beloved-restaurant-chain-shuts-down-rumors-after-15m-sale-its-business-as-usual.html",
-      "published": "2026-12-18T17:38:49Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Good Morning, News: Congress Overrides Trump’s Epstein Veto, Then Rakes Lutnick Over the Coals, and Mayor Wilson Kills a Revenue Proposal Amid Budget Deficit",
-      "link": "https://www.portlandmercury.com/good-morning-news/good-morning-news-congress-overrides-trumps-epstein-veto-then-rakes-lutnick-over-the-coals-and-mayor-wilson-kills-a-revenue-proposal-amid-budget-deficit/",
-      "published": "2026-12-18T17:34:18Z",
-      "source": "Portland Mercury",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Property Watch: A Cute Alameda Bungalow with Eyebrow Windows",
-      "link": "https://www.pdxmonthly.com/home-and-real-estate/real-estate/property-watch-alameda-portland-oregon-bungalow/",
-      "published": "2026-12-18T17:30:18Z",
-      "source": "Portland Monthly",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:41Z",
-      "category": "Development & Housing"
-    },
-    {
-      "headline": "'Lucky to be alive': DUI driver crashes into Vancouver Barracks Cemetery, police say",
-      "link": "https://www.kgw.com/article/news/crime/dui-driver-crashes-into-vancouver-barracks-cemetery-police-say/283-43f82155-7aeb-4bb0-8c56-4c7169157b31",
-      "published": "2026-12-18T17:29:56Z",
-      "source": "KGW",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "US 20 near Philomath fully reopened after crews replace collapsed culvert",
-      "link": "https://www.oregonlive.com/commuting/2026/12/us-20-fully-reopens-after-crews-replace-collapsed-culvert.html",
-      "published": "2026-12-18T17:29:46Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Hwy 20 reopens after road collapse near Philomath",
-      "link": "https://www.kptv.com/2026/12/18/hwy-20-reopens-after-road-collapse-near-philomath/",
-      "published": "2026-12-18T17:27:38Z",
-      "source": "FOX 12 Oregon",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:40Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "‘16 and Pregnant’ star learns she’s pregnant while serving 20-year sentence",
-      "link": "https://www.oregonlive.com/trending/2026/12/reality-tv-star-learns-shes-pregnant-after-manslaughter-conviction.html",
-      "published": "2026-12-18T17:27:35Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "‘We’re getting squeezed’: Hillsboro City Council approves higher utility fees",
-      "link": "https://www.oregonlive.com/washingtoncounty/2026/12/were-getting-squeezed-hillsboro-city-council-approves-higher-utility-fees.html",
-      "published": "2026-12-18T17:15:18Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Clackamas County dedicates 19 roadside signs for Vietnam veterans — each one near where they lived",
-      "link": "https://www.oregonlive.com/clackamascounty/2026/12/clackamas-countys-fallen-heroes-signs-bring-vietnam-war-remembrance-close-to-home.html",
-      "published": "2026-12-18T17:14:07Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "SpinBlitz promo code BLITZ brings a special holiday offer for new players to the table",
-      "link": "https://www.oregonlive.com/sweepstakes/2026/12/spinblitz-promo-code-blitz-brings-a-special-holiday-offer-for-new-players-to-the-table.html",
-      "published": "2026-12-18T17:14:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Epstein victims sue DOJ after Congress overrides Trump veto",
-      "link": "https://www.columbian.com/news/2026/dec/18/epstein-victims-sue-doj-after-congress-overrides-trump-veto/",
-      "published": "2026-12-18T17:07:14Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T23:07:43Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "PHOTOS: Car found upside down after single-car crash in Salem",
-      "link": "https://www.koin.com/news/salem/photos-car-found-upside-down-after-single-car-crash-in-salem/",
-      "published": "2026-12-18T17:06:47Z",
-      "source": "KOIN 6",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:40Z",
-      "category": "Traffic & Transit"
-    },
-    {
-      "headline": "Elizabeth Holmes seeks to toss verdict over misconduct claim",
-      "link": "https://www.columbian.com/news/2026/dec/18/elizabeth-holmes-seeks-to-toss-verdict-over-misconduct-claim/",
-      "published": "2026-12-18T17:06:03Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T23:07:43Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Justin Timberlake says he was sexually abused at day care at 3 years old",
-      "link": "https://www.columbian.com/news/2026/dec/18/justin-timberlake-says-he-was-sexually-abused-at-day-care-at-3-years-old/",
-      "published": "2026-12-18T17:03:13Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T23:07:43Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Portland’s Lil’ Lilith Fair Revives the ’90s Feminist Classic With Local Musicians",
-      "link": "https://www.wweek.com/music/2026/12/18/portlands-lil-lilith-fair-revives-the-90s-feminist-classic-with-local-musicians/",
-      "published": "2026-12-18T17:02:18Z",
-      "source": "Willamette Week",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Data center tax breaks face repeal as lawmakers cite voter anger",
-      "link": "https://www.columbian.com/news/2026/dec/18/data-center-tax-breaks-face-repeal-as-lawmakers-cite-voter-anger/",
-      "published": "2026-12-18T17:01:51Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T23:07:43Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Varsity360 podcast: Revealing the 2026 All-Region football team",
-      "link": "https://www.columbian.com/news/2026/dec/18/varsity360-podcast-revealing-the-2026-all-region-football-team/",
-      "published": "2026-12-18T17:00:02Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T23:07:43Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "The King Tides Are Coming Back for Christmas",
-      "link": "https://www.wweek.com/culture/2026/12/18/the-king-tides-are-coming-back-for-christmas/",
-      "published": "2026-12-18T16:58:49Z",
-      "source": "Willamette Week",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "FDA approves another powerful GLP-1 for weight loss",
-      "link": "https://www.columbian.com/news/2026/dec/18/fda-approves-another-powerful-glp-1-for-weight-loss/",
-      "published": "2026-12-18T16:58:24Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T23:07:43Z",
-      "category": "Health",
-      "local": true
-    },
-    {
-      "headline": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-      "link": "https://www.opb.org/article/2026/12/18/is-cheaper-gasoline-on-the-way-congress-votes-to-make-e15-legal-year-round/",
-      "published": "2026-12-18T16:46:44Z",
-      "source": "OPB",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-      "link": "https://www.opb.org/article/2026/12/18/congress-passes-farm-bill-delaying-federal-snap-cuts/",
-      "published": "2026-12-18T16:37:37Z",
-      "source": "OPB",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:39Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Woman arrested for DUI after crash into Vancouver cemetery fence",
-      "link": "https://www.kptv.com/2026/12/18/woman-arrested-dui-after-crash-into-vancouver-cemetery-fence/",
-      "published": "2026-12-18T16:34:18Z",
-      "source": "FOX 12 Oregon",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:40Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "One of Portland's premier boozy brunch spots will say goodbye after 15 years",
-      "link": "https://www.koin.com/news/portland/one-of-portlands-premier-boozy-brunch-spots-will-say-goodbye-after-15-years/",
-      "published": "2026-12-18T16:30:00Z",
-      "source": "KOIN 6",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T23:07:40Z",
-      "category": "Business"
-    },
-    {
-      "headline": "FOX 12 Surprise Squad gives away Christmas trees at local farm",
-      "link": "https://www.kptv.com/2026/12/18/fox-12-surprise-squad-gives-away-christmas-trees-local-farm/",
-      "published": "2026-12-18T16:16:59Z",
-      "source": "FOX 12 Oregon",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:07Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Senate passes 5-year farm bill to shore up food and agriculture support, sending it to President Trump",
-      "link": "https://www.kgw.com/article/news/nation-world/senate-farm-bill-congress-meat-agriculture-food-president-donald-trump/507-3b888420-cc92-4bac-9b91-c09166382542",
-      "published": "2026-12-18T16:12:21Z",
-      "source": "KGW",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "List of social casinos in USA: 10 sites that reward players for coming back",
-      "link": "https://www.oregonlive.com/sweepstakes/2026/12/list-of-social-casinos-in-usa-10-sites-that-reward-players-for-coming-back.html",
-      "published": "2026-12-18T16:11:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Trump admin reportedly in ‘high-level military planning’ over possible operation in this country",
-      "link": "https://www.oregonlive.com/nation/2026/12/trump-admin-reportedly-in-high-level-military-planning-over-possible-operation-in-this-country.html",
-      "published": "2026-12-18T16:08:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Dear Annie: ’Tis the season for thank-you notes. And your kids are watching",
-      "link": "https://www.oregonlive.com/advice/2026/12/dear-annie-tis-the-season-for-thank-you-notes-and-your-kids-are-watching.html",
-      "published": "2026-12-18T16:00:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "FAA remains low on meteorologists as holiday travel begins, watchdog report shows",
-      "link": "https://www.kgw.com/article/news/nation-world/faa-meteorologists-gao-report-december-2026/507-a0e84085-e2d7-4413-9cad-fa05afc26c4f",
-      "published": "2026-12-18T15:58:47Z",
-      "source": "KGW",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Gas prices for 12/18/26: What are drivers paying as the weekend begins?",
-      "link": "https://www.oregonlive.com/news/2026/12/gas-prices-for-121826-what-are-drivers-paying-as-the-weekend-begins.html",
-      "published": "2026-12-18T15:50:34Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "What Social Security’s 2027 COLA means for the average monthly benefit",
-      "link": "https://www.oregonlive.com/nation/2026/12/what-social-securitys-2027-cola-means-for-the-average-monthly-benefit-how-much-more-will-you-get.html",
-      "published": "2026-12-18T15:50:11Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Conservative pundit says Trump committed ‘political suicide.’ Here’s why.",
-      "link": "https://www.oregonlive.com/nation/2026/12/conservative-pundit-says-trump-committed-political-suicide-heres-why.html",
-      "published": "2026-12-18T15:45:35Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss",
-      "link": "https://www.opb.org/article/2026/12/18/luigi-mangione-sentencing-in-shooting-death-of-health-care-ceo/",
-      "published": "2026-12-18T15:43:06Z",
-      "source": "OPB",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Can El Niño impact your chance of a white Christmas? | States with snow potential next Friday",
-      "link": "https://www.kgw.com/article/weather/el-nino-impact-white-christmas-snow/507-37ae59af-d72c-48d1-9a23-792a81b775d9",
-      "published": "2026-12-18T15:38:41Z",
-      "source": "KGW",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "A plane vanished over New Hampshire. Its discovery in Canada raises new questions",
-      "link": "https://www.oregonlive.com/nation/2026/12/missing-pilots-plane-found-abandoned-in-canada-where-is-the-man-who-flew-it.html",
-      "published": "2026-12-18T15:30:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "A rare bakeware deal at Walmart scores you cookie sheets, cake pans, a roaster and more for under $50",
-      "link": "https://www.oregonlive.com/shopping-deals/2026/12/a-rare-bakeware-deal-at-walmart-scores-you-cookie-sheets-cake-pans-a-roaster-and-more-for-under-50.html",
-      "published": "2026-12-18T15:30:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "OPB’s First Look: Oregon’s ‘disappearing’ dunes",
-      "link": "https://www.opb.org/article/2026/12/18/oregon-dune-movie-novel-inspiration-first-look/",
-      "published": "2026-12-18T15:30:00Z",
-      "source": "OPB",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
-      "link": "https://www.opb.org/article/2026/12/18/a-dozen-states-say-they-wont-enforce-the-federal-hemp-thc-ban/",
-      "published": "2026-12-18T15:25:06Z",
-      "source": "OPB",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "1 taken to hospital after house fire in Vancouver",
-      "link": "https://www.kptv.com/2026/12/18/1-taken-hospital-after-house-fire-vancouver/",
-      "published": "2026-12-18T15:23:04Z",
-      "source": "FOX 12 Oregon",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:07Z",
-      "category": "Health",
-      "local": true
-    },
-    {
-      "headline": "Over 1,386 flights delayed, 96 canceled amid widespread U.S. travel disruptions",
-      "link": "https://www.oregonlive.com/nation/2026/12/over-1386-flights-delayed-96-canceled-amid-widespread-us-travel-disruptions.html",
-      "published": "2026-12-18T15:17:43Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Traffic & Transit",
-      "local": true
-    },
-    {
-      "headline": "Ridgefield bans sale of kratom within city limits",
-      "link": "https://www.columbian.com/news/2026/dec/18/ridgefield-bans-sale-of-kratom-within-city-limits/",
-      "published": "2026-12-18T15:12:24Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T16:20:09Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Washington School for the Deaf hosts basketball doubleheader in Vancouver",
-      "link": "https://www.kptv.com/2026/12/18/washington-school-deaf-hosts-basketball-doubleheader-vancouver/",
-      "published": "2026-12-18T15:11:20Z",
-      "source": "FOX 12 Oregon",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:07Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Drying skies Friday, more rain, snow on the way for Portland",
-      "link": "https://www.koin.com/weather/drying-skies-friday-more-rain-snow-on-the-way-for-portland/",
-      "published": "2026-12-18T15:04:07Z",
-      "source": "KOIN 6",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Weather"
-    },
-    {
-      "headline": "Fake online stores are getting harder to spot, BBB warns",
-      "link": "https://www.kptv.com/2026/12/18/fake-online-stores-are-getting-harder-spot-bbb-warns/",
-      "published": "2026-12-18T15:01:57Z",
-      "source": "FOX 12 Oregon",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:07Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "Readers respond: Drivers should obey red lights",
-      "link": "https://www.oregonlive.com/opinion/2026/12/readers-respond-drivers-should-obey-red-lights.html",
-      "published": "2026-12-18T15:00:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "COVID is sending more Americans to hospitals. These groups face the most danger",
-      "link": "https://www.oregonlive.com/nation/2026/12/covid-is-spreading-before-christmas-should-older-americans-change-their-holiday-plans.html",
-      "published": "2026-12-18T15:00:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Health",
-      "local": true
-    },
-    {
-      "headline": "Ex-Trump official breaks with president only months after exit: ‘Institutional cover-ups’",
-      "link": "https://www.oregonlive.com/nation/2026/12/ex-trump-official-breaks-with-president-only-months-after-exit-institutional-cover-ups.html",
-      "published": "2026-12-18T14:58:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Readers respond: Support Wyden’s River Democracy Act",
-      "link": "https://www.oregonlive.com/opinion/2026/12/readers-respond-support-wydens-river-democracy-act.html",
-      "published": "2026-12-18T14:45:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-      "link": "https://www.opb.org/article/2026/12/18/whistleblower-warns-faas-hasty-rollout-of-ai-tool-puts-flying-public-at-risk/",
-      "published": "2026-12-18T14:44:35Z",
-      "source": "OPB",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "A wet weekend ahead, followed by a colder change",
-      "link": "https://www.kptv.com/2026/12/18/wet-weekend-ahead-followed-by-colder-change/",
-      "published": "2026-12-18T14:31:48Z",
-      "source": "FOX 12 Oregon",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:07Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "That big tree swaying in the wind may not be the one you need to worry about",
-      "link": "https://www.oregonlive.com/hg/2026/12/oregon-arborists-warn-homeowners-about-murder-trees-in-storms.html",
-      "published": "2026-12-18T14:30:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Trail Blazers beat the Pacers 108-100 to end a 4-game losing streak",
-      "link": "https://www.opb.org/article/2026/12/18/portland-trail-blazers-beat-pacers-108-100-end-4-game-losing-streak/",
-      "published": "2026-12-18T14:28:12Z",
-      "source": "OPB",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "'Beast Games: World Champions' co-host previews Season 3 of reality competition TV show",
-      "link": "https://www.kgw.com/article/entertainment/in-the-spotlight/beast-games-world-champions-jeffrey-randall-allen-cohost-mrbeast-prime-video-reality-competition-tv-show/507-5344ffba-8dd7-433a-8b5e-c53234a350d3",
-      "published": "2026-12-18T14:20:03Z",
-      "source": "KGW",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Sites like Funrize: 10 alternatives to compare before the weekend arrives",
-      "link": "https://www.oregonlive.com/sweepstakes/2026/12/sites-like-funrize-10-alternatives-to-compare-before-the-weekend-arrives.html",
-      "published": "2026-12-18T14:20:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Luigi Mangione to be sentenced Friday on federal charges in killing of UnitedHealthcare CEO",
-      "link": "https://www.kgw.com/article/news/nation-world/luigi-mangione-sentencing-federal-stalking-charges/507-f066c95f-aaf1-4f50-8858-c8d90ae28364",
-      "published": "2026-12-18T14:19:37Z",
-      "source": "KGW",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Still shopping? This weekend's Procrastinators Holiday Market has 350-plus vendors to save you",
-      "link": "https://www.oregonlive.com/clackamascounty/2026/12/the-massive-procrastinators-holiday-market-returning-to-clackamas-this-weekend-is-bigger-than-ever.html",
-      "published": "2026-12-18T14:15:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "We tried Portland's only outdoor ice rink and it was worth every wobbly step",
-      "link": "https://www.oregonlive.com/washingtoncounty/2026/12/we-gave-the-portland-areas-only-and-temporary-outdoor-ice-rink-a-try.html",
-      "published": "2026-12-18T14:15:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Oregon HS boys basketball: 100 top players to know (Nos. 20-1)",
-      "link": "https://www.oregonlive.com/highschoolsports/2026/12/oregon-high-school-boys-basketball-100-top-players-to-know-for-2026-27-season-nos-20-1.html",
-      "published": "2026-12-18T14:15:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Noted Vancouver family bids farewell to one of city’s first heritage trees",
-      "link": "https://www.columbian.com/news/2026/dec/18/noted-vancouver-family-bids-farewell-to-one-of-citys-first-heritage-trees/",
-      "published": "2026-12-18T14:06:59Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T16:20:09Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "These are the 3 big questions for the Portland Fire heading into 2027",
-      "link": "https://www.oregonlive.com/portland-fire/2026/12/these-are-the-3-big-questions-for-the-portland-fires-2027-season.html",
-      "published": "2026-12-18T14:05:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "This week in Clark County history for Dec. 18, 2026",
-      "link": "https://www.columbian.com/news/2026/dec/18/this-week-in-clark-county-history-for-dec-18-2026/",
-      "published": "2026-12-18T14:03:52Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T16:20:09Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "In Our View: Lessons to be learned from ‘Vancouverism’",
-      "link": "https://www.columbian.com/news/2026/dec/18/in-our-view-lessons-to-be-learned-from-vancouverism/",
-      "published": "2026-12-18T14:03:23Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T16:20:09Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Shackelford: Trump’s assault on international justice",
-      "link": "https://www.columbian.com/news/2026/dec/18/shackelford-trumps-assault-on-international-justice/",
-      "published": "2026-12-18T14:01:46Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T16:20:09Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Clark County Health Inspections for Dec. 7-12, 2026",
-      "link": "https://www.columbian.com/news/2026/dec/18/clark-county-health-inspections-for-dec-7-12-2026/",
-      "published": "2026-12-18T14:00:50Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T16:20:09Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "Fort Vancouver boys basketball embraces team-first mentality for another Trico League title quest",
-      "link": "https://www.columbian.com/news/2026/dec/18/fort-vancouver-boys-basketball-embraces-team-first-mentality-for-another-trico-league-title-quest/",
-      "published": "2026-12-18T14:00:42Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T16:20:09Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Letter: Safety, second chances coexist",
-      "link": "https://www.columbian.com/news/2026/dec/18/letter-safety-second-chances-coexist/",
-      "published": "2026-12-18T14:00:36Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T16:20:09Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Letter: Many will reject light rail",
-      "link": "https://www.columbian.com/news/2026/dec/18/letter-many-will-reject-light-rail/",
-      "published": "2026-12-18T14:00:12Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T16:20:09Z",
-      "category": "Traffic & Transit",
-      "local": true
-    },
-    {
-      "headline": "Letter: Prevent teen gun violence",
-      "link": "https://www.columbian.com/news/2026/dec/18/letter-prevent-teen-gun-violence/",
-      "published": "2026-12-18T14:00:09Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T16:20:09Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Letter: Justice must protect children",
-      "link": "https://www.columbian.com/news/2026/dec/18/letter-justice-must-protect-children/",
-      "published": "2026-12-18T14:00:08Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T16:20:09Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Letter: Proactively prevent drunk driving",
-      "link": "https://www.columbian.com/news/2026/dec/18/letter-proactively-prevent-drunk-driving/",
-      "published": "2026-12-18T14:00:03Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T16:20:09Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Family finds a loaded handgun in Airbnb nightstand after 2-year-old slept next to it for 3 nights",
-      "link": "https://www.oregonlive.com/travel/2026/12/family-finds-a-loaded-handgun-in-airbnb-nightstand-after-2-year-old-slept-next-to-it-for-3-nights.html",
-      "published": "2026-12-18T14:00:01Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Oregon passed a law to keep guns from kids, but only 9 people have been cited in 5 years. The smallest fine was $25",
-      "link": "https://www.oregonlive.com/crime/2026/12/oregon-passed-a-law-to-keep-guns-from-kids-but-only-9-people-have-been-cited-in-5-years-the-smallest-fine-was-25.html",
-      "published": "2026-12-18T14:00:01Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "A walk through the sands that inspired Frank Herbert’s ‘Dune’",
-      "link": "https://www.opb.org/article/2026/12/18/frank-herberts-dune-inspired-by-oregon-dunes-shifting-sands/",
-      "published": "2026-12-18T14:00:01Z",
-      "source": "OPB",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Oregon health officials’ use of ICE contractor sparks concerns",
-      "link": "https://www.opb.org/article/2026/12/18/oregon-health-officials-ice-contractor-acentra/",
-      "published": "2026-12-18T14:00:01Z",
-      "source": "OPB",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Health",
-      "local": true
-    },
-    {
-      "headline": "Superabundant recipe: Sailor Jacks are so much more than the Pacific Northwest’s answer to gingerbread",
-      "link": "https://www.opb.org/article/2026/12/18/superabundant-recipe-sailor-jack-spice-cake-oregon-coast/",
-      "published": "2026-12-18T14:00:01Z",
-      "source": "OPB",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Mel Katz, celebrated Portland sculptor, dies at 94",
-      "link": "https://www.oregonlive.com/portland/2026/12/mel-katz-celebrated-portland-sculptor-dies-at-94.html",
-      "published": "2026-12-18T14:00:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Dear Doctor: Why your doctor may stop tracking thyroid antibodies",
-      "link": "https://www.oregonlive.com/advice/2026/12/dear-doctor-some-sky-high-thyroid-test-results-dont-need-to-be-tracked-over-time.html",
-      "published": "2026-12-18T14:00:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Health",
-      "local": true
-    },
-    {
-      "headline": "Passenger spots something strange on Hawaiian Airlines flight. Then plane turns back",
-      "link": "https://www.oregonlive.com/nation/2026/12/man-boards-hawaiian-airlines-flight-without-a-ticket-how-did-he-get-past-security.html",
-      "published": "2026-12-18T14:00:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Traffic & Transit",
-      "local": true
-    },
-    {
-      "headline": "Why single moms are ‘the true face of homelessness’",
-      "link": "https://www.oregonlive.com/politics/2026/12/why-single-moms-are-the-true-face-of-homelessness.html",
-      "published": "2026-12-18T14:00:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Miss Manners: My girlfriend received a rude Christmas card from her ex-in-laws",
-      "link": "https://www.oregonlive.com/advice/2026/12/miss-manners-my-girlfriend-received-a-rude-christmas-card-from-her-ex-in-laws.html",
-      "published": "2026-12-18T14:00:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "The best ‘Think Out Loud’ stories of 2026",
-      "link": "https://www.opb.org/article/2026/12/18/the-best-think-out-loud-stories-of-2026/",
-      "published": "2026-12-18T14:00:00Z",
-      "source": "OPB",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Behind the flame: Portland State University’s rare scientific glassblowing class",
-      "link": "https://www.opb.org/article/2026/12/18/psu-glassblowing-class/",
-      "published": "2026-12-18T14:00:00Z",
-      "source": "OPB",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Half-Rehabbed After a Fire, St. Johns Dive Refuses to Give Up the Ghost",
-      "link": "https://www.wweek.com/drink/2026/12/18/half-rehabbed-after-a-fire-st-johns-dive-refuses-to-give-up-the-ghost/",
-      "published": "2026-12-18T14:00:00Z",
-      "source": "Willamette Week",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Girls basketball (Dec. 17): Clutch second half by Emma Whitehouse leads Seton Catholic over La Center",
-      "link": "https://www.columbian.com/news/2026/dec/18/girls-basketball-dec-17-clutch-second-half-by-emma-whitehouse-leads-seton-catholic-over-la-center/",
-      "published": "2026-12-18T13:58:37Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T16:20:09Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "New audiences tune in for old TV shows",
-      "link": "https://www.columbian.com/news/2026/dec/18/new-audiences-tune-in-for-old-tv-shows/",
-      "published": "2026-12-18T13:56:27Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T16:20:09Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "New on DVD: ‘Hope’ to prevail versus alien invaders",
-      "link": "https://www.columbian.com/news/2026/dec/18/new-on-dvd-hope-to-prevail-versus-alien-invaders/",
-      "published": "2026-12-18T13:55:22Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T16:20:09Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Get prepped for ‘Avengers: Doomsday’",
-      "link": "https://www.columbian.com/news/2026/dec/18/get-prepped-for-avengers-doomsday/",
-      "published": "2026-12-18T13:54:27Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T16:20:09Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Portland City Council asks PBOT, Parks & Recreation to help families after school closures",
-      "link": "https://www.kgw.com/article/news/education/portland-city-councilto-ease-impact-of-school-closures-resolution-directing-action-pbot-parks-recreation/283-583b3666-941f-4fc1-b0b2-f0db2ad000e3",
-      "published": "2026-12-18T13:54:20Z",
-      "source": "KGW",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Boys basketball (Dec. 17): Coleman Multanen scores 20 points to lead Washougal over Ridgefield 57-46",
-      "link": "https://www.columbian.com/news/2026/dec/18/boys-basketball-dec-17-coleman-multanen-scores-20-points-to-lead-washougal-over-ridgefield-57-46/",
-      "published": "2026-12-18T13:51:36Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T16:20:09Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "High School Scoreboard, results from Thursday, Dec. 17",
-      "link": "https://www.columbian.com/news/2026/dec/18/high-school-scoreboard-results-from-thursday-dec-17/",
-      "published": "2026-12-18T13:45:32Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T16:20:09Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "A quiet, powerful ceremony is coming to Oregon City on the darkest night of the year",
-      "link": "https://www.oregonlive.com/clackamascounty/2026/12/clackamas-county-vigil-on-longest-night-of-the-year-to-honor-those-who-died-homeless.html",
-      "published": "2026-12-18T13:45:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "How to find right dog companion",
-      "link": "https://www.columbian.com/news/2026/dec/18/how-to-find-right-dog-companion/",
-      "published": "2026-12-18T13:34:35Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T16:20:09Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "Southwest pilots spotted something strange near Chicago Midway — and nobody can explain what it was",
-      "link": "https://www.oregonlive.com/nation/2026/12/southwest-pilots-spot-mysterious-object-near-chicago-airport-what-could-it-have-been.html",
-      "published": "2026-12-18T13:30:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Tualatin Valley Fire and Rescue names next fire chief",
-      "link": "https://www.oregonlive.com/washingtoncounty/2026/12/tualatin-valley-fire-and-rescue-names-next-fire-chief.html",
-      "published": "2026-12-18T13:28:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Powerful winter storm threatens 6 states in West with snow, rain and flooding",
-      "link": "https://www.oregonlive.com/nation/2026/12/powerful-winter-storm-set-to-slam-at-least-6-states-this-weekend.html",
-      "published": "2026-12-18T13:14:34Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "A whole-body health approach at Lotus Dental Wellness",
-      "link": "https://www.kptv.com/2026/12/18/whole-body-health-approach-lotus-dental-wellness/",
-      "published": "2026-12-18T13:05:12Z",
-      "source": "FOX 12 Oregon",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:07Z",
-      "category": "Health",
-      "local": true
-    },
-    {
-      "headline": "Oregon school leaders push to delay Kotek’s plan for more school days",
-      "link": "https://www.oregonlive.com/education/2026/12/oregon-school-leaders-push-to-delay-koteks-plan-for-more-school-days.html",
-      "published": "2026-12-18T13:00:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "Costco, Walmart, Target and Home Depot will close all stores on Dec. 25. Here’s why",
-      "link": "https://www.oregonlive.com/nation/2026/12/costco-walmart-target-and-home-depot-will-close-all-stores-on-dec-25-heres-why.html",
-      "published": "2026-12-18T13:00:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "New poll delivers big blow to Chuck Schumer, Hakeem Jeffries ahead of takeover",
-      "link": "https://www.oregonlive.com/nation/2026/12/new-poll-delivers-big-blow-to-chuck-schumer-hakeem-jeffries-ahead-of-takeover.html",
-      "published": "2026-12-18T12:55:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Once-popular Christmas traditions today’s kids may never know",
-      "link": "https://www.oregonlive.com/nation/2026/12/11-once-popular-christmas-traditions-todays-kids-may-never-get-to-experience.html",
-      "published": "2026-12-18T12:00:01Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Major airline changes frequent flyer status tiers for 2027",
-      "link": "https://www.oregonlive.com/nation/2026/12/major-airline-changes-frequent-flyer-status-tiers-for-2027.html",
-      "published": "2026-12-18T12:00:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Traffic & Transit",
-      "local": true
-    },
-    {
-      "headline": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
-      "link": "https://www.kgw.com/article/news/nation-world/major-us-retailers-pull-ai-chatbot-toys/507-95a8c0b5-f1ac-4d48-b34a-61924f7018f5",
-      "published": "2026-12-18T11:46:46Z",
-      "source": "KGW",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "Iconic ‘80s movie to finally release complete official soundtrack",
-      "link": "https://www.oregonlive.com/trending/2026/12/iconic-80s-movie-to-finally-release-complete-official-soundtrack.html",
-      "published": "2026-12-18T11:38:29Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Food & Events",
-      "local": true
-    },
-    {
-      "headline": "Today’s horoscope: Taurus - Staying active gives extra insight (Dec. 18, 2026)",
-      "link": "https://www.oregonlive.com/advice/2026/12/todays-horoscope-taurus-staying-active-gives-extra-insight-dec-18-2026.html",
-      "published": "2026-12-18T11:00:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Dear Abby: After reminding my friend about our plans again and again, I finally said forget it",
-      "link": "https://www.oregonlive.com/advice/2026/12/dear-abby-after-reminding-my-friend-about-our-plans-again-and-again-i-finally-said-forget-it.html",
-      "published": "2026-12-18T11:00:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "This unbeatable streaming deal gets you every 2026 CFP and college bowl game this season",
-      "link": "https://www.oregonlive.com/tv/2026/12/this-unbeatable-streaming-deal-gets-you-every-2026-cfp-and-college-bowl-game-this-season.html",
-      "published": "2026-12-18T11:00:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "This $2.99 Trader Joe's bag is selling for $50,000 — here's the wild reason why",
-      "link": "https://www.oregonlive.com/trending/2026/12/tourists-are-obsessed-with-this-tiny-trader-joes-bag-and-some-are-paying-50000-for-it.html",
-      "published": "2026-12-18T10:30:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Did Jason Kelce and Pat McAfee criticize Troy Aikman? Kelce sets record straight",
-      "link": "https://www.oregonlive.com/trending/2026/12/jason-kelce-fires-back-over-viral-espn-clip-involving-troy-aikman-wasnt-about-him.html",
-      "published": "2026-12-18T10:30:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Walmart makes big changes to stores: ‘It’s exciting’",
-      "link": "https://www.oregonlive.com/nation/2026/12/walmart-makes-big-changes-to-stores-its-exciting.html",
-      "published": "2026-12-18T10:30:00Z",
-      "source": "The Oregonian",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "A chimpanzee named Roger is the first of his species to get a pacemaker",
-      "link": "https://www.kgw.com/article/news/nation-world/chimpanzee-roger-first-pacemaker/507-b26f5d5d-e51c-49af-b225-50f98e24ebad",
-      "published": "2026-12-18T09:08:23Z",
-      "source": "KGW",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Police: 15-year-old boy to be prosecuted as adult in stabbing death of teen girl",
-      "link": "https://www.kptv.com/2026/12/18/police-15-year-old-boy-be-prosecuted-adult-stabbing-death-teen-girl/",
-      "published": "2026-12-18T07:43:07Z",
-      "source": "FOX 12 Oregon",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:07Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Warm ocean waters hurting brown pelicans on Oregon coast, wildlife experts say",
-      "link": "https://www.kptv.com/2026/12/18/warm-ocean-waters-hurting-brown-pelicans-oregon-coast-wildlife-experts-say/",
-      "published": "2026-12-18T07:35:48Z",
-      "source": "FOX 12 Oregon",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:07Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Nippon Dynawave appeals safety citations after deadly Longview tank implosion",
-      "link": "https://www.kptv.com/2026/12/18/nippon-dynawave-appeals-safety-citations-after-deadly-longview-tank-implosion/",
-      "published": "2026-12-18T07:29:46Z",
-      "source": "FOX 12 Oregon",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:07Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "String of break-ins delays services at NE Portland behavioral health clinic",
-      "link": "https://www.kptv.com/2026/12/18/string-break-ins-delays-services-ne-portland-behavioral-health-clinic/",
-      "published": "2026-12-18T07:27:18Z",
-      "source": "FOX 12 Oregon",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:07Z",
-      "category": "Health",
-      "local": true
-    },
-    {
-      "headline": "Elizabeth Holmes seeks prison release by alleging the jury didn’t see everything related to her case",
-      "link": "https://www.kgw.com/article/news/nation-world/elizabeth-holmes-prison-release-jury-didnt-see-everything/507-e24da27e-2478-42fb-aff7-3e860380cfea",
-      "published": "2026-12-18T06:30:19Z",
-      "source": "KGW",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "'Absolutely devastating': Vancouver gas distributor mistakenly puts diesel in unleaded tanks at Chevron station",
-      "link": "https://www.koin.com/local/clark-county/absolutely-devastating-vancouver-gas-distributor-mistakenly-puts-diesel-in-unleaded-tanks-at-chevron-station/",
-      "published": "2026-12-18T06:13:24Z",
-      "source": "KOIN 6",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Other"
-    },
-    {
-      "headline": "Sisters donate nearly 400 toys to Toys for Tots after winning them as arcade prizes for months",
-      "link": "https://www.kptv.com/2026/12/18/sisters-donate-nearly-400-toys-toys-tots-after-winning-them-arcade-prizes-months/",
-      "published": "2026-12-18T06:06:34Z",
-      "source": "FOX 12 Oregon",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:07Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "Oregon House minority leader discusses GOP plans after Democrat midterm election wins",
-      "link": "https://www.kptv.com/2026/12/18/oregon-house-minority-leader-discusses-gop-plans-after-democrat-midterm-election-wins/",
-      "published": "2026-12-18T05:22:41Z",
-      "source": "FOX 12 Oregon",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:07Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "‘This meant a lot to him’: David Adelman speaks on Blazers honoring late father, Rick",
-      "link": "https://www.koin.com/sports/this-meant-a-lot-to-him-david-adelman-speaks-on-blazers-honoring-late-father-rick/",
-      "published": "2026-12-18T05:01:21Z",
-      "source": "KOIN 6",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Sports"
-    },
-    {
-      "headline": "DC sues over Trump administration efforts to ease approval process for president's projects",
-      "link": "https://www.kgw.com/article/news/politics/national-politics/lawsuit-dc-trump-administration-approval-process-projects/507-3b78e94c-bef0-4781-9dbc-57e9bfa07e24",
-      "published": "2026-12-18T05:00:12Z",
-      "source": "KGW",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Mayor Wilson Uses Tie-Breaking Vote to Kill Fair Share Tax",
-      "link": "https://www.portlandmercury.com/news/mayor-wilson-uses-tie-breaking-vote-to-kill-fair-share-tax/",
-      "published": "2026-12-18T05:00:00Z",
-      "source": "Portland Mercury",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Oregon publishes absentee numbers as part of effort to improve school attendance",
-      "link": "https://www.kptv.com/2026/12/18/oregon-publishes-absentee-numbers-part-effort-improve-school-attendance/",
-      "published": "2026-12-18T04:34:55Z",
-      "source": "FOX 12 Oregon",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:07Z",
-      "category": "Education",
-      "local": true
-    },
-    {
-      "headline": "FIFA announces Netflix wins US broadcast rights to the 2030 and 2034 men's World Cups",
-      "link": "https://www.kgw.com/article/news/nation-world/fifa-netflix-broadcast-rights-2030-2034-world-cups/507-f46c4cfb-4691-46ac-b19c-a154232fe4c9",
-      "published": "2026-12-18T04:07:09Z",
-      "source": "KGW",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Sports",
-      "local": true
-    },
-    {
-      "headline": "Some Boeing workers face a second layoff in three years. This time, they could leave without severance",
-      "link": "https://www.kgw.com/article/money/business/some-boeing-workers-face-a-second-layoff-in-three-years-this-time-they-could-leave-without-severance/281-ab3d171e-f2af-40a6-8511-164768fbca1d",
-      "published": "2026-12-18T03:53:52Z",
-      "source": "KGW",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "Portland area drug trafficker who aimed laser at CBP helicopter sentenced",
-      "link": "https://www.koin.com/local/washington-county/portland-area-drug-trafficker-who-aimed-laser-at-cbp-helicopter-sentenced/",
-      "published": "2026-12-18T03:20:31Z",
-      "source": "KOIN 6",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Crime & Safety"
-    },
-    {
-      "headline": "Oregon Sen. Merkley speaks on congressional override of Trump's veto on Epstein records bill",
-      "link": "https://www.kgw.com/article/news/politics/national-politics/epstein-files-bill-veto-override-oregon-senator-jeff-merkley-state-investigation/283-130e0bba-b385-4fd6-90ad-f9bc22b4a1cc",
-      "published": "2026-12-18T03:13:33Z",
-      "source": "KGW",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Aloha man sentenced after aiming laser pointer at feds' helicopter during Portland surge",
-      "link": "https://www.kgw.com/article/news/crime/aloha-man-sentence-cbp-helicopter-laser-pointer-federal-prison/283-ad158e60-da52-4b43-835a-58857eef310f",
-      "published": "2026-12-18T03:07:17Z",
-      "source": "KGW",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Rolls-Royce driver ‘inadvertently’ crashes into police station, injuring pregnant officer, authorities say",
-      "link": "https://www.kptv.com/2026/12/18/rolls-royce-driver-inadvertently-crashes-into-police-station-injuring-pregnant-officer-authorities-say/",
-      "published": "2026-12-18T02:51:40Z",
-      "source": "FOX 12 Oregon",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:07Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Aloha man sentenced for pointing laser at ICE helicopter and selling meth",
-      "link": "https://www.kptv.com/2026/12/18/aloha-man-sentenced-pointing-laser-ice-helicopter-selling-meth/",
-      "published": "2026-12-18T02:49:48Z",
-      "source": "FOX 12 Oregon",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:07Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Former soldier sentenced to 15 years in AI child exploitation case",
-      "link": "https://www.kptv.com/2026/12/18/former-soldier-sentenced-15-years-ai-child-exploitation-case/",
-      "published": "2026-12-18T02:36:00Z",
-      "source": "FOX 12 Oregon",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:07Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Judge largely upholds Oregon’s ban on excessive out-of-state interest rates",
-      "link": "https://www.koin.com/news/oregon/judge-largely-upholds-oregons-ban-on-excessive-out-of-state-interest-rates/",
-      "published": "2026-12-18T02:15:21Z",
-      "source": "KOIN 6",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Government & Politics"
-    },
-    {
-      "headline": "Clackamas County approves $240K settlement to recently ousted county counsel Billy Williams",
-      "link": "https://www.opb.org/article/2026/12/17/clackamas-county-240k-settlement-outsted-counsel-billy-williams/",
-      "published": "2026-12-18T01:51:20Z",
-      "source": "OPB",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "CDC director announces some laid-off employees are returning to agency",
-      "link": "https://www.kgw.com/article/news/politics/national-politics/cdc-laid-off-employees-returning-court-battle/507-fff40e52-c164-48d4-8c87-ea2b0899d44c",
-      "published": "2026-12-18T01:49:51Z",
-      "source": "KGW",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "A soaker Friday-Sunday, lots of mountain snow too!",
-      "link": "https://www.kptv.com/2026/12/17/soaker-friday-sunday-lots-mountain-snow-too/",
-      "published": "2026-12-18T01:49:31Z",
-      "source": "FOX 12 Oregon",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:07Z",
-      "category": "Weather",
-      "local": true
-    },
-    {
-      "headline": "Justice Department charges 5 in alleged scheme to sell US security clearances",
-      "link": "https://www.kgw.com/article/news/nation-world/justice-department-charges-5-alleged-scheme-sell-security-clearances/507-fab104b1-0dfd-41ac-b2bd-3a447539bfb4",
-      "published": "2026-12-18T01:49:10Z",
-      "source": "KGW",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Crime & Safety",
-      "local": true
-    },
-    {
-      "headline": "Vancouver Chevron station inadvertently sold diesel from unleaded fuel tank",
-      "link": "https://www.columbian.com/news/2026/dec/17/vancouver-chevron-station-inadvertently-sold-diesel-from-unleaded-fuel-tank/",
-      "published": "2026-12-18T01:28:21Z",
-      "source": "The Columbian",
-      "area": "Vancouver & Clark County, WA",
-      "fetched_at": "2026-12-18T16:20:09Z",
-      "category": "Business",
-      "local": true
-    },
-    {
-      "headline": "Let Your Geek Flag Fly With a New, Nerdy Hobby",
-      "link": "https://www.wweek.com/guides/winter/2026/12/17/let-your-geek-flag-fly-with-a-new-nerdy-hobby/",
-      "published": "2026-12-18T01:24:09Z",
-      "source": "Willamette Week",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:05Z",
-      "category": "Other",
-      "local": true
-    },
-    {
-      "headline": "House ethics panel refers GOP Rep. Andy Ogles for possible prosecution",
-      "link": "https://www.kgw.com/article/news/nation-world/house-ethics-panel-andy-ogles-prosecution-epstein-vote-trump/507-534d5a7c-3d5b-41cf-b1eb-21c3ab1344b3",
-      "published": "2026-12-18T01:08:25Z",
-      "source": "KGW",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Justice Department charges 5 in alleged scheme to sell US security clearances",
-      "link": "https://www.kgw.com/article/syndication/associatedpress/justice-department-charges-5-in-massive-breach-of-security-clearance-system/616-cbaf05d3-3d5a-4b6b-974f-b8be9c21d8d5",
-      "published": "2026-12-18T01:07:49Z",
-      "source": "KGW",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Government & Politics",
-      "local": true
-    },
-    {
-      "headline": "Rush hour takes flight: Bird Alliance of Oregon hosts 'Crow O'Clock' event",
-      "link": "https://www.kgw.com/article/life/style/lets-get-out-there/bird-alliance-oregon-hosts-crow-oclock-event/283-b9d1f967-0664-4d39-8dc3-1b18192a0ec3",
-      "published": "2026-12-18T01:06:21Z",
-      "source": "KGW",
-      "area": "Portland",
-      "fetched_at": "2026-12-18T16:20:06Z",
-      "category": "Traffic & Transit",
       "local": true
     }
   ],
